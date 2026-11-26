@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=TokyoDark
+Comment=TokyoDark for a warm, low-contrast desktop
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=TokyoDark
+MetacityTheme=TokyoDark
+IconTheme=Papirus-Dark
+CursorTheme=Adwaita
+ButtonLayout=close,minimize,maximize:menu

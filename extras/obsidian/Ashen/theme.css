@@ -1,0 +1,118 @@
+/* Ashen for Obsidian — background kept at #0e1116 */
+.theme-dark {
+	/* base scale */
+	--color-base-00: #0e1116;
+	--color-base-05: #151515;
+	--color-base-10: #191919;
+	--color-base-20: #212121;
+	--color-base-25: #323232;
+	--color-base-30: #535353;
+	--color-base-35: #5a5a5a;
+	--color-base-40: #737373;
+	--color-base-50: #949494;
+	--color-base-60: #a7a7a7;
+	--color-base-70: #b4b4b4;
+	--color-base-100: #d5d5d5;
+
+	/* semantic palette */
+	--color-red: #c53030;
+	--color-orange: #d87c4a;
+	--color-yellow: #e5a72a;
+	--color-green: #629c7d;
+	--color-cyan: #4a8b8b;
+	--color-blue: #4a8b8b;
+	--color-purple: #7a3d82;
+	--color-pink: #d1728c;
+	--color-accent: #df6464;
+	--color-accent-1: #df6464;
+	--color-accent-2: #e5a72a;
+
+	/* surfaces */
+	--background-primary: #0e1116;
+	--background-primary-alt: #151515;
+	--background-secondary: #151515;
+	--background-secondary-alt: #191919;
+	--background-modifier-border: #323232;
+	--background-modifier-border-hover: #535353;
+	--background-modifier-border-focus: #df6464;
+	--background-modifier-hover: rgba(180, 180, 180, 0.08);
+	--background-modifier-active-hover: rgba(223, 100, 100, 0.12);
+	--background-modifier-form-field: #191919;
+	--background-modifier-form-field-highlighted: #212121;
+	--background-modifier-box-shadow: rgba(0, 0, 0, 0.45);
+	--titlebar-background: #0e1116;
+	--titlebar-background-focused: #191919;
+	--titlebar-text-color: #b4b4b4;
+	--titlebar-text-color-focused: #d5d5d5;
+
+	/* text */
+	--text-normal: #b4b4b4;
+	--text-muted: #737373;
+	--text-faint: #535353;
+	--text-on-accent: #0e1116;
+	--text-on-accent-inverted: #b4b4b4;
+	--text-accent: #df6464;
+	--text-accent-hover: #e5a72a;
+	--text-selection: rgba(223, 100, 100, 0.25);
+	--text-highlight-bg: rgba(229, 167, 42, 0.25);
+
+	/* interactive */
+	--interactive-normal: #212121;
+	--interactive-hover: #323232;
+	--interactive-accent: #df6464;
+	--interactive-accent-hover: #c53030;
+	--interactive-accent-rgb: 223, 100, 100;
+	--interactive-success: #629c7d;
+
+	/* links, tags, code */
+	--link-color: #df6464;
+	--link-color-hover: #e5a72a;
+	--link-external-color: #4a8b8b;
+	--link-external-color-hover: #629c7d;
+	--tag-color: #df6464;
+	--tag-color-hover: #e5a72a;
+	--tag-background: rgba(223, 100, 100, 0.12);
+	--tag-background-hover: rgba(229, 167, 42, 0.16);
+	--code-background: #151515;
+	--code-normal: #b4b4b4;
+	--code-comment: #535353;
+	--code-function: #d87c4a;
+	--code-important: #c53030;
+	--code-keyword: #b14242;
+	--code-operator: #d87c4a;
+	--code-property: #4a8b8b;
+	--code-punctuation: #737373;
+	--code-string: #df6464;
+	--code-tag: #c4693d;
+	--code-value: #e49a44;
+
+	/* headings */
+	--h1-color: #df6464;
+	--h2-color: #e49a44;
+	--h3-color: #629c7d;
+	--h4-color: #4a8b8b;
+	--h5-color: #b14242;
+	--h6-color: #949494;
+
+	/* graph */
+	--graph-node: #df6464;
+	--graph-node-focused: #e5a72a;
+	--graph-node-tag: #629c7d;
+	--graph-node-attachment: #4a8b8b;
+	--graph-node-unresolved: #535353;
+	--graph-line: #323232;
+
+	/* misc */
+	--checkbox-color: #df6464;
+	--checkbox-color-hover: #e5a72a;
+	--scrollbar-bg: transparent;
+	--scrollbar-thumb-bg: #323232;
+	--scrollbar-active-thumb-bg: #535353;
+	--ribbon-background: #0e1116;
+	--ribbon-background-collapsed: #0e1116;
+	--status-bar-background: #151515;
+	--status-bar-text-color: #737373;
+	--divider-color: #212121;
+	--prompt-border-color: #323232;
+	--modal-border-color: #323232;
+}
