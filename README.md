@@ -1,62 +1,62 @@
 # Teto Dots
 
-Конфиги Arch Linux + Hyprland в теме **Ashen** с сохранённым фоном `#0e1116`.
-Репозиторий содержит конфигурационные файлы и все зависимые изображения —
-без кэшей, логов, сессий, истории и секретов.
+Arch Linux + Hyprland configs in the **Ashen** theme with a custom `#0e1116` background.
+The repository contains configuration files and every referenced image —
+no caches, logs, sessions, history or secrets.
 
-<img src="assets/preview.png" alt="Превью рабочего стола" width="100%">
+<img src="assets/preview.png" alt="Desktop preview" width="100%">
 
-> Тема: [ashen.nvim](https://github.com/ficd0/ashen.nvim) и официальные
-> Ashen-extras для kitty, fuzzel, yazi, Zed.
+> Theme: [ashen.nvim](https://github.com/ficd0/ashen.nvim) and the official
+> Ashen extras for kitty, fuzzel, yazi and Zed.
 
 ---
 
-## Палитра
+## Palette
 
-| Роль | Цвет |
+| Role | Color |
 |---|---|
-| Фон | `#0e1116` |
-| Панель | `#191919` |
-| Поверхность | `#212121` |
-| Поверхность 2 | `#323232` |
-| Граница | `#535353` |
-| Текст | `#b4b4b4` |
-| Приглушённый текст | `#737373` |
-| Акцент | `#DF6464` |
-| Красный | `#B14242` |
-| Оранжевый | `#D87C4A` |
+| Background | `#0e1116` |
+| Panel | `#191919` |
+| Surface | `#212121` |
+| Surface 2 | `#323232` |
+| Border | `#535353` |
+| Text | `#b4b4b4` |
+| Muted text | `#737373` |
+| Accent | `#DF6464` |
+| Red | `#B14242` |
+| Orange | `#D87C4A` |
 | Warning | `#E5A72A` |
 | Success | `#629C7D` |
 | Info / teal | `#4A8B8B` |
 
 ---
 
-## Структура
+## Structure
 
 ```
 teto-dots/
 ├── README.md
-├── PACKAGES.md                   # полный список пакетов и источников
-├── install.sh                    # автоустановка пакетов и конфигов
+├── PACKAGES.md                   # full package/source list
+├── install.sh                    # automated package + config install
 ├── packages/
-│   ├── pacman.txt                # официальные репозитории
-│   ├── extra-pacman.txt          # без базовой системы (85)
-│   ├── base.txt                  # исключённые базовые пакеты
+│   ├── pacman.txt                # official repositories
+│   ├── extra-pacman.txt          # without the base system (85)
+│   ├── base.txt                  # excluded base packages
 │   └── aur.txt                   # AUR (yay)
 ├── assets/
-│   └── preview.png               # превью для README
+│   └── preview.png               # README preview image
 ├── fonts/
-│   └── fontawesome/              # локальные шрифты
+│   └── fontawesome/              # local fonts
 ├── themes/
-│   └── TokyoDark/                # GTK-тема (Ashen)
+│   └── TokyoDark/                # GTK theme (Ashen)
 ├── system/
-│   └── ly/config.ini             # → /etc/ly/config.ini (Ashen, без matrix)
-├── .zshrc                        # zsh + свой промпт Ashen
+│   └── ly/config.ini             # → /etc/ly/config.ini (Ashen, no matrix)
+├── .zshrc                        # zsh + custom Ashen prompt
 ├── .gtkrc-2.0                    # GTK2
 ├── .config/                      # → ~/.config
 │   ├── teto/assets/
-│   │   ├── wallpapers/night_city.jpg   # обои Hyprland/hyprlock
-│   │   └── logos/logo.png              # логотип fastfetch/neofetch
+│   │   ├── wallpapers/night_city.jpg   # Hyprland/hyprlock wallpaper
+│   │   └── logos/logo.png              # fastfetch/neofetch logo
 │   ├── hypr/                     # Hyprland (lua), hyprlock
 │   ├── kitty/
 │   ├── fuzzel/
@@ -90,61 +90,61 @@ teto-dots/
 │   ├── mimeapps.list
 │   └── user-dirs.dirs
 ├── .local/
-│   ├── bin/neofetch             # обёртка: image_backend=kitty + запрет переноса
+│   ├── bin/neofetch             # wrapper: image_backend=kitty + no line wrap
 │   └── share/
-│       ├── neofetch-shim/       # identify/convert без ImageMagick
+│       ├── neofetch-shim/       # identify/convert without ImageMagick
 │       └── PrismLauncher/themes/Ashen/
 └── extras/
-    ├── dark-reader/             # настройки Dark Reader (Zen)
-    ├── obsidian/                # тема Ashen + appearance.json
-    └── prism/                   # копия темы Prism Launcher
+    ├── dark-reader/             # Dark Reader settings (Zen)
+    ├── obsidian/                # Ashen theme + appearance.json
+    └── prism/                   # copy of the Prism Launcher theme
 ```
 
 ---
 
-## Приложения
+## Applications
 
-| Приложение | Где лежит | Что настроено |
+| Application | Location | What is configured |
 |---|---|---|
-| **Hyprland** | `.config/hypr/` | Активный `hyprland.lua`, legacy `hyprland.conf`, `hyprlock.conf`, монитор `HDMI-A-1` 1920×1080@180, scale 1, обои из `.config/teto/assets/wallpapers/` |
-| **Kitty** | `.config/kitty/kitty.conf` | Ashen, JetBrainsMono NF 11, прозрачность 0.96, padding 20, без bell |
-| **Fuzzel** | `.config/fuzzel/fuzzel.ini` | Ashen, без иконок и обводки, шрифт 16, ширина 19, почти прямые углы |
-| **Waybar** | `.config/waybar/` | Ashen, CPU/память раз в 2 с, модули arch/workspaces/clock/tray/cpu-memory/language/settings |
-| **Dunst** | `.config/dunst/dunstrc` | Уведомления в палитре Ashen |
-| **btop** | `.config/btop/` | Ashen-тема (файл исторически называется `tokyodark.theme`) |
-| **fastfetch** | `.config/fastfetch/` | Ashen, PNG-логотип `kitty-direct` 36×18, `disableLinewrap`, логотип из `.config/teto/assets/logos/` |
-| **neofetch** | `.config/neofetch/` | Ashen, PNG-логотип через kitty, `crop_mode=none`, `gap=3`, логотип из `.config/teto/assets/logos/` |
-| **cava** | `.config/cava/` | Ashen + шейдеры |
-| **Yazi** | `.config/yazi/` | Официальный flavor `ashen` |
-| **Neovim** | `.config/nvim/` | LazyVim + `ficd0/ashen.nvim`, фон `#0e1116` |
-| **Zed** | `.config/zed/` | Тема `Ashen`, шрифт JetBrainsMono NF |
-| **opencode** | `.config/opencode/` | Тема `ashen` (`cli.json`), `opencode.jsonc`, без ключей и `node_modules` |
-| **GTK 2/3/4** | `.config/gtk-*`, `.gtkrc-2.0` | Тёмная тема, Papirus-Dark, JetBrainsMono NF |
-| **Qt 5/6** | `.config/qt5ct`, `.config/qt6ct` | Fusion + цветовая схема `Gruvbox-Soft` (перекрашена в Ashen) |
-| **Kvantum** | `.config/Kvantum/` | Тема `TokyoDark` (внутри палитра Ashen) |
-| **gtklock** | `.config/gtklock/` | Ashen, layout и стили |
-| **wofi** | `.config/wofi/` | Ashen, power menu |
-| **Celluloid / mpv** | `.config/celluloid/mpv.conf` | Настройки плеера |
-| **gowall** | `.config/gowall/` | Конфиг и тема для обоев |
-| **fontconfig** | `.config/fontconfig/fonts.conf` | Шрифты и сглаживание |
-| **xsettingsd / nwg-look** | `.config/xsettingsd`, `.config/nwg-look` | GTK-настройки для XWayland |
-| **htop** | `.config/htoprc` | Настройки htop |
-| **justray** | `.config/justray/config.json` | Маршрутизация: Discord, Telegram, Codex, Zen, Vesktop — через VPN, остальное напрямую |
-| **Vesktop** | `.config/vesktop/` | `quickCss.css` в палитре Ashen + settings |
-| **Obsidian** | `extras/obsidian/` | Локальная тема `Ashen`, `appearance.json` |
-| **Prism Launcher** | `.local/share/PrismLauncher/themes/Ashen/` | Локальная тема `Ashen` |
-| **Dark Reader** | `extras/dark-reader/zen-darkreader.json` | Фон `#0e1116`, текст `#b4b4b4`, selection `#DF6464`, scrollbar `#323232` |
-| **Zsh** | `.zshrc` | Промпт `[user@pc ~]$`, цвет по элементам, p10k отключён |
-| **ly** | `system/ly/config.ini` → `/etc/ly/` | Ashen: фон `#0e1116`, текст `#b4b4b4`, рамка `#DF6464`, ошибки `#C53030`, анимация `none` (matrix отключён) |
-| **Dolphin / MIME** | `.config/dolphinrc`, `mimeapps.list`, `kdeglobals` | Ассоциации файлов и вид Dolphin |
-| **XDG-каталоги** | `.config/user-dirs.dirs` | Стандартные папки пользователя |
-| **Медиа** | `.config/teto/assets/` | `night_city.jpg` для обоев и `logo.png` для fastfetch/neofetch |
+| **Hyprland** | `.config/hypr/` | Active `hyprland.lua`, legacy `hyprland.conf`, `hyprlock.conf`, `HDMI-A-1` 1920×1080@180, scale 1, wallpaper from `.config/teto/assets/wallpapers/` |
+| **Kitty** | `.config/kitty/kitty.conf` | Ashen, JetBrainsMono NF 11, opacity 0.96, padding 20, no bell |
+| **Fuzzel** | `.config/fuzzel/fuzzel.ini` | Ashen, no icons or outline, font size 16, width 19, nearly square corners |
+| **Waybar** | `.config/waybar/` | Ashen, CPU/memory every 2 s, modules arch/workspaces/clock/tray/cpu-memory/language/settings |
+| **Dunst** | `.config/dunst/dunstrc` | Notifications in the Ashen palette |
+| **btop** | `.config/btop/` | Ashen theme (the file is historically named `tokyodark.theme`) |
+| **fastfetch** | `.config/fastfetch/` | Ashen, `kitty-direct` PNG logo 36×18, `disableLinewrap`, logo from `.config/teto/assets/logos/` |
+| **neofetch** | `.config/neofetch/` | Ashen, PNG logo via kitty, `crop_mode=none`, `gap=3`, logo from `.config/teto/assets/logos/` |
+| **cava** | `.config/cava/` | Ashen + shaders |
+| **Yazi** | `.config/yazi/` | Official `ashen` flavor |
+| **Neovim** | `.config/nvim/` | LazyVim + `ficd0/ashen.nvim`, background `#0e1116` |
+| **Zed** | `.config/zed/` | `Ashen` theme, JetBrainsMono NF font |
+| **opencode** | `.config/opencode/` | `ashen` theme (`cli.json`), `opencode.jsonc`, no keys or `node_modules` |
+| **GTK 2/3/4** | `.config/gtk-*`, `.gtkrc-2.0` | Dark theme, Papirus-Dark, JetBrainsMono NF |
+| **Qt 5/6** | `.config/qt5ct`, `.config/qt6ct` | Fusion + `Gruvbox-Soft` color scheme (repainted in Ashen) |
+| **Kvantum** | `.config/Kvantum/` | `TokyoDark` theme (Ashen palette inside) |
+| **gtklock** | `.config/gtklock/` | Ashen layout and styles |
+| **wofi** | `.config/wofi/` | Ashen power menu |
+| **Celluloid / mpv** | `.config/celluloid/mpv.conf` | Player settings |
+| **gowall** | `.config/gowall/` | Wallpaper config and theme |
+| **fontconfig** | `.config/fontconfig/fonts.conf` | Fonts and antialiasing |
+| **xsettingsd / nwg-look** | `.config/xsettingsd`, `.config/nwg-look` | GTK settings for XWayland |
+| **htop** | `.config/htoprc` | htop settings |
+| **justray** | `.config/justray/config.json` | Routing: Discord, Telegram, Codex, Zen, Vesktop go through the VPN, everything else direct |
+| **Vesktop** | `.config/vesktop/` | `quickCss.css` in the Ashen palette + settings |
+| **Obsidian** | `extras/obsidian/` | Local `Ashen` theme, `appearance.json` |
+| **Prism Launcher** | `.local/share/PrismLauncher/themes/Ashen/` | Local `Ashen` theme |
+| **Dark Reader** | `extras/dark-reader/zen-darkreader.json` | Background `#0e1116`, text `#b4b4b4`, selection `#DF6464`, scrollbar `#323232` |
+| **Zsh** | `.zshrc` | Prompt `[user@pc ~]$`, per-element colors, p10k disabled |
+| **ly** | `system/ly/config.ini` → `/etc/ly/` | Ashen: background `#0e1116`, text `#b4b4b4`, border `#DF6464`, errors `#C53030`, animation `none` (matrix disabled) |
+| **Dolphin / MIME** | `.config/dolphinrc`, `mimeapps.list`, `kdeglobals` | File associations and Dolphin appearance |
+| **XDG directories** | `.config/user-dirs.dirs` | Standard user folders |
+| **Media** | `.config/teto/assets/` | `night_city.jpg` for the wallpaper and `logo.png` for fastfetch/neofetch |
 
 ---
 
-## Установка
+## Installation
 
-Автоматически — пакеты и конфиги:
+Automatic — packages and configs:
 
 ```sh
 git clone <repo-url> ~/teto-dots
@@ -153,35 +153,34 @@ chmod +x install.sh
 ./install.sh
 ```
 
-Скрипт:
+The script:
 
-1. ставит **152 пакета** из официальных репозиториев через `pacman`
-   (или **85** с флагом `--extra-only`, без базовой системы);
-2. ставит **21 пакет** из AUR через `yay` (при отсутствии `yay` соберёт его);
-3. делает резервную копию заменяемых конфигов в
-   `~/.teto-dots-backup-ГГГГММДД-ЧЧММСС`;
-4. копирует `.config`, `.local`, `.zshrc`, `.gtkrc-2.0`, GTK-тему, шрифты
-   и тему Obsidian;
-5. подставляет ваш `$HOME` вместо `/home/ragees`;
-6. перезапускает waybar/dunst и перезагружает Hyprland, если они запущены;
-7. записывает `system/ly/config.ini` в `/etc/ly/config.ini` (через `sudo`,
-   с бэкапом `config.ini.bak-*`); тема применится после выхода из сессии.
+1. installs **152 packages** from the official repositories via `pacman`
+   (or **85** with `--extra-only`, without the base system);
+2. installs **21 packages** from the AUR via `yay` (builds `yay` if missing);
+3. backs up replaced configs to `~/.teto-dots-backup-YYYYMMDD-HHMMSS`;
+4. copies `.config`, `.local`, `.zshrc`, `.gtkrc-2.0`, the GTK theme, fonts
+   and the Obsidian theme;
+5. substitutes your `$HOME` for `/home/ragees`;
+6. restarts waybar/dunst and reloads Hyprland if they are running;
+7. writes `system/ly/config.ini` to `/etc/ly/config.ini` (via `sudo`,
+   with a `config.ini.bak-*` backup); the theme takes effect after logout.
 
-Флаги:
+Flags:
 
 ```sh
-./install.sh --packages-only   # только пакеты
-./install.sh --configs-only    # только конфиги
-./install.sh --extra-only      # без base/ядра/Xorg (106 пакетов)
-./install.sh --dry-run         # показать команды без выполнения
-./install.sh --yes             # без подтверждений
+./install.sh --packages-only   # packages only
+./install.sh --configs-only    # configs only
+./install.sh --extra-only      # skip base/kernel/Xorg (106 packages)
+./install.sh --dry-run         # print commands without running them
+./install.sh --yes             # no prompts
 ```
 
-Полный список пакетов и источников — в [`PACKAGES.md`](PACKAGES.md).
+The full package list and sources are in [`PACKAGES.md`](PACKAGES.md).
 
-### Ручная установка конфигов
+### Manual config installation
 
-Если пакеты уже стоят:
+If the packages are already installed:
 
 ```sh
 cd ~/teto-dots
@@ -199,83 +198,84 @@ mkdir -p ~/RaGeeS/.obsidian/themes
 cp -a extras/obsidian/Ashen ~/RaGeeS/.obsidian/themes/
 cp -a extras/obsidian/appearance.json ~/RaGeeS/.obsidian/
 
-# подстановка домашнего каталога
+# substitute the home directory
 grep -rIl '/home/ragees' ~/.config ~/.local 2>/dev/null | while read -r f; do
     sed -i "s|/home/ragees|$HOME|g" "$f"
 done
 
-# ly (системный конфиг)
+# ly (system config)
 sudo cp -a /etc/ly/config.ini /etc/ly/config.ini.bak
 sudo install -m 644 system/ly/config.ini /etc/ly/config.ini
 ```
 
-Изображения (обои и логотип) лежат внутри `.config/teto/assets/` и
-копируются вместе с конфигами.
+The images (wallpaper and logo) live inside `.config/teto/assets/` and are
+copied together with the configs.
 
-### После установки
+### After installation
 
-1. **Ключи opencode.** `opencode.jsonc` ссылается на
-   `~/.config/opencode/*.key`. Создайте файлы с ключами самостоятельно —
-   в репозитории их нет.
-2. **Dark Reader.** Импортируйте `extras/dark-reader/zen-darkreader.json` в
+1. **opencode keys.** `opencode.jsonc` references
+   `~/.config/opencode/*.key`. Create those files yourself — they are not
+   included in the repository.
+2. **Dark Reader.** Import `extras/dark-reader/zen-darkreader.json` in
    Dark Reader → Dev tools → Import settings.
-3. **Prism Launcher.** Тема уже лежит в
-   `~/.local/share/PrismLauncher/themes/Ashen`; выберите её в
+3. **Prism Launcher.** The theme is already in
+   `~/.local/share/PrismLauncher/themes/Ashen`; select it in
    Settings → Appearance.
-4. **Vesktop.** `quickCss.css` подключается в настройках Vesktop → Custom CSS.
-5. **Obsidian.** Выберите тему `Ashen` в Appearance.
-6. Перелогиньтесь, чтобы применились GTK/Qt-темы, шрифты и zsh.
+4. **Vesktop.** `quickCss.css` is enabled in Vesktop settings → Custom CSS.
+5. **Obsidian.** Select the `Ashen` theme in Appearance.
+6. Log out and back in so the GTK/Qt themes, fonts and zsh take effect.
 
 ---
 
-## Зависимости
+## Dependencies
 
-Полный список из 173 пакетов (или 106 без базовой системы) — в
-[`PACKAGES.md`](PACKAGES.md) и `packages/*.txt`. Основное для текущего вида:
+The full list of 173 packages (or 106 without the base system) is in
+[`PACKAGES.md`](PACKAGES.md) and `packages/*.txt`. The essentials for the
+current look:
 
 - `hyprland`, `hyprlock`, `waybar`, `dunst`, `kitty`, `fuzzel`
 - `btop`, `fastfetch`, `neofetch`, `cava`, `yazi`, `htop`
 - `neovim` (LazyVim), `zed`, `opencode`
 - `qt5ct`, `qt6ct`, `kvantum`, `nwg-look`, `xsettingsd`
 - `papirus-icon-theme`, `ttf-jetbrains-mono-nerd`
-- `awww` — установка обоев
-- `grim`, `slurp`, `hyprshot` для скриншотов
-- `kitten` (kitty) для картинок в neofetch
-- `python-pillow` для шима neofetch (`identify`)
+- `awww` — wallpaper setup
+- `grim`, `slurp`, `hyprshot` for screenshots
+- `kitten` (kitty) for images in neofetch
+- `python-pillow` for the neofetch shim (`identify`)
 
-`imagemagick` **не нужен**: neofetch использует шим из
-`.local/share/neofetch-shim`. Обёртка `.local/bin/neofetch` также отключает
-автоперенос строк (`ESC[?7l`), чтобы длинный текст не уезжал под логотип.
-
----
-
-## Что не включено
-
-- история shell (`.zsh_history`, `.bash_history`), кэши и логи;
-- браузерные профили Zen/Firefox (`zen/`, `mozilla/`) — только настройки
-  Dark Reader в `extras/`;
-- `node_modules`, `sessionData`, `Crashpad`, `Singleton*` и прочие рабочие данные;
-- ключи и токены (`*.key`, `service.json`);
-- резервные копии `*.bak`, `*.tmp*`;
-- локальные сборки и pipx-окружения (`quicksettings`, `settings-app`, `uv`,
-  `lyrics`, `maigret`) — это не пакеты, они не ставятся скриптом.
-
-Обои и логотип **включены** — они лежат в `.config/teto/assets/`.
+`imagemagick` is **not** required: neofetch uses the shim from
+`.local/share/neofetch-shim`. The `.local/bin/neofetch` wrapper also disables
+automatic line wrapping (`ESC[?7l`) so long text does not run under the logo.
 
 ---
 
-## Примечания
+## What is not included
 
-- Каталоги и файлы с именем `tokyodark`/`TokyoDark` оставлены для
-  совместимости — внутри уже палитра Ashen.
-- Hyprland 0.57+ использует `hyprland.lua`; `hyprland.conf` — legacy-копия.
-- Системный масштаб — 1×, fuzzel масштабируется отдельно (шрифт 16).
-- `justray` настроен на 5 приложений через VPN, остальной трафик — напрямую.
+- shell history (`.zsh_history`, `.bash_history`), caches and logs;
+- Zen/Firefox browser profiles (`zen/`, `mozilla/`) — only the Dark Reader
+  settings in `extras/`;
+- `node_modules`, `sessionData`, `Crashpad`, `Singleton*` and other runtime data;
+- keys and tokens (`*.key`, `service.json`);
+- backups (`*.bak`, `*.tmp*`);
+- local builds and pipx environments (`quicksettings`, `settings-app`, `uv`,
+  `lyrics`, `maigret`) — these are not packages and are not installed by the script.
+
+The wallpaper and logo **are** included — they live in `.config/teto/assets/`.
+
+---
+
+## Notes
+
+- Directories and files named `tokyodark`/`TokyoDark` are kept for
+  compatibility — they already contain the Ashen palette.
+- Hyprland 0.57+ uses `hyprland.lua`; `hyprland.conf` is a legacy copy.
+- System scale is 1×; fuzzel is scaled separately (font size 16).
+- `justray` routes 5 applications through the VPN, all other traffic goes direct.
 
 ---
 
 ## Credits
 
-- [ficd0/ashen.nvim](https://github.com/ficd0/ashen.nvim) — палитра и тема Neovim
-- Ashen-extras — kitty, fuzzel, yazi, Zed
-- [LazyVim](https://www.lazyvim.org/) — база для Neovim
+- [ficd0/ashen.nvim](https://github.com/ficd0/ashen.nvim) — palette and Neovim theme
+- Ashen extras — kitty, fuzzel, yazi, Zed
+- [LazyVim](https://www.lazyvim.org/) — Neovim base
