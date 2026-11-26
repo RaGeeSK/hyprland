@@ -10,7 +10,7 @@ Arch Linux + Hyprland dotfiles in the **Ashen** theme with a `#0e1116` backgroun
 ## Install
 
 ```sh
-git clone <repo-url> ~/teto-dots
+git clone https://github.com/RaGeeSK/hyprland.git ~/teto-dots
 cd ~/teto-dots
 ./install.sh
 ```
