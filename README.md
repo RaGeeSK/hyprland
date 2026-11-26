@@ -55,11 +55,6 @@ rest of the configs.
   custom CSS;
 - log out and back in to apply GTK/Qt themes, fonts and zsh.
 
-## Not included
-
-Shell history, caches, logs, browser profiles, keys/tokens, backups and local
-builds/pipx environments.
-
 ## Notes
 
 - `tokyodark`/`TokyoDark` names are kept for compatibility; the palette is Ashen.
