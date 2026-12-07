@@ -1,0 +1,10 @@
+[SddmGreeterTheme]
+Name=Ashen
+Description=Minimal Ashen theme for SDDM
+Author=Teto Dots
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=ashen
+Theme-API=2.0

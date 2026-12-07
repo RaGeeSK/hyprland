@@ -1,0 +1,39 @@
+{
+  "general": {
+    "refresh_hours": 6,
+    "emoji": "off",
+    "force_tty": "off",
+    "log_level": "error",
+    "probe_url": "http://www.gstatic.com/generate_204",
+    "details": {
+      "address": "on",
+      "transport": "off",
+      "protocol": "on"
+    }
+  },
+  "connection": {
+    "proxy_type": "local",
+    "port": 10808,
+    "allow_lan": "off",
+    "ip_version": "ipv4",
+    "stack": "gvisor",
+    "mtu": 9000,
+    "dns": "8.8.8.8",
+    "dns_hijack": "on"
+  },
+  "routing": {
+    "mode": "direct all",
+    "bypass_local": "on",
+    "strict_route": "on",
+    "block_quic": "off",
+    "direct": [],
+    "proxy": [
+      "/usr/bin/discord",
+      "/usr/bin/Telegram",
+      "/usr/lib/openai-codex/bin/codex",
+      "/opt/zen-browser-bin/zen-bin",
+      "/opt/vesktop/vesktop"
+    ],
+    "block": []
+  }
+}

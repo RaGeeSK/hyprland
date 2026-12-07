@@ -1,0 +1,56 @@
+# Ashen btop theme (фон #0e1116)
+
+theme[main_bg]="#0e1116"
+theme[main_fg]="#b4b4b4"
+theme[title]="#b4b4b4"
+theme[hi_fg]="#e5a72a"
+theme[selected_bg]="#212121"
+theme[selected_fg]="#e5a72a"
+theme[inactive_fg]="#737373"
+theme[graph_text]="#b4b4b4"
+theme[meter_bg]="#212121"
+theme[proc_misc]="#737373"
+
+# Box outlines
+theme[cpu_box]="#737373"
+theme[mem_box]="#737373"
+theme[net_box]="#737373"
+theme[proc_box]="#737373"
+theme[div_line]="#737373"
+
+# Temperature
+theme[temp_start]="#df6464"
+theme[temp_mid]="#e5a72a"
+theme[temp_end]="#c53030"
+
+# CPU
+theme[cpu_start]="#df6464"
+theme[cpu_mid]="#df6464"
+theme[cpu_end]="#df6464"
+
+# Memory/Disk bars
+theme[free_start]="#737373"
+theme[free_mid]="#df6464"
+theme[free_end]="#df6464"
+theme[cached_start]="#df6464"
+theme[cached_mid]="#df6464"
+theme[cached_end]="#df6464"
+theme[available_start]="#e5a72a"
+theme[available_mid]="#e5a72a"
+theme[available_end]="#e5a72a"
+theme[used_start]="#c53030"
+theme[used_mid]="#c53030"
+theme[used_end]="#c53030"
+
+# Network
+theme[upload_start]="#b4b4b4"
+theme[upload_mid]="#b4b4b4"
+theme[upload_end]="#b4b4b4"
+theme[download_start]="#df6464"
+theme[download_mid]="#df6464"
+theme[download_end]="#df6464"
+
+# Process list
+theme[process_start]="#df6464"
+theme[process_mid]="#df6464"
+theme[process_end]="#df6464"

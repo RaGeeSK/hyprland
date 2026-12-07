@@ -1,0 +1,8 @@
+[General]
+ColorScheme=Gruvbox-Soft
+
+[KDE]
+widgetStyle=Fusion
+
+[Qt]
+style=Fusion

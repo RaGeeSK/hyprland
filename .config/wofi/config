@@ -1,0 +1,7 @@
+allow_images=true
+show_all=true
+term=kitty
+width=22%
+height=40%
+location=0
+sort_order=alphabetical

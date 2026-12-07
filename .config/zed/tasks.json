@@ -1,0 +1,8 @@
+[
+  {
+    "label": "clang++ build & run",
+    "command": "clang++ -std=c++20 -Wall -Wextra -g \"$ZED_FILE\" -o \"$ZED_DIRNAME/$ZED_STEM\" && \"$ZED_DIRNAME/$ZED_STEM\"",
+    "use_new_terminal": false,
+    "reveal": "always"
+  }
+]

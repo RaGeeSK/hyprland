@@ -1,0 +1,94 @@
+{
+  "layer": "top",
+  "position": "top",
+  "margin-top": 5,
+  "margin-left": 10,
+  "margin-right": 10,
+  "spacing": 4,
+  "reload_style_on_change": true,
+
+  "modules-left": ["custom/arch", "hyprland/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["tray", "group/cpu-memory", "hyprland/language", "custom/settings"],
+
+  "tray": {
+    "spacing": 4,
+  },
+
+  "bluetooth": {
+    "format": " ",
+    "format-connected": " ",
+    "format-disabled": "",
+    "format-off": "",
+    "format-no-controller": "",
+    "tooltip-format": "{controller_alias}",
+    "tooltip-format-connected": "{controller_alias}\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "on-click": "kitty -e bluetoothctl",
+    "on-click-right": "bluetoothctl power off"
+  },
+
+  "custom/arch": {
+    "format": "  ",
+    "tooltip": false,
+    "interval": "once",
+    "on-click": "fuzzel"
+  },
+
+  "custom/settings": {
+    "format": "<span font='Font Awesome 6 Free'>\uf0c9</span>",
+    "interval": "once",
+    "on-click": "__HOME__/.local/bin/quicksettings"
+  },
+
+  "hyprland/language": {
+    "format": "<span font='Font Awesome 6 Free' rise='-1536'>\uf11c</span> {short}",
+    "on-click": "hyprctl switchxkblayout current next",
+  },
+
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      "1": "<span font='Font Awesome 6 Free Solid'>\uf121</span>",
+      "2": "<span font='Font Awesome 6 Brands'>\uf269</span>",
+      "3": "<span font='Font Awesome 6 Free Solid'>\uf001</span>",
+      "4": "<span font='Font Awesome 6 Free Solid'>\uf233</span>",
+      "5": "<span font='Font Awesome 6 Brands'>\uf09b</span>",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10"
+    },
+    "on-click": "hyprctl eval 'hl.dispatch(hl.dsp.focus({ workspace = \"{name}\" }))'",
+    "sort-by-number": true,
+    "persistent-workspaces": {
+      "*": ["1", "2", "3", "4", "5"],
+    },
+    "all-outputs": false,
+  },
+
+  "cpu": {
+    "format": "<span font='Font Awesome 6 Free'>\uf2db</span> {usage}%",
+    "interval": 2,
+    "tooltip": true,
+  },
+
+  "memory": {
+    "format": "<span font='Font Awesome 6 Free'>\uf538</span> {used:.1f} GB",
+    "unit": "GB",
+    "interval": 2,
+    "tooltip": true,
+  },
+
+  "group/cpu-memory": {
+    "orientation": "horizontal",
+    "modules": ["cpu", "memory"],
+  },
+
+  "clock": {
+    "format": "<span font='Font Awesome 6 Free'>\uf017</span>  {:%H:%M}",
+    "format-alt": "  {:%d/%m/%Y}",
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+  },
+}

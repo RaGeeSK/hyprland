@@ -1,0 +1,84 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 600;
+}
+
+window {
+    margin: 0;
+    border: 1px solid rgba(33, 33, 33, 0.6);
+    border-radius: 12px;
+    background-color: rgba(25, 25, 25, 0.96);
+}
+
+#input {
+    margin: 8px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    background-color: rgba(33, 33, 33, 0.6);
+    color: #b4b4b4;
+}
+
+#input:focus {
+    background-color: rgba(33, 33, 33, 0.8);
+}
+
+#scroll {
+    margin: 4px;
+    border: none;
+}
+
+#inner-box {
+    border: none;
+    background-color: transparent;
+}
+
+#outer-box {
+    border: none;
+    background-color: transparent;
+    margin: 4px;
+}
+
+#entry {
+    margin: 2px 4px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #b4b4b4;
+}
+
+#entry:selected {
+    background-color: rgba(223, 100, 100, 0.22);
+    color: #b4b4b4;
+    outline: none;
+}
+
+#entry:focus {
+    outline: none;
+}
+
+#text {
+    margin: 0 8px;
+    color: #b4b4b4;
+}
+
+#text:selected {
+    color: #b4b4b4;
+}
+
+#img {
+    margin-right: 8px;
+}
+
+/* --- powermenu: collapse the hidden search box so it reserves no space --- */
+#input {
+    min-height: 0;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    border: none;
+    font-size: 0;
+}

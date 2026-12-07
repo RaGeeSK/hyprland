@@ -1,0 +1,103 @@
+/* Ashen: the same palette and font as the Hyprland desktop. */
+:root {
+    --encore-body-font-stack: "JetBrainsMono Nerd Font", monospace;
+    --encore-title-font-stack: "JetBrainsMono Nerd Font", monospace;
+    --encore-variable-font-stack: "JetBrainsMono Nerd Font", monospace;
+    --main-color: var(--spice-main);
+    --spice-font: "JetBrainsMono Nerd Font", monospace;
+}
+
+.encore-dark-theme,
+.encore-dark-theme .encore-base-set {
+    --background-base: #0e1116;
+    --background-highlight: #191919;
+    --background-press: #212121;
+    --background-elevated-base: #191919;
+    --background-elevated-highlight: #212121;
+    --background-elevated-press: #282828;
+    --background-tinted-base: rgba(180, 180, 180, 0.06);
+    --background-tinted-highlight: rgba(180, 180, 180, 0.10);
+    --background-tinted-press: rgba(180, 180, 180, 0.14);
+    --text-base: #b4b4b4;
+    --text-subdued: #949494;
+    --text-bright-accent: #df6464;
+    --essential-base: #b4b4b4;
+    --essential-subdued: #535353;
+    --essential-bright-accent: #df6464;
+    --decorative-base: #b4b4b4;
+    --decorative-subdued: #323232;
+}
+
+.encore-bright-accent-set {
+    --background-base: #df6464;
+    --background-highlight: #e77b7b;
+    --background-press: #b14242;
+    --text-base: #0e1116;
+    --essential-base: #0e1116;
+}
+
+body,
+button,
+input,
+textarea,
+[class*="encore-text"] {
+    font-family: "JetBrainsMono Nerd Font", monospace !important;
+}
+
+body,
+.Root__top-container,
+.Root__main-view,
+.Root__nav-bar,
+.Root__now-playing-bar,
+.main-view-container,
+.main-nowPlayingBar-container,
+.main-yourLibraryX-libraryContainer {
+    background-color: var(--spice-main) !important;
+}
+
+/* Keep artwork; remove generated gradients behind the interface. */
+.main-home-homeHeader,
+.main-entityHeader-backgroundColor,
+.main-entityHeader-overlay,
+.main-actionBarBackground-background,
+.main-topBar-background,
+.main-topBar-overlay {
+    background: transparent !important;
+}
+
+.Root__main-view,
+.main-yourLibraryX-libraryContainer,
+.main-contextMenu-menu,
+.main-trackList-trackListRow {
+    border-radius: 6px !important;
+}
+
+.main-nowPlayingBar-container,
+.main-entityHeader-shadow {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.main-contextMenu-menu {
+    background: var(--spice-main-elevated) !important;
+}
+
+.progress-bar {
+    --bg-color: #535353;
+    --fg-color: #df6464;
+    --is-active-fg-color: #df6464;
+}
+
+.main-trackList-playingIcon,
+.main-trackList-trackListRow.main-trackList-selected .main-trackList-rowTitle,
+.main-trackList-trackListRow[aria-selected="true"] .main-trackList-rowTitle {
+    color: var(--spice-button) !important;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 1px solid var(--spice-button) !important;
+    outline-offset: 2px;
+}
+

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <object class="GtkBox" id="body">
+    <property name="orientation">vertical</property>
+    <property name="halign">center</property>
+    <property name="valign">center</property>
+    <property name="spacing">20</property>
+    <child>
+      <object class="GtkLabel" id="clock-label">
+        <property name="name">clock-label</property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkLabel" id="date-label">
+        <property name="name">date-label</property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkEntry" id="input-field">
+        <property name="name">input-field</property>
+        <property name="visibility">false</property>
+        <property name="placeholder-text">Password</property>
+      </object>
+    </child>
+  </object>
+</interface>

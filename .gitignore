@@ -1,0 +1,12 @@
+**/target/
+**/__pycache__/
+*.log
+*.tmp
+.env
+.env.*
+
+# Private credentials must never be published.
+*.key
+*.pem
+*.p12
+.git-credentials

@@ -19,3 +19,5 @@ yandex-music
 yay
 zen-browser-bin
 zsh-theme-powerlevel10k-git
+spotify
+spicetify-cli

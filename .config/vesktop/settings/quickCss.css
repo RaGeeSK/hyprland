@@ -1,0 +1,604 @@
+/**
+ * @name          Ashen
+ * @version       0.1
+ * @description   Ashen theme for Vesktop (background #0e1116)
+ * @author        round-panda
+ * @authorLink    https://github.com/round-panda
+ * @source        https://github.com/round-panda/gruvbox-sharp
+ */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
+.visual-refresh.theme-dark, .visual-refresh .theme-dark {
+  --__header-bar-background:    #212121     !important;
+  --background-surface-high:    #191919   !important;
+  --background-surface-higher:  #212121     !important;
+  --background-surface-highest: #535353     !important;
+  --background-base-lowest:     #0e1116 !important;
+  --background-base-lower:      #0e1116     !important;
+  --background-base-low:        #0e1116   !important;
+  --bg-surface-raised:          #212121;
+  --background-gradient-highest: #191919;
+  --background-secondary-alt:   #212121     !important;
+  --background-accent:          #535353     !important;
+  --background-mod-muted:         rgba(83, 83, 83, 0.05);
+  --background-mod-normal:        rgba(83, 83, 83, 0.15);
+  --background-mod-subtle:        rgba(83, 83, 83, 0.25) !important;
+  --background-mod-strong:        rgba(83, 83, 83, 0.45) !important;
+  --app-frame-background:     #0e1116;
+  --home-background:          #0e1116;
+  --chat-background:          #0e1116;
+  --chat-background-default:  #0e1116;
+  --chat-border:              #0e1116;
+  --chat-text-muted:          #b4b4b4;
+  --card-background-default:               #212121     !important;
+  --custom-channel-members-bg:             #0e1116;
+  --custom-status-bubble-background:       #0e1116 !important;
+  --custom-status-bubble-background-color: #0e1116     !important;
+  --border-subtle: #191919 !important;
+  --border-muted:  #212121;
+  --border-normal: #0e1116;
+  --border-strong: #0e1116;
+  --text-muted:       #b4b4b4    !important;
+  --text-link:        #df6464 !important;
+  --text-default:     #b4b4b4;
+  --text-strong:      #d5d5d5    !important;
+  --text-subtle:      #b4b4b4;
+  --text-brand:       #df6464;
+  --text-feedback-positive: #629C7D;
+  --text-feedback-critical: #c53030;
+  --text-feedback-warning:  #e5a72a;
+  --text-feedback-info:     #4A8B8B;
+  --text-status-online:  #629C7D;
+  --text-status-idle:    #e5a72a;
+  --text-status-dnd:     #c53030;
+  --text-status-offline: #b4b4b4;
+  --interactive-muted:  #737373;
+  --interactive-icon-default:        #b4b4b4 !important;
+  --interactive-icon-hover:          #b4b4b4;
+  --interactive-icon-active:         #b4b4b4;
+  --interactive-text-default:        #b4b4b4 !important;
+  --interactive-text-hover:          #b4b4b4;
+  --interactive-text-active:         #b4b4b4;
+  --interactive-background-hover:    rgba(83, 83, 83, 0.15);
+  --interactive-background-selected: rgba(83, 83, 83, 0.2);
+  --interactive-background-active:   rgba(180, 180, 180, 0.17);
+  --channels-default:              #b4b4b4   !important;
+  --channel-icon:                  #b4b4b4   !important;
+  --channel-text-area-placeholder: rgba(180, 180, 180, 0.5);
+  --channeltextarea-background:    #0e1116;
+  --control-brand-foreground:     #df6464;
+  --control-brand-foreground-new: #df6464;
+  --brand-100: #e5e5e5;
+  --brand-130: #e5e5e5;
+  --brand-160: #e5e5e5;
+  --brand-200: #d5d5d5;
+  --brand-230: #d5d5d5;
+  --brand-260: #d5d5d5;
+  --brand-300: #4ac4c4;
+  --brand-330: #4ac4c4;
+  --brand-360: #4ac4c4;
+  --brand-400: #4ac4c4;
+  --brand-430: #4a8b8b;
+  --brand-460: #a7a7a7;
+  --brand-500: #df6464 !important;
+  --brand-530: #df6464;
+  --brand-560: #df6464;
+  --brand-600: #df6464;
+  --brand-630: #4a8b8b;
+  --brand-660: #3a6e6e;
+  --brand-700: #3a6e6e;
+  --brand-730: #3a6e6e;
+  --brand-760: #1a3f3f;
+  --brand-800: #1a3f3f;
+  --brand-830: #1a3f3f;
+  --brand-860: #1a3f3f;
+  --brand-900: #1a3f3f;
+  --brand-05a: rgba(223, 100, 100, 0.05);
+  --brand-10a: rgba(223, 100, 100, 0.1);
+  --brand-15a: rgba(223, 100, 100, 0.15);
+  --brand-20a: rgba(223, 100, 100, 0.2);
+  --brand-25a: rgba(223, 100, 100, 0.25);
+  --brand-30a: rgba(223, 100, 100, 0.3);
+  --brand-35a: rgba(223, 100, 100, 0.35);
+  --brand-40a: rgba(223, 100, 100, 0.4);
+  --brand-45a: rgba(223, 100, 100, 0.45);
+  --brand-50a: rgba(223, 100, 100, 0.5);
+  --brand-55a: rgba(223, 100, 100, 0.55);
+  --brand-60a: rgba(223, 100, 100, 0.6);
+  --brand-65a: rgba(223, 100, 100, 0.65);
+  --brand-70a: rgba(223, 100, 100, 0.7);
+  --brand-75a: rgba(223, 100, 100, 0.75);
+  --brand-80a: rgba(223, 100, 100, 0.8);
+  --brand-85a: rgba(223, 100, 100, 0.85);
+  --brand-90a: rgba(223, 100, 100, 0.9);
+  --brand-95a: rgba(223, 100, 100, 0.95);
+  --opacity-blurple-8:  rgba(223, 100, 100, 0.08);
+  --opacity-blurple-16: rgba(223, 100, 100, 0.16);
+  --opacity-blurple-24: rgba(223, 100, 100, 0.24);
+  --opacity-blurple-32: rgba(223, 100, 100, 0.32);
+  --opacity-blurple-60: rgba(223, 100, 100, 0.6);
+  --blurple-50:         #df6464;
+  --blurple-60:         #b4b4b4;
+  --control-primary-background-default: #df6464;
+  --control-primary-background-hover:   #df6464;
+  --control-primary-background-active:  #df6464;
+  --control-secondary-background-default: #535353 !important;
+  --control-secondary-background-hover:   #737373;
+  --control-secondary-background-active:  #737373;
+  --control-secondary-border-default:     #535353;
+  --control-secondary-text-default:       #b4b4b4 !important;
+  --control-secondary-text-hover:         #b4b4b4;
+  --control-critical-primary-background-default:   #c53030;
+  --control-critical-primary-background-hover:     #c53030;
+  --control-critical-primary-background-active:    #c53030;
+  --control-critical-primary-text-default:         #0e1116;
+  --control-critical-primary-text-hover:           #0e1116;
+  --control-critical-secondary-background-default: transparent;
+  --control-critical-secondary-background-hover:   rgba(197, 48, 48, 0.15);
+  --control-critical-secondary-background-active:  rgba(197, 48, 48, 0.2);
+  --control-critical-secondary-border-default:     #c53030;
+  --control-critical-secondary-border-hover:       #c53030;
+  --control-critical-secondary-border-active:      #c53030;
+  --control-critical-secondary-text-default:       #b4b4b4;
+  --control-critical-secondary-text-hover:         #0e1116;
+  --control-critical-secondary-text-active:        #0e1116;
+  --control-connected-background-default: #629C7D;
+  --control-connected-background-hover:   #e5a72a;
+  --control-connected-background-active:  #629C7D;
+  --control-connected-border-default:     #629C7D;
+  --control-connected-border-hover:       #e5a72a;
+  --control-connected-border-active:      #e5a72a;
+  --button-outline-primary-text:           #b4b4b4;
+  --button-outline-brand-text:             #b4b4b4;
+  --button-outline-brand-background-hover: rgba(223, 100, 100, 0.3);
+  --button-outline-brand-border-active:    #df6464;
+  --status-positive:            #629C7D;
+  --status-positive-background: #629C7D;
+  --status-positive-text:       #0e1116;
+  --status-warning:             #e5a72a;
+  --status-warning-background:  #e5a72a;
+  --status-warning-text:        #0e1116;
+  --status-danger:              #c53030;
+  --icon-status-online:  #629C7D;
+  --icon-status-idle:    #e5a72a;
+  --icon-status-dnd:     #c53030;
+  --icon-status-offline: #b4b4b4;
+  --background-feedback-positive:     rgba(98, 156, 125, 0.15);
+  --background-feedback-warning:      rgba(229, 167, 42, 0.15);
+  --background-feedback-critical:     rgba(197, 48, 48, 0.15);
+  --background-feedback-info:         rgba(74, 139, 139, 0.15);
+  --background-feedback-notification: #c53030;
+  --badge-notification-background:    #c53030;
+  --icon-feedback-positive:     #629C7D;
+  --icon-feedback-warning:      #e5a72a;
+  --icon-feedback-critical:     #c53030;
+  --icon-feedback-info:         #4A8B8B;
+  --icon-feedback-notification: #c53030;
+  --notice-background-critical: #c53030;
+  --notice-background-info:     #4A8B8B;
+  --notice-background-positive: #629C7D;
+  --notice-background-warning:  #e5a72a;
+  --notice-text-critical:       #0e1116;
+  --notice-text-info:           #0e1116;
+  --notice-text-positive:       #0e1116;
+  --notice-text-warning:        #0e1116;
+  --mention-foreground:           #e5a72a;
+  --mention-background:           rgba(229, 167, 42, 0.3);
+  --message-mentioned-background-default: rgba(229, 167, 42, 0.07);
+  --message-mentioned-background-hover:   rgba(229, 167, 42, 0.05);
+  --message-automod-background-default:   rgba(197, 48, 48, 0.05);
+  --message-automod-background-hover:     rgba(197, 48, 48, 0.1);
+  --message-highlight-background-default: rgba(229, 167, 42, 0.08);
+  --message-highlight-background-hover:   rgba(229, 167, 42, 0.06);
+  --message-reacted-background-default:   rgba(223, 100, 100, 0.3) !important;
+  --message-reacted-text-default:         #df6464;
+  --message-background-hover:             rgba(14, 17, 22, 0.15) !important;
+  --background-code:             #0e1116;
+  --spoiler-revealed-background: #212121;
+  --spoiler-hidden-background:   #535353;
+  --__spoiler-background-color--hidden: #535353;
+  --__spoiler-warning-background-color: #737373;
+  --input-background-default:       #0e1116;
+  --input-text-default:             #b4b4b4;
+  --input-placeholder-text-default: rgba(180, 180, 180, 0.5);
+  --input-border-default:           #535353;
+  --icon-muted:       #737373   !important;
+  --icon-voice-muted: #c53030;
+  --icon-default:     #b4b4b4;
+  --icon-strong:      #d5d5d5;
+  --icon-subtle:      #b4b4b4;
+  --scrollbar-thin-thumb:                 #535353;
+  --scrollbar-thin-track:                 transparent;
+  --scrollbar-auto-thumb:                 #535353;
+  --scrollbar-auto-track:                 #0e1116;
+  --scrollbar-auto-scrollbar-color-thumb: #535353;
+  --scrollbar-auto-scrollbar-color-track: #0e1116;
+  --user-profile-overlay-background:       #191919;
+  --user-profile-overlay-background-hover: #212121;
+  --modal-background:        #191919 !important;
+  --modal-footer-background: #191919;
+  --logo-primary:                  #DF6464;
+  --__adaptive-focus-ring-color:   #df6464;
+  --textbox-markdown-syntax:       #737373;
+  --checkbox-border-default:       #737373;
+  --checkbox-icon-active:          #0e1116;
+  --radio-thumb-background-active: #0e1116;
+  --plum-23:                       #191919;
+  --badge-text-brand:              #0e1116;
+  --white:     #b4b4b4;
+  --white-500: #b4b4b4;
+  --black-500: #0e1116;
+  --green-360:  #629C7D;
+  --green-300:  #629C7D;
+  --yellow-360: #e5a72a;
+  --yellow-300: #e5a72a;
+  --red-400:    #c53030;
+  --red-430:    #c53030;
+  --red-500:    #c53030;
+  --blue-500:   #4A8B8B;
+  --blue-530:   #4A8B8B;
+  --primary-100: #b4b4b4;
+  --primary-200: #b4b4b4;
+  --primary-300: #b4b4b4;
+  --primary-400: #b4b4b4;
+  --primary-630: #212121;
+  --primary-700: #535353;
+  --primary-800: #0e1116;
+  --twitch:      #b4b4b4;
+  --playstation: #df6464;
+  --spotify:     #df6464;
+  --guild-boosting-pink:   #df6464;
+  --guild-boosting-blue:   #df6464;
+  --guild-boosting-purple: #b4b4b4;
+  --premium-perk-yellow:                    #e5a72a;
+  --premium-perk-purple:                    #b4b4b4;
+  --premium-perk-dark-blue:                 #df6464;
+  --premium-perk-light-blue:                #df6464;
+  --premium-perk-blue:                      #df6464;
+  --premium-perk-green:                     #df6464;
+  --premium-perk-pink:                      #b4b4b4;
+  --premium-perk-orange:                    #e5a72a;
+  --premium-tier-0-blue:                    #df6464;
+  --premium-tier-0-purple:                  #b4b4b4;
+  --premium-tier-1-blue-for-gradients:      #df6464;
+  --premium-tier-1-dark-blue-for-gradients: #df6464;
+  --premium-tier-2-purple-for-gradients:    #b4b4b4;
+  --premium-tier-2-purple-for-gradients-2:  #b4b4b4;
+  --premium-tier-2-pink-for-gradients:      #b4b4b4;
+}
+
+.visual-refresh.theme-dark :is( button[class*="button_"][class*="lookFilled_"][class*="colorGreen_"], button[class*="colorable_"][class*="join_"]    ), .visual-refresh .theme-dark :is( button[class*="button_"][class*="lookFilled_"][class*="colorGreen_"], button[class*="colorable_"][class*="join_"]    ) {
+  color: #0e1116 !important;
+}
+
+.visual-refresh.theme-dark :is( div[class^="item_"][class*="addFriend_"], div[class^="numberBadge_"][style*="background-color: var(--background-feedback-notification);"], div[class^="numberBadge_"][style*="background-color: var(--badge-notification-background);"], div[class*="iconBadge_"][class*="isCurrentUserConnected_"], span[class*="botTag_"], span[class^="unreadPill_"], div[class^="listItem_"] div[class^="wrapper_"] [class*="selected_"], div[class^="icon_"][class*="noIcon_"], button[class^="container_"] > div[class^="icon_"] > svg, div[class^="newBadge_"], button[class*="button_"][class*="lookFilled_"][class*="colorRed_"], button[class*="button_"][class*="lookFilled_"][class*="colorGreen_"], button[class*="button_"][class*="lookFilled_"][class*="colorLink_"], button[class*="button_"][class*="lookFilled_"][class*="colorBrand_"], button[class*="colorable_"][class*="join_"], svg[class^="status_"], svg[class^="dots_"], div[class*="textBadge_"][class*="base_"], svg[class^="descriptionIcon_"], div[class^="uploadDropModal_"], svg[class^="stepIcon_"], svg[class^="activeIcon_"], div[class*="tooltipBrand_"], div[class*="tooltipGreen_"], span[class*="planOptionDiscount_"], div[class*="memberCount_"], svg[class*="flowerStar_"] + div[class*="childContainer_"], div[class*="streamerModeEnabledBtn_"], div[class*="nowPlaying_"], div[class^="pageControlContainer_"],      [class*="notice_"][class*="colorBrand_"],      [class*="colorStreamerMode_"],      [class*="colorSpotify_"],      [class*="colorPremium_"],      [class*="colorPlayStation_"], .interactive:hover    ), .visual-refresh .theme-dark :is( div[class^="item_"][class*="addFriend_"], div[class^="numberBadge_"][style*="background-color: var(--background-feedback-notification);"], div[class^="numberBadge_"][style*="background-color: var(--badge-notification-background);"], div[class*="iconBadge_"][class*="isCurrentUserConnected_"], span[class*="botTag_"], span[class^="unreadPill_"], div[class^="listItem_"] div[class^="wrapper_"] [class*="selected_"], div[class^="icon_"][class*="noIcon_"], button[class^="container_"] > div[class^="icon_"] > svg, div[class^="newBadge_"], button[class*="button_"][class*="lookFilled_"][class*="colorRed_"], button[class*="button_"][class*="lookFilled_"][class*="colorGreen_"], button[class*="button_"][class*="lookFilled_"][class*="colorLink_"], button[class*="button_"][class*="lookFilled_"][class*="colorBrand_"], button[class*="colorable_"][class*="join_"], svg[class^="status_"], svg[class^="dots_"], div[class*="textBadge_"][class*="base_"], svg[class^="descriptionIcon_"], div[class^="uploadDropModal_"], svg[class^="stepIcon_"], svg[class^="activeIcon_"], div[class*="tooltipBrand_"], div[class*="tooltipGreen_"], span[class*="planOptionDiscount_"], div[class*="memberCount_"], svg[class*="flowerStar_"] + div[class*="childContainer_"], div[class*="streamerModeEnabledBtn_"], div[class*="nowPlaying_"], div[class^="pageControlContainer_"],      [class*="notice_"][class*="colorBrand_"],      [class*="colorStreamerMode_"],      [class*="colorSpotify_"],      [class*="colorPremium_"],      [class*="colorPlayStation_"], .interactive:hover    ) {
+  --white:     #e5a72a;
+  --white-500: #e5a72a;
+}
+
+.visual-refresh.theme-dark ::selection, .visual-refresh .theme-dark ::selection {
+  background-color: rgba(223, 100, 100, 0.6);
+}
+
+.visual-refresh.theme-dark button.vc-btn-primary, .visual-refresh .theme-dark button.vc-btn-primary {
+  color: #e5a72a !important;
+  background-color: #df6464 !important;
+}
+
+.visual-refresh.theme-dark button.vc-btn-primary:hover, .visual-refresh.theme-dark button.vc-btn-primary:active, .visual-refresh .theme-dark button.vc-btn-primary:hover, .visual-refresh .theme-dark button.vc-btn-primary:active {
+  background-color: #df6464 !important;
+}
+
+.visual-refresh.theme-dark button.vc-btn-positive, .visual-refresh .theme-dark button.vc-btn-positive {
+  color: #0e1116 !important;
+}
+
+.visual-refresh.theme-dark button[class^="button_"][class*=" primary_"], .visual-refresh .theme-dark button[class^="button_"][class*=" primary_"] {
+  color: #e5a72a !important;
+  background-color: #df6464 !important;
+}
+
+.visual-refresh.theme-dark button[class^="button_"][class*=" primary_"]:hover, .visual-refresh.theme-dark button[class^="button_"][class*=" primary_"]:active, .visual-refresh .theme-dark button[class^="button_"][class*=" primary_"]:hover, .visual-refresh .theme-dark button[class^="button_"][class*=" primary_"]:active {
+  background-color: #df6464 !important;
+}
+
+.visual-refresh.theme-dark label[class^="container_"] > div[data-mana-component="switch"], .visual-refresh .theme-dark label[class^="container_"] > div[data-mana-component="switch"] {
+  background-color: #737373 !important;
+  border: unset !important;
+  transition: background-color 0.2s;
+}
+
+.visual-refresh.theme-dark label[class^="container_"] > div[data-mana-component="switch"]:hover, .visual-refresh .theme-dark label[class^="container_"] > div[data-mana-component="switch"]:hover {
+  background-color: #535353 !important;
+}
+
+.visual-refresh.theme-dark label[class^="container_"] > div[data-mana-component="switch"] > svg > rect, .visual-refresh .theme-dark label[class^="container_"] > div[data-mana-component="switch"] > svg > rect {
+  fill: #b4b4b4;
+  transition: fill 0.2s;
+}
+
+.visual-refresh.theme-dark label[class^="container_"] > div[data-mana-component="switch"]:has(+ span > input:checked), .visual-refresh .theme-dark label[class^="container_"] > div[data-mana-component="switch"]:has(+ span > input:checked) {
+  background-color: #df6464 !important;
+}
+
+.visual-refresh.theme-dark label[class^="container_"] > div[data-mana-component="switch"]:has(+ span > input:checked):hover, .visual-refresh .theme-dark label[class^="container_"] > div[data-mana-component="switch"]:has(+ span > input:checked):hover {
+  background-color: #df6464 !important;
+}
+
+.visual-refresh.theme-dark label[class^="container_"] > div[data-mana-component="switch"]:has(+ span > input:checked) > svg > rect, .visual-refresh .theme-dark label[class^="container_"] > div[data-mana-component="switch"]:has(+ span > input:checked) > svg > rect {
+  fill: #0e1116;
+}
+
+.visual-refresh.theme-dark div.vc-switch-container, .visual-refresh .theme-dark div.vc-switch-container {
+  --primary-400: #737373;
+}
+
+.visual-refresh.theme-dark div.vc-switch-container svg.vc-switch-slider > rect, .visual-refresh .theme-dark div.vc-switch-container svg.vc-switch-slider > rect {
+  fill: #b4b4b4;
+  transition: fill 0.2s;
+}
+
+.visual-refresh.theme-dark div.vc-switch-container.vc-switch-checked > svg.vc-switch-slider > rect, .visual-refresh .theme-dark div.vc-switch-container.vc-switch-checked > svg.vc-switch-slider > rect {
+  fill: #0e1116;
+}
+
+#app-mount {
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  letter-spacing: -0.01em;
+}
+
+#app-mount [class*="markup"],
+#app-mount [class*="markup"] *,
+#app-mount [class*="messageContent"],
+#app-mount [class*="messageContent"] * {
+  font-family: 'IBM Plex Sans', sans-serif;
+  letter-spacing: 0;
+}
+
+[role="textbox"],
+[role="textbox"] *,
+[data-slate-editor],
+[data-slate-editor] * {
+  font-family: 'IBM Plex Sans', sans-serif !important;
+  letter-spacing: 0 !important;
+}
+
+div[class*="accountProfileCard_"] *,
+div[class*="nameTag_"] *,
+div[class*="customStatus_"] * {
+  font-family: 'IBM Plex Sans', sans-serif !important;
+  letter-spacing: 0 !important;
+  line-height: normal !important;
+}
+
+code,
+pre,
+#app-mount [class*="markup"] code,
+#app-mount [class*="markup"] pre {
+  font-family: 'IBM Plex Mono', monospace !important;
+  background-color: #0e1116 !important;
+  border: 1px solid #535353 !important;
+}
+
+.visual-refresh.theme-dark.hljs, .visual-refresh .theme-dark.hljs {
+  color: #b4b4b4;
+  background: #0e1116;
+}
+
+.visual-refresh.theme-dark .hljs-keyword, .visual-refresh .theme-dark .hljs-keyword {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-built_in, .visual-refresh .theme-dark .hljs-built_in {
+  color: #c53030;
+}
+
+.visual-refresh.theme-dark .hljs-type, .visual-refresh .theme-dark .hljs-type {
+  color: #e5a72a;
+}
+
+.visual-refresh.theme-dark .hljs-literal, .visual-refresh .theme-dark .hljs-literal {
+  color: #e5a72a;
+}
+
+.visual-refresh.theme-dark .hljs-number, .visual-refresh .theme-dark .hljs-number {
+  color: #e5a72a;
+}
+
+.visual-refresh.theme-dark .hljs-operator, .visual-refresh .theme-dark .hljs-operator {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-punctuation, .visual-refresh .theme-dark .hljs-punctuation {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-property, .visual-refresh .theme-dark .hljs-property {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-regexp, .visual-refresh .theme-dark .hljs-regexp {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-string, .visual-refresh .theme-dark .hljs-string {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-char.escape_, .visual-refresh .theme-dark .hljs-char.escape_ {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-subst, .visual-refresh .theme-dark .hljs-subst {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-symbol, .visual-refresh .theme-dark .hljs-symbol {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-variable, .visual-refresh .theme-dark .hljs-variable {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-variable.language_, .visual-refresh .theme-dark .hljs-variable.language_ {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-variable.constant_, .visual-refresh .theme-dark .hljs-variable.constant_ {
+  color: #e5a72a;
+}
+
+.visual-refresh.theme-dark .hljs-title, .visual-refresh .theme-dark .hljs-title {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-title.class_, .visual-refresh .theme-dark .hljs-title.class_ {
+  color: #e5a72a;
+}
+
+.visual-refresh.theme-dark .hljs-title.function_, .visual-refresh .theme-dark .hljs-title.function_ {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-params, .visual-refresh .theme-dark .hljs-params {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-comment, .visual-refresh .theme-dark .hljs-comment {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-doctag, .visual-refresh .theme-dark .hljs-doctag {
+  color: #c53030;
+}
+
+.visual-refresh.theme-dark .hljs-meta, .visual-refresh .theme-dark .hljs-meta {
+  color: #e5a72a;
+}
+
+.visual-refresh.theme-dark .hljs-section, .visual-refresh .theme-dark .hljs-section {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-tag, .visual-refresh .theme-dark .hljs-tag {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-name, .visual-refresh .theme-dark .hljs-name {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-attr, .visual-refresh .theme-dark .hljs-attr {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-attribute, .visual-refresh .theme-dark .hljs-attribute {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-bullet, .visual-refresh .theme-dark .hljs-bullet {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-code, .visual-refresh .theme-dark .hljs-code {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-emphasis, .visual-refresh .theme-dark .hljs-emphasis {
+  color: #c53030;
+  font-style: italic;
+}
+
+.visual-refresh.theme-dark .hljs-strong, .visual-refresh .theme-dark .hljs-strong {
+  color: #c53030;
+  font-weight: bold;
+}
+
+.visual-refresh.theme-dark .hljs-formula, .visual-refresh .theme-dark .hljs-formula {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-link, .visual-refresh .theme-dark .hljs-link {
+  color: #b4b4b4;
+  font-style: italic;
+}
+
+.visual-refresh.theme-dark .hljs-quote, .visual-refresh .theme-dark .hljs-quote {
+  color: #df6464;
+  font-style: italic;
+}
+
+.visual-refresh.theme-dark .hljs-selector-tag, .visual-refresh .theme-dark .hljs-selector-tag {
+  color: #e5a72a;
+}
+
+.visual-refresh.theme-dark .hljs-selector-id, .visual-refresh .theme-dark .hljs-selector-id {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-selector-class, .visual-refresh .theme-dark .hljs-selector-class {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-selector-attr, .visual-refresh .theme-dark .hljs-selector-attr {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-selector-pseudo, .visual-refresh .theme-dark .hljs-selector-pseudo {
+  color: #df6464;
+}
+
+.visual-refresh.theme-dark .hljs-template-tag, .visual-refresh .theme-dark .hljs-template-tag {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-template-variable, .visual-refresh .theme-dark .hljs-template-variable {
+  color: #b4b4b4;
+}
+
+.visual-refresh.theme-dark .hljs-addition, .visual-refresh .theme-dark .hljs-addition {
+  color: #df6464;
+  background: rgba(223, 100, 100, 0.15);
+}
+
+.visual-refresh.theme-dark .hljs-deletion, .visual-refresh .theme-dark .hljs-deletion {
+  color: #c53030;
+  background: rgba(197, 48, 48, 0.15);
+}
+
+:is(.visual-refresh.theme-dark, .visual-refresh .theme-dark) button[class*="button_"][class*="lookFilled_"][class*="colorBrand_"] {
+  background-color: #191919 !important;
+  color: #e5a72a !important;
+}
+
+:is(.visual-refresh.theme-dark, .visual-refresh .theme-dark) button[class*="button_"][class*="lookFilled_"][class*="colorBrand_"]:hover {
+  background-color: #df6464 !important;
+}
+
+section[class*="panels_"] {
+  background-color: #0e1116 !important;
+}
+
+[class^="privateChannels_"] button:has([class^="buttonChildrenWrapper_"]) {
+  background-color: #0e1116 !important;
+}
+
+div[class*="reaction_"] {
+  background-color: #212121 !important;
+  border: 1px solid #535353 !important;
+}
+
+div[class*="reactionMe_"] {
+  background-color: rgba(223, 100, 100, 0.2) !important;
+  border: 1px solid #df6464 !important;
+}
+
+div[class*="newMessagesBar_"] {
+  background-color: #df6464 !important;
+}
+
+.bd-addon-list .bd-addon-card {
+  border: 1px solid #535353;
+  background-color: #191919;
+  margin-bottom: 18px;
+}

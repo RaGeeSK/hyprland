@@ -1,0 +1,7 @@
+ctranslate2==4.9.1
+lingua-language-detector==2.1.1
+numpy==2.4.6
+Pillow==13.0.0
+PyYAML==6.0.4
+sentencepiece==0.2.3
+tesserocr==2.13.0

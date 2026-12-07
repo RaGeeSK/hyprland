@@ -1,0 +1,1958 @@
+{
+  ".config/Kvantum/TokyoDark/TokyoDark.kvconfig": {
+    "sha256": "9081b861761522b1a4475a8adb4547d42a7a10f7130717ed81a7edcf10e81d4b"
+  },
+  ".config/Kvantum/TokyoDark/TokyoDark.svg": {
+    "sha256": "9d7e41b6b141c638d0b7f3c2f6ab37e945982fa7c02ab43183b71a4c0a4c9e40"
+  },
+  ".config/Kvantum/kvantum.kvconfig": {
+    "sha256": "634ede077c00081c07f2d9a7b4441a313f76e951f9e6cb31bd20093b02cc95fb"
+  },
+  ".config/btop/btop.conf": {
+    "sha256": "77167e4dafb44a9ce4700d0ed3f3b4a0362eae34baf651a402598890a2cb9c54"
+  },
+  ".config/btop/themes/tokyodark.theme": {
+    "sha256": "3bef4051fd1b6c57328776028a9ba80f43dfd0addffcc92ceb355cec3070acea"
+  },
+  ".config/cava/config": {
+    "sha256": "17c55904505e38b13c1cbfe56bbef0e020853acd2623c665b0f522ce97232f4e"
+  },
+  ".config/cava/shaders/bar_spectrum.frag": {
+    "sha256": "93b37f029b0107200598bfc3da3b7eeafeb84709a26372856281c67eb68e3917"
+  },
+  ".config/cava/shaders/eye_of_phi.frag": {
+    "sha256": "6c8cdc5f402dd03b30fbf608892b93583cbc79cb7b11dc1d3c5fca85a71a50ab"
+  },
+  ".config/cava/shaders/northern_lights.frag": {
+    "sha256": "6f1db345afb41b08d1dc91e2b5624bdf2779c35a12efac5e2ab7c0b324360971"
+  },
+  ".config/cava/shaders/orion_circle.frag": {
+    "sha256": "2690453531d3720b3a3dc7574c5b7f6a9551a3550fcae553a0f2aa7c24f693c6"
+  },
+  ".config/cava/shaders/orion_circle_rotate.frag": {
+    "sha256": "a314078479590518ce4d6dfef2ad98c7e2f41b5e673e00adb803197a6de6d9c8"
+  },
+  ".config/cava/shaders/orion_saturn_core.frag": {
+    "sha256": "5e97a9c2cf39ed5575da36b23f991fb574f091cc7e6cfb22b96f5423d1208222"
+  },
+  ".config/cava/shaders/orion_saturn_subring.frag": {
+    "sha256": "7dbc9e2a393ddad057ce8dfed31fbbab80a9c12efc6ee904fb47d7666ae42468"
+  },
+  ".config/cava/shaders/pass_through.vert": {
+    "sha256": "d9e701d971a32a1c8a459c0f08e2e0c7fbedb3eccd9bfe428bd7e60160cf1c77"
+  },
+  ".config/cava/shaders/spectrogram.frag": {
+    "sha256": "b4a2397328ce5d085059335428147667d4d626c4a99c54a2f7ff0421e5d74b0a"
+  },
+  ".config/cava/shaders/winamp_line_style_spectrum.frag": {
+    "sha256": "8f303c908f8396a9cde55e6290e49359755f6bad6c200f22d53f22a912e6660b"
+  },
+  ".config/cava/themes/solarized_dark": {
+    "sha256": "e07846878c0d8693073efa988ccbf9f60ded9b9971df971a374ad954f7ad3314"
+  },
+  ".config/cava/themes/tricolor": {
+    "sha256": "92b06d28df0d91174ab85e89d2c2aceb91eebd66bd793ffac9f0bbe97666505c"
+  },
+  ".config/celluloid/mpv.conf": {
+    "sha256": "0bc703d3ea3d018e5515e1c5d7014ab66dabdcffda564ef0af935e8697242aba"
+  },
+  ".config/dolphinrc": {
+    "sha256": "795ebeeaf058160b4366ae7b2992c6d07b979d5e12dd3dea67434c9c9b9fe126"
+  },
+  ".config/dunst/dunstrc": {
+    "sha256": "7e3978686e64eabf3f0fb866be8906f4fc3af642ed814bb76b63df2dfc62558c"
+  },
+  ".config/fastfetch/config.jsonc": {
+    "sha256": "e5119834e4984d0a50eae49b28344014eea86177d5a0be515ccb493f3792b3b5"
+  },
+  ".config/fastfetch/logos/arch-big.txt": {
+    "sha256": "d783b383619c2dd432d0c65870866c5c443b474eb0cb23c59a98815a3c0f45f4"
+  },
+  ".config/fastfetch/logos/arch.png": {
+    "sha256": "03ce7005d2764ad9203839b1b4d19f6cdabc3d4dc6de4aa7040c16bd05d5b6aa"
+  },
+  ".config/fastfetch/logos/archfetch-gradient.txt": {
+    "sha256": "f5f2f448ff6156c0cd0811f047792133601dd86af8d29791d79fd050f0ce1157"
+  },
+  ".config/fontconfig/fonts.conf": {
+    "sha256": "82bace98b486629a4dc3791946514ed2200d3dff83087621d3d33af394e164f0"
+  },
+  ".config/fuzzel/fuzzel.ini": {
+    "sha256": "f91f836aacb5a12364214fda250cd8884d919048ded73b87cbbce49bddc1fc92"
+  },
+  ".config/gowall/config.yml": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  ".config/gowall/themes/tokyodark.json": {
+    "sha256": "06becda52c2aff03a258d585ba9f88b5c95c02d18248aa0765e68cf3493a77ae"
+  },
+  ".config/gtk-3.0/settings.ini": {
+    "sha256": "4f9f5463974299cac2a62abc1c4ae04b71a7dd80e2f303400040efecd3240d44"
+  },
+  ".config/gtk-4.0/assets": {
+    "link": "../../.themes/TokyoDark/gtk-4.0/assets"
+  },
+  ".config/gtk-4.0/gtk-dark.css": {
+    "link": "../../.themes/TokyoDark/gtk-4.0/gtk-dark.css"
+  },
+  ".config/gtk-4.0/gtk.css": {
+    "link": "../../.themes/TokyoDark/gtk-4.0/gtk.css"
+  },
+  ".config/gtk-4.0/settings.ini": {
+    "sha256": "0e3e00bd16e375d8315b079ce052576591e615d7b82747868cdba71528e05c64"
+  },
+  ".config/gtklock/config.ini": {
+    "sha256": "78fc8e70c831db34d70e3d566108ca1112286ad756697f22f628c1c1f8b23885"
+  },
+  ".config/gtklock/layout.xml": {
+    "sha256": "4bd1d1d3943fe9e92c1ff93c9262da5c6b2d2978789fcf9d5654f4329d10f82d"
+  },
+  ".config/gtklock/style.css": {
+    "sha256": "40b30b3c2b36a2ba2b352d5f9ca31b2931dd6ed647e74e2e1c1e7354f52c7c12"
+  },
+  ".config/htoprc": {
+    "sha256": "23793d211f5a764bb568c25cf5036c4a5dceeee5bcfaa908330102ea3979a28b"
+  },
+  ".config/hypr/hyprland.conf": {
+    "sha256": "37d359384fdb5c8ec2f8615e1a11587e7a39d8dce6db3c9b0b9f087e6e914f5d"
+  },
+  ".config/hypr/hyprland.lua": {
+    "sha256": "5d34aee973a7900326a8d96554088ca7133867d85dcbc1f92c62ba5d023b2515"
+  },
+  ".config/hypr/hyprlock.conf": {
+    "sha256": "a0c4ff4dde5f91e13da6223048931fce2e6a788c0eebc750e0d51e1b362a556d"
+  },
+  ".config/justray/config.json": {
+    "sha256": "5fbb9f0fdbb71e824f0d8f9c8e010ddacdcfcfb120d69f728d78a61229d6c0b4"
+  },
+  ".config/kdeglobals": {
+    "sha256": "a7cbc7c23ad1de40cb5d598d2aa31019786b8ede164f47feb8376fbe4938070d"
+  },
+  ".config/kitty/kitty.conf": {
+    "sha256": "d4ea3f9ae1444e6abab47f9c82ec5c13c543eadb6d59f837267dc6cfcf3a51ce"
+  },
+  ".config/mimeapps.list": {
+    "sha256": "5e2285d8bd8d1e2fd0a3a8d0a2b7e51cd2e640a04b92bf64ee00e2d7a1054648"
+  },
+  ".config/neofetch/archfetch-gradient.txt": {
+    "sha256": "7cac8f0cce30ece2d21f77a39bc5ec8bcd2cc1433044cd26cc3706e779c35ee6"
+  },
+  ".config/neofetch/config.conf": {
+    "sha256": "54f2a7369412521cc9cdb907d99fa4c20a8d9aab7eb1504105b6b0990f70c8bd"
+  },
+  ".config/nvim/.gitignore": {
+    "sha256": "f284e46933d658c493bafc852fe1bb46f54e5dbe479c251a739139517d4683ec"
+  },
+  ".config/nvim/.neoconf.json": {
+    "sha256": "1819a5b64b71521f214b374bdb3b4dd7531a2b91b881c0803e0029811da7f3e4"
+  },
+  ".config/nvim/LICENSE": {
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  ".config/nvim/README.md": {
+    "sha256": "9969960a98455417b5f3781772f01528a64bb450e5f9db57734713ae920bd84a"
+  },
+  ".config/nvim/init.lua": {
+    "sha256": "3b2d6e9976a515b7c8df08ed7c7f61a5751e9c08a6ff5579d621b87312c9e2c6"
+  },
+  ".config/nvim/lazy-lock.json": {
+    "sha256": "27e69eb280b16ea3ceb61d75a90b1bab8bba3780274d381a253bb9c9abc602b8"
+  },
+  ".config/nvim/lazyvim.json": {
+    "sha256": "c5e6e47a04e9afbf60e324cdbc6728357a63ef1eb10b68eb46539e57c02eb56b"
+  },
+  ".config/nvim/lua/config/autocmds.lua": {
+    "sha256": "ccb2b3a99fe03698bdacaf41b98a48126c70fa38eaa1970e14e7309c876a9635"
+  },
+  ".config/nvim/lua/config/keymaps.lua": {
+    "sha256": "660a7d9a603a1b20b9ac13384ee21093f648646d8f4d575c52c5e5d9847f6764"
+  },
+  ".config/nvim/lua/config/lazy.lua": {
+    "sha256": "3f1083d33a9bebe62cec01fe6600319127eca854ec26b0237945e782d16b0013"
+  },
+  ".config/nvim/lua/config/options.lua": {
+    "sha256": "30d51b75969f1f8c16964e4495c6477234bc031a713ffd24ffdf6e5a33cd1ef9"
+  },
+  ".config/nvim/lua/plugins/ashen-theme.lua": {
+    "sha256": "708802c019fd2452dc57d5824a7e22c978bdbc95e46108f26914f30714844ca0"
+  },
+  ".config/nvim/lua/plugins/example.lua": {
+    "sha256": "63cab8b37a319da640b073b6d654b11952776eac8cb55d8a6ac00e5f171366ba"
+  },
+  ".config/nvim/stylua.toml": {
+    "sha256": "59841fbcee7b707144c6a470e96e96e96062d7a59d2e45bac445984d863e1af2"
+  },
+  ".config/nwg-look/config": {
+    "sha256": "b5148d738cd61feefd21dfb7701fc2251da8c873ae44db7adef028b0054d5982"
+  },
+  ".config/opencode/.gitignore": {
+    "sha256": "663a068e76d264d0bc6740f5450b6c4193c7b41ecf5e0dc222485b8a17404d95"
+  },
+  ".config/opencode/cli.json": {
+    "sha256": "a0a6eaceb08ef9e7e1eb030cd5899733b927ffc29ef4da0ec909a8edefbaba10"
+  },
+  ".config/opencode/opencode.jsonc": {
+    "sha256": "b03afa5d5fc19a1dd945aa78ea5cbaf3d3908a3080c52dffc8c2b93db336c7cb"
+  },
+  ".config/opencode/themes/ashen.json": {
+    "sha256": "1737aa2257b7f5825f078de9906fc8c566b0eabe0f1782d5594385be08e4a7e8"
+  },
+  ".config/qt5ct/colors/Gruvbox-Soft.conf": {
+    "sha256": "a6072750460959024de3caab975aaa952b15f98fe082877c5fc2a175b07597a8"
+  },
+  ".config/qt5ct/qt5ct.conf": {
+    "sha256": "9e55dfffb47e48267b48674b628ddd186a28ed83234ac90a77a90b8c1f88a382"
+  },
+  ".config/qt6ct/qt6ct.conf": {
+    "sha256": "4e76a27fb0fa7802cc108cb681830406c7870748fee1cf8ac03e7a44c754fe76"
+  },
+  ".config/quicksettings/style.css": {
+    "sha256": "c8e03f205e38dc4f7051cd7b678ab74f3dbf6dfcf1060f33b9494c6ad22880f7"
+  },
+  ".config/screen-translator/style.css": {
+    "sha256": "61fdf7285138f8f8289e21f9657356a6a464bebd22380eba13b10ec1fb92087d"
+  },
+  ".config/spicetify/Extensions/adblock.LICENSE": {
+    "sha256": "749fd8894f53a403e2a06ae8793a4318131443c7ca14f3656d841b7613c1cef3"
+  },
+  ".config/spicetify/Extensions/adblock.README.md": {
+    "sha256": "f25c50c5ccf34dea19a36089d1740fa5da2ffae69afd0c71e2040cd73ccd47a8"
+  },
+  ".config/spicetify/Extensions/adblock.js": {
+    "sha256": "329f8b18b70027c456399ee4c6809bf9244735f2640888845e4971e983e889f8"
+  },
+  ".config/spicetify/Themes/Ashen/color.ini": {
+    "sha256": "0a391a3a0097f279ba7fe8c17218405b8fb47c5ab55fda4a726f409310146584"
+  },
+  ".config/spicetify/Themes/Ashen/user.css": {
+    "sha256": "ab991f9848d87dd9a291a568f85a751ed37cd640fb1cddbd6fc8925ccd51d400"
+  },
+  ".config/spicetify/config-xpui.ini": {
+    "sha256": "3348f07a52a0545aafda0169c0e775d4e1817384665f2971b728d30d22deb99b"
+  },
+  ".config/teto/assets/logos/logo.png": {
+    "sha256": "bfe1dbfbf58399fa9ff3920bdf3ffe106c86a4db81607680d64438697143959c"
+  },
+  ".config/teto/assets/wallpapers/night_city.jpg": {
+    "sha256": "605ada8115bbac54e9a96ef11747ba6d1b16c620370f03486b97fe2f891d5e5c"
+  },
+  ".config/user-dirs.dirs": {
+    "sha256": "710c46fc9b1c7e60031c509b9caa64f514efbb17c0b8c9e2ee22940b7ffbdad4"
+  },
+  ".config/vesktop/settings/quickCss.css": {
+    "sha256": "50c0ba059641488fa4642fbb73e4f84e4690774f69de6c0e4a49988ee5476b5d"
+  },
+  ".config/vesktop/settings/settings.json": {
+    "sha256": "d355b7e3a6744cce49f92a5d6826c6168385959ec32ab0d54089dbe7534c7a85"
+  },
+  ".config/vesktop/settings.json": {
+    "sha256": "dd9bf0ec439a780d2136b1eb73fc41691e884877ad6c255a5b4181e5f5c191c9"
+  },
+  ".config/waybar/config.jsonc": {
+    "sha256": "edfe4f68dc6e4be6262a5a49d4ea461cb65016b448d7a9cf16ccbe9dc6a5b15e"
+  },
+  ".config/waybar/style.css": {
+    "sha256": "88988ee1a688bbdcadb2a36a8ceb0c29eb77981d3cea74cf88d24103c88b83ae"
+  },
+  ".config/wofi/config": {
+    "sha256": "9d5bf9a293687f961330ab1e7d8283a566d9972ea77743097243f36c1dd1e404"
+  },
+  ".config/wofi/powermenu.css": {
+    "sha256": "113feb6d722f6d520fc32e55eddac94bc4d1277d28e339983a0fa0c45358adf0"
+  },
+  ".config/wofi/style.css": {
+    "sha256": "536a1bbccff66c05e9cd46a0bc0d628b0b6e4553307e8558372b8ab9a2b495ad"
+  },
+  ".config/xsettingsd/xsettingsd.conf": {
+    "sha256": "06f9d853b7b73e7490ae609b8df14543a02f71b61d736b1d0d70e65ece7c7334"
+  },
+  ".config/yazi/flavors/ashen.yazi/LICENSE": {
+    "sha256": "31819ecff22cbf39567c34881cd02b8626f3b42f4ab2a8f65731fdd4e509e27a"
+  },
+  ".config/yazi/flavors/ashen.yazi/LICENSE-tmtheme": {
+    "sha256": "31819ecff22cbf39567c34881cd02b8626f3b42f4ab2a8f65731fdd4e509e27a"
+  },
+  ".config/yazi/flavors/ashen.yazi/README.md": {
+    "sha256": "1075f05b09ad5cc271e875c4d9a34bcb5e2811b30803a0e2a05a2222f0f6aa04"
+  },
+  ".config/yazi/flavors/ashen.yazi/flavor.toml": {
+    "sha256": "a2e0e1f18e2fca203e80639abba60880fe98433f18a2d383facfb20e81537caf"
+  },
+  ".config/yazi/flavors/ashen.yazi/preview.png": {
+    "sha256": "146d5b52f35ab93b6c1f3c39785623f4c0b10885d8fba1e05ac42b9a68722e75"
+  },
+  ".config/yazi/flavors/ashen.yazi/tmtheme.xml": {
+    "sha256": "fa14c440632f9e2377385a257fc47d83b57ee8ebaa1399216f3d4318149bf941"
+  },
+  ".config/yazi/theme.toml": {
+    "sha256": "821c39274be14a20a822191fff26cbf24f4daa2f9f4844b2373b7dc78236ef94"
+  },
+  ".config/zed/keymap.json": {
+    "sha256": "7fce7ff0e952931af7aeea4478e6c10d7a7e10f51debb396df47682666ee9fa4"
+  },
+  ".config/zed/settings.json": {
+    "sha256": "6173cca8fd437a5e08b36aa17cfad43a45a9434acb04a825c934b6fd6572354c"
+  },
+  ".config/zed/tasks.json": {
+    "sha256": "bd3fa753becd511683eebc2c676411d3286c8fba4bd178830c2f6c4bdf4f3eaf"
+  },
+  ".config/zed/themes/ashen.json": {
+    "sha256": "6bab15103d0b9acdcd0c19dc1c90a678cad54acc48716bbc6fd77b8028c34c22"
+  },
+  ".gitignore": {
+    "sha256": "d3c5d6e467dd5e60431e21c274ffcc0acd6d98555fa1add83796439068872294"
+  },
+  ".gtkrc-2.0": {
+    "sha256": "e26fe956f14a4ed186416ade7f8a7693f23a90fd6bb19bae471f9204a35511f6"
+  },
+  ".icons/default/index.theme": {
+    "sha256": "06a39092d1e3a24c6d896790067b7b4ddaf70c213d8b2466248c7973df806783"
+  },
+  ".local/bin/neofetch": {
+    "sha256": "64ff2a73c47f743eb5d3050c66d260b63733b6016f7e738817e30739e866f1af"
+  },
+  ".local/share/PrismLauncher/themes/Ashen/preview.png": {
+    "sha256": "d8e33463f00c66785ba472b45cfe799dcff3c3ffc9cff19a997ed44168e7fa35"
+  },
+  ".local/share/PrismLauncher/themes/Ashen/theme.json": {
+    "sha256": "92229ef02c3856621247c12fe41e298cc5a3a54ccd00dff39ebefb738d2c80f6"
+  },
+  ".local/share/PrismLauncher/themes/Ashen/themeStyle.css": {
+    "sha256": "14560b7d7e73c04d2eca0b640fe71831ecafefdd57e01969ea8efa8eeb5ce08e"
+  },
+  ".local/share/applications/ai.storyteller.photocraft.desktop": {
+    "sha256": "dfb1b37bf5518a909ed8db78b4847567bfc75668e9b2bc75f2e52edfd4d4f2d3"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/AUTHORS": {
+    "sha256": "1b38e018ca2d884bf4fada7d48b670481d360f5678365377aa73c2e9794ddf37"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/LICENSE": {
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/README.md": {
+    "sha256": "06cadf9f67b4f9e2213daae4f75226a46d516929575ce0553cd593e96f68dfd2"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/00000000000000020006000e7e9ffc3f": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/00008160000006810000408080010102": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/03b6e0fcb3499374a867c041f52298f0": {
+    "link": "circle"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/08e8e1c95fe2fc01f976f1e063a24ccd": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/1081e37283d90000800003c07f3ef6bf": {
+    "link": "copy"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/3085a0e285430894940527032f8b26df": {
+    "link": "alias"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/3ecb610c1bf2410f44200f48c40d3599": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/4498f0e0c1937ffe01fd06f973665830": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/5c6cd98b3f3ebcb1f9c7f1c204630408": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/6407b0e94181790501fd1e167b474872": {
+    "link": "copy"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/640fb0e74195791501fd1ed57b41487f": {
+    "link": "alias"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/9081237383d90e509aa00f00170e968f": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/9d800788f1b08800ae810202380a0822": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/X_cursor": {
+    "link": "x-cursor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/a2a266d0498c3104214a47bd64ab0fc8": {
+    "link": "alias"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/alias": {
+    "sha256": "fb6c061811a6ae87cb9c337d67530a1ff53a501ed64b774d0b960e23d1ed1ff7"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/all-scroll": {
+    "sha256": "87845a2d7ea25bab12fc1000dee316acbdf0a80e956f66562a2882d689118ac3"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/arrow": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/b66166c04f8c3109214a4fbd64a50fc8": {
+    "link": "copy"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/bottom_left_corner": {
+    "sha256": "e266dda87ebed13a32a7839cc5efdf6ab51cc5a4a7c0778eba10eeacbff677b6"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/bottom_right_corner": {
+    "sha256": "1d9735a94f9f52311c1fe2e7091759b0fb72e0cbb8e25b9982af4c8459690261"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/bottom_side": {
+    "sha256": "7b1a6e471e63723e83c6b3cfe47023b0d9b292541826bdf82a58b71f99ebb30f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/cell": {
+    "sha256": "76de0682c0c39afc028ffab7727c673947d52f8aca368e37e5e00bea93cf9bcb"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/center_ptr": {
+    "sha256": "8f007f667b5571c41b7faad5a416b9c05e83fc534e3966a80f00024acd1bf8d3"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/circle": {
+    "link": "not-allowed"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/closedhand": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/col-resize": {
+    "sha256": "f08b4cecffb375b5a34e02063e90ab7009bfaa89a04bceecf87c6eeef1684c84"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/color-picker": {
+    "sha256": "5e6ee46dd4948a77f5e4499ba03df0e1cb842d6f0a5787add91f2ee175c80738"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/context-menu": {
+    "sha256": "9055ec1a2eb8c3810ba3384241e3e2376b8bedc0aa2abd4af0baf90095d4b020"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/copy": {
+    "sha256": "5ec84ebe2c1bd8fc701f19ae7a5e521ba28d77a87441553fcdf51b9c40bc54bd"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/cross": {
+    "link": "crosshair"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/crossed_circle": {
+    "link": "not-allowed"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/crosshair": {
+    "sha256": "cafd16fb35622ae600d855826177c5aa6a722b6234ca918674116e6ded752633"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/d9ce0ab605698f320427677b458ad60b": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/default": {
+    "sha256": "7a864ff7290a5aa4a29e1521fe3fd24f1068603ca1176bc58cb962f551e6053a"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/dnd-copy": {
+    "link": "copy"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/dnd-move": {
+    "sha256": "95b00ca709de94934be05d1aef8c2a76874417f5ffda43d00e5f4e24feb5e2c3"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/dnd-no-drop": {
+    "sha256": "ce4ce1c3aa04e5b3488bb7bd1c2cfcabd3e1b7f128e81f807567633ad1303aeb"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/dnd-none": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/down-arrow": {
+    "sha256": "9e28241c32310ae65e8d356e0061a82d557d5cc36df4fd70bcdd5aabb2cbbeae"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/draft": {
+    "sha256": "37ebf545b262ae171b5451741e5d626053f26d06d3143d0c33d245398137286b"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/e-resize": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/e29285e634086352946a0e7090d73106": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/ew-resize": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/fcf21c00b30f7e3f83fe0dfd12e71cff": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/fleur": {
+    "link": "all-scroll"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/forbidden": {
+    "link": "no-drop"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/grab": {
+    "link": "openhand"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/grabbing": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/h_double_arrow": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/half-busy": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/hand": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/hand1": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/hand2": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/help": {
+    "sha256": "c23fa5b52ad6469a3e3372e8240c5c4ed930b60a335ce5fd79e290bf4cb425bf"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/ibeam": {
+    "link": "text"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/left-arrow": {
+    "sha256": "fbaf7f7bff7056ea431996ca12a9cd3533dea370665970b6b24252424a908f6f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/left_ptr": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/left_ptr_help": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/left_ptr_watch": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/left_side": {
+    "sha256": "31040f7ecca7f04b9f2e6b444da9d2de838977b6b883b4df114c6f32e7529587"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/link": {
+    "link": "alias"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/ll_angle": {
+    "link": "bottom_left_corner"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/lr_angle": {
+    "link": "bottom_right_corner"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/move": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/n-resize": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/ne-resize": {
+    "link": "size_bdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/nesw-resize": {
+    "link": "size_bdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/no-drop": {
+    "sha256": "12541e2563c198696b717060dfd893f77c3a5df37697cbf67dffa49ea6c1062b"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/not-allowed": {
+    "sha256": "3ad78c1673930c302089cfe8c5c5110456625b81713c792c28c35ff4cef9aea1"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/ns-resize": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/nw-resize": {
+    "link": "size_fdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/nwse-resize": {
+    "link": "size_fdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/openhand": {
+    "sha256": "a709b3f1bbcbe2d25132978f48c8886b482879e3c15f13d1a5ac4a90cb3e11be"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/pencil": {
+    "sha256": "2c621bfdfb8751fc6240fe44f24cf6e003d2f931da33e03170717076b3e76219"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/pirate": {
+    "sha256": "254ccc5795d682a74c47aa186d503c2c27e7d4083cd5a0d11ea37c125794eda8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/plus": {
+    "link": "cell"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/pointer": {
+    "sha256": "04acf1ab9f7d3a4d503f711bf20cd8f228fdddf604c53a40dbdb7b1856d9005c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/pointing_hand": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/progress": {
+    "sha256": "1b40c1d9368455d54c6d96e04e1520af1b936a5df958f7f6eb1ec4d4a6810005"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/question_arrow": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/right-arrow": {
+    "sha256": "75f7af06d1dc66dcb63a9903b7ceb382c96d6ab79f02cabaf1b9d09924802444"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/right_ptr": {
+    "sha256": "69d6815bd4c32348707df1d644b363f0555fb8a6d697926b41de975e16c74953"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/right_side": {
+    "sha256": "a56df3829888ad0f070c4591bad4bb8e9b89d3838688d403e2e388a282032a52"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/row-resize": {
+    "sha256": "3dc9662630efb489e2809d5e2262e65a590792937c06f97ecd6f32c7e28a4aa3"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/s-resize": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/sb_h_double_arrow": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/sb_v_double_arrow": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/se-resize": {
+    "link": "size_fdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size-bdiag": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size-fdiag": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size-hor": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size-ver": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size_all": {
+    "link": "fleur"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size_bdiag": {
+    "sha256": "aa5f146623b1ed853123084b951f2ec19639ec44e49b1862a5f3e75dd68736fb"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size_fdiag": {
+    "sha256": "1a7f1b61fe6125bb844b242229a60858ffa6b7aa53934bc81d0f6a9cbc2fe983"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size_hor": {
+    "sha256": "770baa123473a7a1680fb90b7a4886bdce494a4eef75c460149a58e14ad05aa3"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/size_ver": {
+    "sha256": "d0d7377a7c55afd9bf2cf5a885d77a9a4020da5355f5f296f2ea0d7cd46dccab"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/split_h": {
+    "link": "col-resize"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/split_v": {
+    "link": "row-resize"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/sw-resize": {
+    "link": "size_bdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/text": {
+    "sha256": "c06737619d41d3da180acb71e9542c3225598a09623edff34c972e8e03702970"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/top_left_arrow": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/top_left_corner": {
+    "sha256": "72db47834d6767eb44be35c704624b1f2911db9e0d6ec2655b5767380685b7d8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/top_right_corner": {
+    "sha256": "c28f9fa1328f7cf5c20bc4befc8d866ccc6c9eac2258c45d030e66f916eb1434"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/top_side": {
+    "sha256": "846d9c768adf0f243e8bb0ead194bfae9ab8037b6c664619ab2a97c8c9224757"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/ul_angle": {
+    "link": "top_left_corner"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/up-arrow": {
+    "sha256": "b53dbc374e9cbee9a1fcac8a7e620486bb6b66749000c92026ed3ba7ba3c4533"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/ur_angle": {
+    "link": "top_right_corner"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/v_double_arrow": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/vertical-text": {
+    "sha256": "d69eeb8b82e1636c6cc7fb9420874cbdef7a1abca86a586e4cd753ffa09b1655"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/w-resize": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/wait": {
+    "sha256": "394bd962fa1358216b76bc1afafcebe83ae4c9b90fba9bbab5f50aad5669f16f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/watch": {
+    "link": "wait"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/wayland-cursor": {
+    "sha256": "0de39f4cad9fb4b0cd84ed2c1e99c7a8fd8e736fafd10a5a53dbef49619de1c4"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/whats_this": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/x-cursor": {
+    "sha256": "24086b33e6c2a6201103c807e993ef47e5590f40b187387ed0632fd1559ebc00"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/xterm": {
+    "link": "text"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/zoom-in": {
+    "sha256": "a3041bee4981f4e43cffe4b3125ca41473f06bffecb41f9141eb38404b8cd56a"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors/zoom-out": {
+    "sha256": "850016039ce56eb623401308d2322ab3b0b5ede13971ecec0ac263683f7f460b"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/00000000000000020006000e7e9ffc3f": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/00008160000006810000408080010102": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/03b6e0fcb3499374a867c041f52298f0": {
+    "link": "circle"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/08e8e1c95fe2fc01f976f1e063a24ccd": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/1081e37283d90000800003c07f3ef6bf": {
+    "link": "copy"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/3085a0e285430894940527032f8b26df": {
+    "link": "alias"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/3ecb610c1bf2410f44200f48c40d3599": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/4498f0e0c1937ffe01fd06f973665830": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/5c6cd98b3f3ebcb1f9c7f1c204630408": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/6407b0e94181790501fd1e167b474872": {
+    "link": "copy"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/640fb0e74195791501fd1ed57b41487f": {
+    "link": "alias"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/9081237383d90e509aa00f00170e968f": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/9d800788f1b08800ae810202380a0822": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/X_cursor": {
+    "link": "x-cursor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/a2a266d0498c3104214a47bd64ab0fc8": {
+    "link": "alias"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/alias/alias.svg": {
+    "sha256": "3ac518e21d7dc11a22b8d21a1b26bba636bd90231e46707a92afa301a6dbf1d8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/alias/metadata.json": {
+    "sha256": "52fa180c44591d78e1e112f8714d8c489ef0de0d03f9c836ee3316921316848d"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/all-scroll/all-scroll.svg": {
+    "sha256": "42d7e85bdf7927d146107df83042c9b703c53450ef492f38ecde19113b825d3b"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/all-scroll/metadata.json": {
+    "sha256": "a2cc4e01f91c1524dda0e0605cfd63a8e953222ec904a4c92b47620d3481a3bf"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/arrow": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/b66166c04f8c3109214a4fbd64a50fc8": {
+    "link": "copy"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/bottom_left_corner/bottom_left_corner.svg": {
+    "sha256": "f9e6db91f4cd1333a2dc60618f426c3d8dd84fa99df0f01a594c11b60daf8b92"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/bottom_left_corner/metadata.json": {
+    "sha256": "1e98b1755596c59a67584c1e12c2f17dd760ccd1fdcddc7e0f284e5d9ced41c6"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/bottom_right_corner/bottom_right_corner.svg": {
+    "sha256": "e5d871f977f54133be7f77d752196525e06fa761299d4db869c13aa1d20e56f1"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/bottom_right_corner/metadata.json": {
+    "sha256": "f00129a5c3d450580470684d475e6d9c4fde36bbb0b8c95d0641a4cff694da77"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/bottom_side/bottom_side.svg": {
+    "sha256": "9b224480f6b1c1da35c0c6ff2337961f15130e7f3022ea3c6c16455d368b70b6"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/bottom_side/metadata.json": {
+    "sha256": "ca0b3353f9d754b474b0b8a53531b071586a8e096a3f7a4e5a9a31a59de2b320"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/cell/cell.svg": {
+    "sha256": "2d7c087dbe3473b3add7976ba7b33e66acf4841caeb42de5c8cf622df3e2c23e"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/cell/metadata.json": {
+    "sha256": "49c127d2499fbee3c6cabe8b2c41bdfd34fc1233bc7b95d2d7ef65d521e4a097"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/center_ptr/center_ptr.svg": {
+    "sha256": "8a3d67aab263aa32525daefb2c537ad7f2e91949af575b9ef8be0c9bdcfc6ffa"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/center_ptr/metadata.json": {
+    "sha256": "7ae46a555aa5d2d7869d1050952f5d7ec4537aca9efa24f8837a21acaed23fc8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/circle": {
+    "link": "not-allowed"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/closedhand": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/col-resize/col-resize.svg": {
+    "sha256": "65becebf754b57ad73241fd745d43dcb671fe14416c55fa5242865e61cc73bd6"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/col-resize/metadata.json": {
+    "sha256": "93107714e23ad190dc380a7d3d57321c25c2ff5de4f7ff4538297544a35b1988"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/color-picker/color-picker.svg": {
+    "sha256": "5cdd28125b2ed053df9c1ec79b5a26a0a040e84330c3b674a10f6718ba73a7b7"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/color-picker/metadata.json": {
+    "sha256": "b8d12a0fafbe368fb0939341cca4b0617b0bc033090c70e11dc204a23b29b609"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/context-menu/context-menu.svg": {
+    "sha256": "1f8a6cac40f67f5d4c6714e1b7ba8d5cd83cf2aa8f943ba5f9378f3a587e357f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/context-menu/metadata.json": {
+    "sha256": "44c409c9cb5240af295c892ea8e94e50f0106ad86672359886af6e82c2375976"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/copy/copy.svg": {
+    "sha256": "0d32450d9e5b38d559bb694cdd7aae1cb9eaae380888461270289749e791f722"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/copy/metadata.json": {
+    "sha256": "d2ea5ad866a73d33bc51c5ab33538fddb57e54cde8a63e81b6bcee5fa07a2c6e"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/cross": {
+    "link": "crosshair"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/crossed_circle": {
+    "link": "not-allowed"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/crosshair/crosshair.svg": {
+    "sha256": "d0714fe26622109ab291f7d62452a727de8a475723e86ba0f0b34c1dc9b3dd29"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/crosshair/metadata.json": {
+    "sha256": "62b5301580a3d208906668aafdc3421f39d8f2e0f1c7d4c510a01de679677563"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/d9ce0ab605698f320427677b458ad60b": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/default/default.svg": {
+    "sha256": "7726b373d6d4d414f3fef421b9845451c8689bfa53bd2bd435f2f0bd70c2b890"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/default/metadata.json": {
+    "sha256": "60a7072367fafb0a714b9d4093349fe65fb038cd77f1862e0e74ebbc530ab2c2"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/dnd-copy": {
+    "link": "copy"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/dnd-move/dnd-move.svg": {
+    "sha256": "03fe7be9897475e52f1dd093b0709a75b611b6277b773cb1cdf045c73b86b2a7"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/dnd-move/metadata.json": {
+    "sha256": "6cb2d1a97b05c046bc07e4fd81abcfd4e747bb8d2ee5a74160f9e980ba33c660"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/dnd-no-drop/dnd-no-drop.svg": {
+    "sha256": "aa1281dd7e6f622fa736eb08a2b0e0347ce80ca7f1cbfad1875e8b3e7d1b7595"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/dnd-no-drop/metadata.json": {
+    "sha256": "bdea404555aba074d561f4187cbffef0911a2232d2b2fda853d662bcdc51c31d"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/dnd-none": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/down-arrow/down-arrow.svg": {
+    "sha256": "2424b239457a235979b11ce18ef3382a87010e030d20b57f2243159d2cfcaa9b"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/down-arrow/metadata.json": {
+    "sha256": "ede0a42084cb7da1805b64532f88e03e918fbec5bdb9f7ce33126d0f7a5fd145"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/draft/draft.svg": {
+    "sha256": "0eb050443a7c4538989365fa5dbb4165e19c6cab8f7faa3dd6fe3192fdb87c53"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/draft/metadata.json": {
+    "sha256": "1fd4377b1f914e3af0533ba138c0fb0724bf63d78246418465e544d9cd5cb6c1"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/e-resize": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/e29285e634086352946a0e7090d73106": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/ew-resize": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/fcf21c00b30f7e3f83fe0dfd12e71cff": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/fleur": {
+    "link": "all-scroll"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/forbidden": {
+    "link": "no-drop"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/grab": {
+    "link": "openhand"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/grabbing": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/h_double_arrow": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/half-busy": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/hand": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/hand1": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/hand2": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/help/help.svg": {
+    "sha256": "995fe6d29d613fb12305b19b514d4ada8d2c01c61734e48050da78b67676e615"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/help/metadata.json": {
+    "sha256": "8063df5b66cafdb0737ab0ea2044e6444f45318b4729469a5400a161fb1a6fad"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/ibeam": {
+    "link": "text"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/left-arrow/left-arrow.svg": {
+    "sha256": "6b57ad464d20c2778a30688f80a6b1eda357c1fd61483117b95d7e0acc4973ce"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/left-arrow/metadata.json": {
+    "sha256": "5539851f17bf4365090a3aff1596342e6b3aefcd50e9b25830d1bff18ebdca07"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/left_ptr": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/left_ptr_help": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/left_ptr_watch": {
+    "link": "progress"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/left_side/left_side.svg": {
+    "sha256": "78d8ffcb7179486a7281359b91fae2368a753538482a731a213dda77a9c4a606"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/left_side/metadata.json": {
+    "sha256": "4c1d9dbdad19bf4924e06f5e59d36e1b555677a3549b5352a006c3820a76c603"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/link": {
+    "link": "alias"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/ll_angle": {
+    "link": "bottom_left_corner"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/lr_angle": {
+    "link": "bottom_right_corner"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/move": {
+    "link": "dnd-move"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/n-resize": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/ne-resize": {
+    "link": "size_bdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/nesw-resize": {
+    "link": "size_bdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/no-drop/metadata.json": {
+    "sha256": "b87b3823ee34b0feb16555f1e841e8e5559abf0b4651245b7d03c07dc5ae405d"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/no-drop/no-drop.svg": {
+    "sha256": "eedbe9aaff7ec6b29a5ebf6090e46c5fc79766c2d11cba9c7ee9a996371d157c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/not-allowed/metadata.json": {
+    "sha256": "796ff28b84a5f51f9725471a2fffdbd338046e226dbac0729df24cd0ffccd44e"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/not-allowed/not-allowed.svg": {
+    "sha256": "7a436995ce98dbc3738a4626373f8ec15a082fb9d2f86d2c4422b0939e4e2727"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/ns-resize": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/nw-resize": {
+    "link": "size_fdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/nwse-resize": {
+    "link": "size_fdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/openhand/metadata.json": {
+    "sha256": "7ab10b66662cd7188a02277b671df2645cb28fd1014fc46a489809a367681ac5"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/openhand/openhand.svg": {
+    "sha256": "181db803c9c29871ebf43898e31e8beca22bcd9925255fd5b9540dccee8615f1"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/pencil/metadata.json": {
+    "sha256": "b556cb10b41172287a0738d116f8518cc480c1350fec0c4098a9486edf10f0ab"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/pencil/pencil.svg": {
+    "sha256": "0c42fa7045213e61f3e6036245ef01cdcc73b13c9169608e7ffc6caacbd5a550"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/pirate/metadata.json": {
+    "sha256": "b851c63a6af5b5f110e55f1e808f33c765edce595fa65748bf5f6588c1b14cfc"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/pirate/pirate.svg": {
+    "sha256": "db4ddab351c942c11255a3e30e6c24b6a5ffa44d5838334f8e898f06e826940f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/plus": {
+    "link": "cell"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/pointer/metadata.json": {
+    "sha256": "e94460c94af04efa4c2ed263a7c128dbbdd5970cd61f2c18f061d971bb940cfb"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/pointer/pointer.svg": {
+    "sha256": "7f255e7eebf609ff6be9aef9d5a1b5867f08480047400155db0c22f69fc155a3"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/pointing_hand": {
+    "link": "pointer"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/metadata.json": {
+    "sha256": "cc8a0f3d0164df1b9ed34c9f145daa9a64c255a34365852f675c679eb96691fe"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-01.svg": {
+    "sha256": "cf77b97c5ffa4c18300eb0a76bb69c7831c9e33be0382b1eb9e4f644153eeaf4"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-02.svg": {
+    "sha256": "9325e81d3ffea689465c9faf00eb48a072d260dfd8be28e6377b9b27f60fcc86"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-03.svg": {
+    "sha256": "8da7d0347be7f66f1ff01a13c2f778e11c4b3cf0a1449e76cfab556cc1312d72"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-04.svg": {
+    "sha256": "efbb1c804db3307086fecf8756695950f5a95f473838a739acd62de9ec2c6c5f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-05.svg": {
+    "sha256": "60701172067135aec643afec09bffd0b14372cdfefc64876e5ceb9c58c88e202"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-06.svg": {
+    "sha256": "c17f329b2fe37b024b197af4e0018d85f94a6c66e476be45499de5c0a8c723e1"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-07.svg": {
+    "sha256": "127d21ee15b4ad69e2db8d332c973689ebee876056be462ac478f9e619fa752c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-08.svg": {
+    "sha256": "3a865a94b4649bc3d1ece8b53150ea45f3c02e93790e4f80e117275f5b660e0c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-09.svg": {
+    "sha256": "4fa1a750f038c6b063de3ab372e2ed3ce6b108142798e635df0f0d052dea8613"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-10.svg": {
+    "sha256": "89c62548bbbe290bd5f64e54df98f0e824011025ddc28e2140baf2d3078cbdf8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-11.svg": {
+    "sha256": "55f3c14443c942793385ebf9cc769d1ad8126d2a16f4762e9b3ddd0e26e50454"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/progress/progress-12.svg": {
+    "sha256": "cfa197202a4701cf7d2945c2de79307d3a974fe8a4467a3072aa1e60f2497dc5"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/question_arrow": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/right-arrow/metadata.json": {
+    "sha256": "599fba890bcecebfd1778fd717456035d989ec1239ed6b5c78827f6e60510db6"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/right-arrow/right-arrow.svg": {
+    "sha256": "5527fd8335908133d6d180a9ab3e563c0b90486c18670b72a472d96c07f7ccaa"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/right_ptr/metadata.json": {
+    "sha256": "76f1eadcb7c32901b7b8682f5530309c61002c76035e75c5592b79b9831fb374"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/right_ptr/right_ptr.svg": {
+    "sha256": "c93cb7ef14daa32e10e86643d5a1de830d650f01033e985e1a5f0e07dd1f6a8f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/right_side/metadata.json": {
+    "sha256": "9d88970d64615f749d21655ee4a3c39a695e1d1049303bbbcb902fea4deeab46"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/right_side/right_side.svg": {
+    "sha256": "cc68fd0e307e4755363480c5fdedfe374a7866e9de80807b2d6a529091582036"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/row-resize/metadata.json": {
+    "sha256": "39931531b92a19175156518a969f9a6328e86398cdad86eaf1a052c959198272"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/row-resize/row-resize.svg": {
+    "sha256": "fcd666a6f817d5bf617ba0e8573c698ed534c69f472efbaee07362ffe91ffa8b"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/s-resize": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/sb_h_double_arrow": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/sb_v_double_arrow": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/se-resize": {
+    "link": "size_fdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size-bdiag": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size-fdiag": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size-hor": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size-ver": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_all": {
+    "link": "fleur"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_bdiag/metadata.json": {
+    "sha256": "620cf9f19dc4ae66e4b554206e559de50e2963da496b2a11f1b8c1fca4a82607"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_bdiag/size_bdiag.svg": {
+    "sha256": "b62e98fc028feeb88a45056d90fc2d7bbcf86ab02f4cf3109aad6462a9cc3b43"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_fdiag/metadata.json": {
+    "sha256": "b5383222cf7f861f23ce7cbc250c9354650fdc12dc0f56d1a4b019512ed95f2e"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_fdiag/size_fdiag.svg": {
+    "sha256": "b9049a1ad137a73bdc701ae86a79d5fc5c8ee1dec42ce8e6902a3941865b65be"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_hor/metadata.json": {
+    "sha256": "230b785aff05308acf9ffa664570d961c515ae21a441079deb734534f873eea1"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_hor/size_hor.svg": {
+    "sha256": "8cc08b28f12fa989f79f1b5442fd3e1ebf2f854947fb5f49fa65905177173543"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_ver/metadata.json": {
+    "sha256": "cd9f4498e64c5f606fad929531b041c4ae86c3087a4d7836328a2e37fed73dd7"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/size_ver/size_ver.svg": {
+    "sha256": "ed156d1182a78c69551e96edc3892df90fdb13e63a7847b4ef0ec06018f3a6f9"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/split_h": {
+    "link": "col-resize"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/split_v": {
+    "link": "row-resize"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/sw-resize": {
+    "link": "size_bdiag"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/text/metadata.json": {
+    "sha256": "58d5395a9ea7c8fdc3c15c643ab4bac9bbbf1ae4681db363b8a682ccab1492b4"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/text/text.svg": {
+    "sha256": "d18630f5d72393cd08971ed896b19fa6c5d5c9cb46e313e2759b18378b74c9e8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/top_left_arrow": {
+    "link": "default"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/top_left_corner/metadata.json": {
+    "sha256": "7791a5f4843c8b3d990241d139e554e3d4a2fe57bb273f2972c31ebdf794a210"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/top_left_corner/top_left_corner.svg": {
+    "sha256": "3fce3a1e0699dc71860d6a2e82b97d8040d06bbdf8f59c65ffa56c303f33a4c4"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/top_right_corner/metadata.json": {
+    "sha256": "c0df2bafcafbec44703e88ce069793ce724bd934d8f03e54f72536deb0c7a152"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/top_right_corner/top_right_corner.svg": {
+    "sha256": "ca1f1558802b5aa26530087729f5f063f4d0149d65c0de781401e8574db900f9"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/top_side/metadata.json": {
+    "sha256": "9f8fe5ea47576c54dce29de91c3ea51732b60e5691c811de885d1d5db7c0969f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/top_side/top_side.svg": {
+    "sha256": "4ef65e5ab6e7d63be84906fd716b9094e3401a956fc3717d79ce9090a033819e"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/ul_angle": {
+    "link": "top_left_corner"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/up-arrow/metadata.json": {
+    "sha256": "15f5ccb555e1f7b1bb1b7a2bb25a985aaf04729e4e72cad0c7d640dc08a2d387"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/up-arrow/up-arrow.svg": {
+    "sha256": "9e9efd4ba6eea08dcb796173c4e56c471227865c6595ff165cd292eede8652f6"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/ur_angle": {
+    "link": "top_right_corner"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/v_double_arrow": {
+    "link": "size_ver"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/vertical-text/metadata.json": {
+    "sha256": "16bff51b7130b2db876ea3ccaf01d6862c3e37f593e82b1c8728bfcdcf6e0bc0"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/vertical-text/vertical-text.svg": {
+    "sha256": "62052ef5c1ff54a4050430277f917f633e0dc4dc59edf06a5e96e2db53c0cfa8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/w-resize": {
+    "link": "size_hor"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/metadata.json": {
+    "sha256": "8db3a854d43053362affe3fd1a04e290915346886b9a2e82b87cb06f8a301dea"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-01.svg": {
+    "sha256": "187a599124aea6e26652134e1df27361f190da4b8b2b789365a61603056260e5"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-02.svg": {
+    "sha256": "ef4f192f6d1dc93ae634e2c3e6be4ae324314d22532ce27a7aacd1bb0839d898"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-03.svg": {
+    "sha256": "66cf8124876e83ddaab9a75fd4188ba8aed67075d1914ed10c7bd2b683d581e5"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-04.svg": {
+    "sha256": "26435c778f3cfd8426fc3751dbd6c75daf14eb9725f66149e90ce448d3f1750d"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-05.svg": {
+    "sha256": "e1bac64246e6e96573d79940a98782fdf20433ab1081d1ef6b2077277d64306c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-06.svg": {
+    "sha256": "e67f06b48e72874e759c17a8a5188bee004305473e82c6d3751f91338a1092e4"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-07.svg": {
+    "sha256": "565f07f7f5925e904f5ab7a120f4de4c563f430d4ae9f88a5a5652a60b5f2997"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-08.svg": {
+    "sha256": "5851b0681cd14b7a5930ad500a06d252349acfc49d916c525e7cf9308097a9a2"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-09.svg": {
+    "sha256": "6c0b87e730c81879b8a9366720af6d40568efbbaccba4e4230623c3b2fd00c41"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-10.svg": {
+    "sha256": "94b1bd0119c6c247228819f63eecec2906785bc64d6f202f2db1ed4682c25ddb"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-11.svg": {
+    "sha256": "aa773afd0a03dc9bcc0a43062b977d6cac4f4589f657037ef6de05bcca474d89"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wait/wait-12.svg": {
+    "sha256": "ffd987643bd4bf6614e42e7579e4aebcee4ccea026c1f4a1a6a2849f061f8771"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/watch": {
+    "link": "wait"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wayland-cursor/metadata.json": {
+    "sha256": "008ad29aba26e9f408f0d90925025dc670c621a44cce5b0d59b5e07721833517"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/wayland-cursor/wayland-cursor.svg": {
+    "sha256": "b7875fc60dd151a1da82b833e25856e0048d7c4bab27568cfca570ed02600c0c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/whats_this": {
+    "link": "help"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/x-cursor/metadata.json": {
+    "sha256": "c0350b89e6528aa0b51a949840a49f53b3296d264e7b8d92079ee067e09f94c4"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/x-cursor/x-cursor.svg": {
+    "sha256": "cfc5a6a78e50a1fc096e4a068598559898c8f62fecf8d0a4a2f091a703ec1b26"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/xterm": {
+    "link": "text"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/zoom-in/metadata.json": {
+    "sha256": "3b08ce93b59da7ae6a908d4c6aa11bcfee3b773cf82b6ccf89d2cc4dd6faddc5"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/zoom-in/zoom-in.svg": {
+    "sha256": "31dd6aaf365327ce90e5ae76f9509a5dd5e9b72578bb31631ea48825ad1c4d1a"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/zoom-out/metadata.json": {
+    "sha256": "341feed6a2da15be127799ef40e590a0613d4b05ea02a36a3380c451dbdf0b14"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/cursors_scalable/zoom-out/zoom-out.svg": {
+    "sha256": "53dcbb9fd34c04135fc4bf4f3d0aee06ffb73ffe7770f66f5cc3d27472ca5ff1"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/alias.hlc": {
+    "sha256": "a0b86562b33514f5edb0ec8890e3534ed967b8caf5f781f9747703879a447c16"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/all-scroll.hlc": {
+    "sha256": "734c665598ee89d03bea717a74ae4878c4a6ffe66b8be6b83b83acaa1a1a68ac"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/bottom_left_corner.hlc": {
+    "sha256": "ff6c3f406cd44ac38e8a859247c7ca3a63f4d19a71a649b60ae330b6cb7cf887"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/bottom_right_corner.hlc": {
+    "sha256": "6464dbd63e2fe80933ac80353a6e5b5a8a7f2170597e1644ae6654f89aa8d041"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/bottom_side.hlc": {
+    "sha256": "5f7dd19da204c4dd061fdd81b9e84a66e71d2f90f2bfa2cc31b53ddb991847fa"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/cell.hlc": {
+    "sha256": "4001b1c6c780e767151bf1288deb7d63a80dfb0314aea50109eee64f830d454c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/center_ptr.hlc": {
+    "sha256": "3505582881484a8c6d208a1223862561887a308e196bdac52182f8de5c680fd9"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/col-resize.hlc": {
+    "sha256": "cbc6d3d02ab009fa08a8d7854d05a1c2401b6c7993fc79d5bb48f1af4c86a121"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/color-picker.hlc": {
+    "sha256": "ab3175b61bee9ce507e614800c5c19eb28a5e5f46798c4349a7f5aa5e8ecf7b8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/context-menu.hlc": {
+    "sha256": "ea96a5fb3664183b2bb0d0c2bf7c06c29b3c42e04422ad9e0f3c37d348351d5e"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/copy.hlc": {
+    "sha256": "8356df9d93bd42831fb7df16b767d7b2df15cd4bc4ac551ada64d10162ea0e59"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/crosshair.hlc": {
+    "sha256": "c01f81099e82de6ddc4dd12ee0e2b9c3b7cd61adf95b7c2364bad9907295168a"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/default.hlc": {
+    "sha256": "a98f110f3a650fe18a3af2cfbd256f05fd1ff0f208c30ed0598a52c2845011a1"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/dnd-move.hlc": {
+    "sha256": "d2e6d9200aa33c4de72f9ad31d3efcd46ded4854aac5144fb2fe9febce4c4e87"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/dnd-no-drop.hlc": {
+    "sha256": "055525e8faca44bebf52145066d2a6575c9659073018b7514af4556db0460bcd"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/down-arrow.hlc": {
+    "sha256": "d802ab7f42326fac42f4006698161626cdf8f5981ec5ca5096658a51b6bb9977"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/draft.hlc": {
+    "sha256": "5dee80baa00c10ff7fb38bc6a65274d912d5f0817b70be8509b99cb4ca7ec2e0"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/help.hlc": {
+    "sha256": "9e47ceb4864eea804b6ead589c44d3b0c01355090f16c467b52e45c59c7b5be8"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/left-arrow.hlc": {
+    "sha256": "ce2fb4356ab4b7ed56ec95ca107a71799b506300e62b1d759a48891cbbc4d3bf"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/left_side.hlc": {
+    "sha256": "6e8414606653e3e5443b47fc5fdbd592eb9a5f44cba9affc13e0432d6507428c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/no-drop.hlc": {
+    "sha256": "e7dfa6fbf6b6921cbb285dfda7b27668b691715729d16b10b5506ad720c7238d"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/not-allowed.hlc": {
+    "sha256": "0dfb376abda163ee12013b73b6ba3ce83f3f736755912c35f55ebeac073ba023"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/openhand.hlc": {
+    "sha256": "af70c1641a71d71a56c8d9b82c9f648799c40a1e2266229252506b1b03b3b4f4"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/pencil.hlc": {
+    "sha256": "7fe3ba17884f00122a4a9e354107bc1eb1a1e193d3cc47555114979ff0d51722"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/pirate.hlc": {
+    "sha256": "21471dcf7536dc484798985855c67dc528f3bf55f468b96f65f2edd5889d119c"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/pointer.hlc": {
+    "sha256": "2fcb7a0469803b2616d5ad751e50ee772f954a5e66113d37166145246594d4d2"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/progress.hlc": {
+    "sha256": "41728b1dc340a1ccb7fdab8b3e5b892704d8fa950efdae2f9dcb30629f865637"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/right-arrow.hlc": {
+    "sha256": "dbc4fd14bbf7e61b08c2b57f054557a742663484d85514c03e225350f49e5121"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/right_ptr.hlc": {
+    "sha256": "12267971a88047cb70d31d93af0daae668806770b81422f883984724d4ac9881"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/right_side.hlc": {
+    "sha256": "6ed4400939c96916b8c0d30e4cb294c71b1af35f78355fd2fd567f68abcc3332"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/row-resize.hlc": {
+    "sha256": "67a30b373fdd60b6da3197b6162f0f9bc34e51992bb739c401ff5e63a3e81bc0"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/size_bdiag.hlc": {
+    "sha256": "27c4ba274c94f9df91fa7a57dadda4fb3a715c237ba32eebfaa42fcc33c6ca0d"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/size_fdiag.hlc": {
+    "sha256": "f699c352423194c717b634dc5f998ad3ac86a2ccc7828f3888a8df353781beaa"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/size_hor.hlc": {
+    "sha256": "835cdcb5f4db395cd432d8b77d0abb9ecbde6cc02a43c4113317c188dab8e220"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/size_ver.hlc": {
+    "sha256": "3ad950f357c655868c09a795a04c53d4e72153363cfea4013dc6e81f2b290148"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/text.hlc": {
+    "sha256": "02fad104ce86c87873ec40ae8ce7f5eacb01ab47e3b6f7705145debe0ceae746"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/top_left_corner.hlc": {
+    "sha256": "7a431175af858f97a23e5072aafd26d2d9a6e9ede83306bd82d3fc3ecf521af4"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/top_right_corner.hlc": {
+    "sha256": "ada68b0f036ec421997c4426a2503e1e88ecf1c94d2803d4f945b59fc74f7420"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/top_side.hlc": {
+    "sha256": "06144584854eac46981aa36da733961404c774c472426207fd4e6fa0d5df6d4d"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/up-arrow.hlc": {
+    "sha256": "36c3fa15fdc0521a3fedaedbf9fbd3ca23083181914d2833141b2541963dfc97"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/vertical-text.hlc": {
+    "sha256": "dc6ff1736db0428dd2ed7b2551f0b2f74fd7e64aa7e6b0520f9363c0e44deef0"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/wait.hlc": {
+    "sha256": "930c45c2f74ccd20290c9d9752787230d5e0c90e293a07ddfc5c6277d00a81a0"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/wayland-cursor.hlc": {
+    "sha256": "32a2fee425e90ddd75d57a6d982f89f94b9fe1c7eb8683d01f093c3aa1a9fbf0"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/x-cursor.hlc": {
+    "sha256": "555221f3bd39c0768fb0d3cf8fe11cb9033d90d6bc894a9e0ec205474e0d8b8b"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/zoom-in.hlc": {
+    "sha256": "557428f53adb76d5b39961f531b25df449bcb88e1561a57f89ff13ae09073c22"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/hyprcursors/zoom-out.hlc": {
+    "sha256": "13bf9d2ab026068c360e46e9058822cad8fcec0e1c48eb78df1086d72f1310fa"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/index.theme": {
+    "sha256": "1fb2afcceebfa4726372477d659d5a14fb9199f53f32f0a2edb1dd58f4013759"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/manifest.hl": {
+    "sha256": "ccf5222ae08aa5ea24992d9c30b9b68945d8aa26dc2fc1254f54231c2481a83f"
+  },
+  ".local/share/icons/Catppuccin-Ashen-Dark/rebuild.py": {
+    "sha256": "fba4728ebfbf5179f7dd9debec7965531749938dd5717ea7f50d955f19f96702"
+  },
+  ".local/share/neofetch-shim/convert": {
+    "sha256": "75e61681343d5c9f38a9c041f6f4c57244269ff7a76317ef5bb5cc8cc8d1acc1"
+  },
+  ".local/share/neofetch-shim/identify": {
+    "sha256": "bce14180e957ce160ed32e6e069e63d8d65d35af61b6a98fad9b1730d16e45f1"
+  },
+  ".zshrc": {
+    "sha256": "e82abc794ef67b4ca9e2c311b5f1188ba25dcadfaf2fc4f790ab69e38d49723f"
+  },
+  "AGENTS.md": {
+    "sha256": "3a3479abc5830588996695ed0790b32441920e9dfb3f990e261c7f4fce080efd"
+  },
+  "LICENSE": {
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "PACKAGES.md": {
+    "sha256": "2f561aa4a4d5d8d9e3c873b0d85ec3a2a1cf60d217d754708032b20b0c7fa75e"
+  },
+  "README.md": {
+    "sha256": "2362a7e040791186675357db376db85a9f723e3f8409f5a93c1e1083bd69014f"
+  },
+  "assets/preview.png": {
+    "sha256": "79440b0b8d27889b987e89ad145f1d83a68bab3bee2a0395a5bbcb9deb7d2981"
+  },
+  "check-files.py": {
+    "sha256": "a45b4c3062b4539f3b713f397a5076f88e19f26cc7f5ae6025be5123b13fce06"
+  },
+  "extras/dark-reader/zen-darkreader.json": {
+    "sha256": "2384d60bf2de2b976af6b95940a11e4c3c366268ddeea6edfd7a1cf11832aabc"
+  },
+  "extras/obsidian/Ashen/manifest.json": {
+    "sha256": "07fd455b2e98fddf67dcc1c6fc0ed2ed580c20274ab653b4a2d3a66f9e2d287a"
+  },
+  "extras/obsidian/Ashen/theme.css": {
+    "sha256": "ac5daf9decbd617f4254b4782d34b6dfbe139d1e31b5ed4d44981eebb4539033"
+  },
+  "extras/obsidian/appearance.json": {
+    "sha256": "336f9670f1f5e2a4b68fa2641fe5b8ec1275131e32caab616ab4df4e6dd46ca1"
+  },
+  "extras/oh-my-zsh/LICENSE.txt": {
+    "sha256": "6772e603fd19666902ab7541f49f3d9e92637539fb0840605615d8c6d18fc3f6"
+  },
+  "extras/oh-my-zsh/UPSTREAM.md": {
+    "sha256": "068110df9965bc1ab5223965f8d31e131d40d42e0a24d02689f9ebb3d633c6f7"
+  },
+  "extras/oh-my-zsh/custom/plugins/zsh-autosuggestions/LICENSE": {
+    "sha256": "4598a6be0b8d7f2b708da5259d2a30d4e15e59b3c66781bab9e27744a9f859d8"
+  },
+  "extras/oh-my-zsh/custom/plugins/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh": {
+    "sha256": "70ade54608660b10a0039eefbd3f8f98b92875c0ce53959174a7c7442eecc9d4"
+  },
+  "extras/oh-my-zsh/custom/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh": {
+    "sha256": "eec7ba8f7a71414ace0ea0fab0908d005b24cf65d83b169c0ff97815d3cfc51a"
+  },
+  "extras/oh-my-zsh/lib/async_prompt.zsh": {
+    "sha256": "07f5151c6c668a84e0f491cf0659ac862253211b82746a4375b185247b243d7d"
+  },
+  "extras/oh-my-zsh/lib/bzr.zsh": {
+    "sha256": "9b8aba3d9de39a318c95e1986ec6898c15f65099df470d538ac76797be998f5d"
+  },
+  "extras/oh-my-zsh/lib/cli.zsh": {
+    "sha256": "98c3f55db1c30941143248d3cbd2eaf2aba9eb67ad0054b3f0e85510b29a46f5"
+  },
+  "extras/oh-my-zsh/lib/clipboard.zsh": {
+    "sha256": "9eeaccde501f53d1858a69c875d071ae4f797748c1375514e741bf1109d329c8"
+  },
+  "extras/oh-my-zsh/lib/compfix.zsh": {
+    "sha256": "e0da59183625abee4f392256680c323d1b5a2294dee19a08a617243654742722"
+  },
+  "extras/oh-my-zsh/lib/completion.zsh": {
+    "sha256": "f03873e6c60ed4f93e03be6de252931ef3bad849cbc427edec08599323fbe187"
+  },
+  "extras/oh-my-zsh/lib/correction.zsh": {
+    "sha256": "c7184b29c837815973410d835dc2c02697275242e8a6cb0d8cb5c0e71e8dccf6"
+  },
+  "extras/oh-my-zsh/lib/diagnostics.zsh": {
+    "sha256": "45367003a04542f0660be08e71e7347e35a20166410d45f31215c2894465d9ef"
+  },
+  "extras/oh-my-zsh/lib/directories.zsh": {
+    "sha256": "36f3726f94c86ff214bc99b7e37ec1363da276b43209c777675779a7da4f2398"
+  },
+  "extras/oh-my-zsh/lib/functions.zsh": {
+    "sha256": "14faf59d57e559be2579922335f42ca6b62ef8f888b75d78579bed6e5c42af9f"
+  },
+  "extras/oh-my-zsh/lib/git.zsh": {
+    "sha256": "b135c2cae03645ed07bbefa87f03d6d1c8c6893d654b5846f8349b8ccdcfb1dc"
+  },
+  "extras/oh-my-zsh/lib/grep.zsh": {
+    "sha256": "836a3789a896938c9254775ca067c533736238995faf04491b200bba75fda2f8"
+  },
+  "extras/oh-my-zsh/lib/history.zsh": {
+    "sha256": "82e8491f4cbda2fa19c49f026d43db49c918d9cb7dfcd0b86fc09469f06a180a"
+  },
+  "extras/oh-my-zsh/lib/key-bindings.zsh": {
+    "sha256": "03b1ea86c8079b85f95d9f2de2f0fc081d5cdf6ba87e86494e97ba9630e1090d"
+  },
+  "extras/oh-my-zsh/lib/misc.zsh": {
+    "sha256": "5d7ea556f8b288d327113d204dbc522994c0bc22a51085739cb74429fa719eeb"
+  },
+  "extras/oh-my-zsh/lib/nvm.zsh": {
+    "sha256": "e4280b7894032d54bb35e909324a2368fa5f0914daeb7a8f1cb99c196cfea304"
+  },
+  "extras/oh-my-zsh/lib/prompt_info_functions.zsh": {
+    "sha256": "404031a84b4a096a2881587484e9967f7bdd4e48551e49a9e6f2f0ca33a55e99"
+  },
+  "extras/oh-my-zsh/lib/spectrum.zsh": {
+    "sha256": "8a5864e94b9eee0ec06c5b9b4e07fb69a3122e59d4dfdadfb19ceab97db18f6f"
+  },
+  "extras/oh-my-zsh/lib/termsupport.zsh": {
+    "sha256": "919f8fc1e30ff8e4f34ba58a7f2869d766b7d40f0f0d668c961bc7dd43dc1128"
+  },
+  "extras/oh-my-zsh/lib/tests/cli.test.zsh": {
+    "sha256": "c9a3511708c1c61f42dbe07664dc67ed497aa96654dc2852c5a8a220a81a1405"
+  },
+  "extras/oh-my-zsh/lib/theme-and-appearance.zsh": {
+    "sha256": "015124014cb6389832232c3c66abf4f0717d81209a81c6ebcd51dc2c59899bca"
+  },
+  "extras/oh-my-zsh/lib/vcs_info.zsh": {
+    "sha256": "59bab4934458a7ffa0764e4c6582a5257f2c6f6c3ea138db347c1e8f0f3a02b9"
+  },
+  "extras/oh-my-zsh/oh-my-zsh.sh": {
+    "sha256": "0a5763b8359224830de35c2f5671ef5c929f8b640e418cb457273b6421d68315"
+  },
+  "extras/oh-my-zsh/plugins/git/README.md": {
+    "sha256": "37d6f6031dc191e85a18c2d5f889681f117551dc10799db2c6a34d1024dcaa9d"
+  },
+  "extras/oh-my-zsh/plugins/git/git.plugin.zsh": {
+    "sha256": "6680ddec8a7e478c370229d33ac67663171a91b37b4434a2d48e9381a9e80256"
+  },
+  "extras/oh-my-zsh/plugins/git/tests/version-cache.test.zsh": {
+    "sha256": "afed286dc3c69bc787a2b90f83bdb30f1d688b643c85a01dbe8771512bebd580"
+  },
+  "extras/oh-my-zsh/tools/changelog.sh": {
+    "sha256": "b07453b3259876571f74f6042458e992a6e0583b7ab63f3ccb42f33ea968fc2d"
+  },
+  "extras/oh-my-zsh/tools/check_for_upgrade.sh": {
+    "sha256": "72a6edf799f16ad2a30129eedf5ea5fcddfeec67e66f01e42d0cb78e06fdf344"
+  },
+  "extras/oh-my-zsh/tools/install.sh": {
+    "sha256": "3f9f1b6269deddc51cdcab2a689f54821e6e62c24401f970de4bfafad328b2ef"
+  },
+  "extras/oh-my-zsh/tools/require_tool.sh": {
+    "sha256": "3b5b85a2cd2246ce5f9f57e357709d31e8d7615f37e425ecf78ff05de69f30a8"
+  },
+  "extras/oh-my-zsh/tools/shellsaver.zsh": {
+    "sha256": "3bf8a6b0401010fe85f139e3f087eaef9a32ce2d842832976d5157f97c51ca22"
+  },
+  "extras/oh-my-zsh/tools/tests/changelog.test.zsh": {
+    "sha256": "5063fcd6e2a6a4d7c5f032bcdd4e90d9bc03a3772416d9b06dc74d33164a2fba"
+  },
+  "extras/oh-my-zsh/tools/theme_chooser.sh": {
+    "sha256": "52e1934f408267f66c4f155f5cf6b39c7c7f876d56044e03b421218b62bf354a"
+  },
+  "extras/oh-my-zsh/tools/uninstall.sh": {
+    "sha256": "1bbd4a971421431b7253de8c5f6005667c3585a2caa5640bddca3624ff77eab6"
+  },
+  "extras/oh-my-zsh/tools/upgrade.sh": {
+    "sha256": "afbc1cda5d73cbdfd985a21af5e6f6489a7ba7b51a89d8b98a931e42644f5089"
+  },
+  "extras/prism/Ashen/preview.png": {
+    "sha256": "d8e33463f00c66785ba472b45cfe799dcff3c3ffc9cff19a997ed44168e7fa35"
+  },
+  "extras/prism/Ashen/theme.json": {
+    "sha256": "92229ef02c3856621247c12fe41e298cc5a3a54ccd00dff39ebefb738d2c80f6"
+  },
+  "extras/prism/Ashen/themeStyle.css": {
+    "sha256": "14560b7d7e73c04d2eca0b640fe71831ecafefdd57e01969ea8efa8eeb5ce08e"
+  },
+  "extras/quicksettings/.gitignore": {
+    "sha256": "44c92e3a70ad3307b7056871c2bdb096d8bfa9373f5bf06a79bb6324a20ff2fb"
+  },
+  "extras/quicksettings/Cargo.lock": {
+    "sha256": "f9df15a8d0a9a67b9cffe1df54e784cae0603308fc620a3c1b88511d43b38bed"
+  },
+  "extras/quicksettings/Cargo.toml": {
+    "sha256": "5ba56296bc42e1fef9efc32581e4fd3276633766904c9e053b6db73c82da4ebb"
+  },
+  "extras/quicksettings/README.md": {
+    "sha256": "dbbf35a5d20b65fa1a8a7dc61c977a4766bc2cf0ef7cf74c3b45556d3ba971cc"
+  },
+  "extras/quicksettings/install.sh": {
+    "sha256": "f715bcb0a1e78af5770d14b4377e2d708261d7ddd3fddbf73ea568da74ab5f28"
+  },
+  "extras/quicksettings/src/app.rs": {
+    "sha256": "3d45de11d75e24bfa8a248acfee6be926c27de79a853f999def916fbafeb6dff"
+  },
+  "extras/quicksettings/src/audio.rs": {
+    "sha256": "3ba3801c3d5347baf8d867052c108e94cb09091ad46fdb92615a7ad29107c06a"
+  },
+  "extras/quicksettings/src/backend.rs": {
+    "sha256": "9f1cbb11743c45142f4a5d557054ffe715a207619c572c976cba91c5402c6d81"
+  },
+  "extras/quicksettings/src/ipc.rs": {
+    "sha256": "08e1071f7c956285b6cea5a25c737dad02c092525ef176d8d1f0f84d51121d93"
+  },
+  "extras/quicksettings/src/keys.rs": {
+    "sha256": "681cc27a4e963925a2f73fe6211ef3ffe90e57cb3645652914de067eb402f981"
+  },
+  "extras/quicksettings/src/main.rs": {
+    "sha256": "cb68f34c196ba21ab470942f8c09e28196c53cfe1c93b7c86d5613a1f16faf1c"
+  },
+  "extras/quicksettings/src/media.rs": {
+    "sha256": "668250f88b1475e65bdec92635e42bc994ba32c4d87a7ff80b56950b66fef7f8"
+  },
+  "extras/quicksettings/src/pairing.rs": {
+    "sha256": "fe453edfd2dd51167294c41ba35c6d961ba1536d909c7e45bbac0557dafdccf2"
+  },
+  "extras/quicksettings/src/settings.rs": {
+    "sha256": "da8e4d393b4a904ca2609110d9d5f791f6a80759bc68f7346a029552090521d3"
+  },
+  "extras/quicksettings/src/ui.rs": {
+    "sha256": "82b760d0bf29f8ff590cd0b96e9e50f4aca3dbfb840d7c064c5c845dd687e45f"
+  },
+  "extras/quicksettings/style.css": {
+    "sha256": "c8e03f205e38dc4f7051cd7b678ab74f3dbf6dfcf1060f33b9494c6ad22880f7"
+  },
+  "extras/screen-translator/.gitignore": {
+    "sha256": "0a4280e5ee8f75c7bee390b97e95b2d6ea55ab42e2701f013563db9aeded4b65"
+  },
+  "extras/screen-translator/Cargo.lock": {
+    "sha256": "0c7b74fd28820f5d59df74a3045d6286ab88ac8813f584d51578a71008295d41"
+  },
+  "extras/screen-translator/Cargo.toml": {
+    "sha256": "1af542ee643c91fa82a3220eee40283263df21a1f325eb73b748309eed72e220"
+  },
+  "extras/screen-translator/README.md": {
+    "sha256": "c79806e2e1d93297a9ab5a472a97e7ad37eddfb90f11abf027ba08c287a82e09"
+  },
+  "extras/screen-translator/prepare.py": {
+    "sha256": "bffad5919f3c8f7683ade12b487928d35c84e8fb48253eb9bfbeec0d28fc1e61"
+  },
+  "extras/screen-translator/requirements.txt": {
+    "sha256": "03a17f27aa3bc5bd50eae302c76c1726e30739d7a0e0fd1307aea30b4e63eac8"
+  },
+  "extras/screen-translator/setup.sh": {
+    "sha256": "b60fb43f040afd14bab1cb221256e4507957e446fa3187488e82d938cdb290eb"
+  },
+  "extras/screen-translator/src/geometry.rs": {
+    "sha256": "bb481c28651b5ec538d94382cadf2626db2d5a7837aad7fb76fb783c7ad06acf"
+  },
+  "extras/screen-translator/src/main.rs": {
+    "sha256": "1325b52d40859583a828d31abef69bc82bbba33d6df91a88d57fdafd5dbc972e"
+  },
+  "extras/screen-translator/style.css": {
+    "sha256": "61fdf7285138f8f8289e21f9657356a6a464bebd22380eba13b10ec1fb92087d"
+  },
+  "extras/screen-translator/test_worker.py": {
+    "sha256": "036d4a7c145a52d69b1e472d59c554c865073a5de86d283eb4a56fe222fcff8a"
+  },
+  "extras/screen-translator/worker.py": {
+    "sha256": "10df3a53190aca1839d314a4e6c8e92761ac4713c668e619276382d915d60145"
+  },
+  "fonts/fontawesome/fa-brands-400.ttf": {
+    "sha256": "0821aa9ca9cc259fad64b1dc7f1cc5be71faaee46bb945ede763fca0c4166bed"
+  },
+  "fonts/fontawesome/fa-solid-900.ttf": {
+    "sha256": "d2f0593540b0e33ba6de255a54f272d466e31144806956bea8cfdbf7edffc9bd"
+  },
+  "install.sh": {
+    "sha256": "e1307bed0ff69f2c953ddce3168c1664b57b8dc60b51afdc823bc21acb7cb701"
+  },
+  "packages/aur.txt": {
+    "sha256": "bb34486916b6d62a8794cb4a939c7ec486079f2eed4d9561e50f1a9a46a7201f"
+  },
+  "packages/base.txt": {
+    "sha256": "b99c828eecac3988dce9681a782364a3f7611045f91c6efe84b88ad831be5ed0"
+  },
+  "packages/extra-pacman.txt": {
+    "sha256": "b29402e0cee934f11ceb284c0743e779c0410295fae914d4edd9acd4a7f961d5"
+  },
+  "packages/pacman.txt": {
+    "sha256": "c331a5c57a3ddd5fd67ea374ab84f5dcee304f4cb7a3d1ea3d6aa2124723c7a3"
+  },
+  "system/fix-boot.sh": {
+    "sha256": "3ccffbbf2c93fa21024fe815b6b75b0910951926d1dde62060a02ed16ef03149"
+  },
+  "system/ly/config.ini": {
+    "sha256": "242d314bf5f28eb580689951574efb8265196477de74ae2be9646f170a0a4265"
+  },
+  "system/ly/startup.sh": {
+    "sha256": "98f9fafd5b59be4f30d1f6420135940cc99e7fb5072de91ef9d9425b112ac459"
+  },
+  "system/sddm/sddm.conf.d/ashen.conf": {
+    "sha256": "c3a81ff06e1f946d2cd0d86a443c56a2080178de4c34ae19b00068ef3c15d799"
+  },
+  "system/sddm/themes/ashen/InputField.qml": {
+    "sha256": "40087d3027b8c8fbb2d8bc62db15995acc07c8419eec61fff2f1b51bcedead92"
+  },
+  "system/sddm/themes/ashen/Main.qml": {
+    "sha256": "fecf76e95a92ffc07428764b2c4ea7e4e2f855ccc7e5d7059006e49b7834b15c"
+  },
+  "system/sddm/themes/ashen/SessionBox.qml": {
+    "sha256": "40a0077896e4ac4cf2885304709e39886187cb6edb32eac10a7109c95ba3ed63"
+  },
+  "system/sddm/themes/ashen/background.jpg": {
+    "sha256": "605ada8115bbac54e9a96ef11747ba6d1b16c620370f03486b97fe2f891d5e5c"
+  },
+  "system/sddm/themes/ashen/chevron-down.png": {
+    "sha256": "edc045ddb9e6a179ce67c7aa4e0d1f13ef246a30dd776ea3c675aff286ea393a"
+  },
+  "system/sddm/themes/ashen/metadata.desktop": {
+    "sha256": "23c2d403014dbccc9ce4a2ec99b4ac87137fbdd94842799852187781667daeda"
+  },
+  "system/sddm/themes/ashen/theme.conf": {
+    "sha256": "e4c8c8309285d40f7cd97eff7530921fed0cde0f42ff9eb2b15e0978ece6c276"
+  },
+  "themes/TokyoDark/cinnamon/cinnamon.css": {
+    "sha256": "e0ed5b2645a89bdbf037d4f47faa68a93b88f4903e0dfb5e2d2261e6b4467ea7"
+  },
+  "themes/TokyoDark/gnome-shell/gnome-shell.css": {
+    "sha256": "727eb7802542fc6a90c2e96459967f96526c6941ccf14eb8017ed3cdc4d1bd0d"
+  },
+  "themes/TokyoDark/gnome-shell/pad-osd.css": {
+    "sha256": "48222fdb1ead96ef08bf72975c363ad1600ef0d3d08959b491cb7b9457a86995"
+  },
+  "themes/TokyoDark/gtk-2.0/apps.rc": {
+    "sha256": "713f60ef93d00b0d1fac2e4191425366e1286e4d4a7f7360be1b62822c1c92b1"
+  },
+  "themes/TokyoDark/gtk-2.0/hacks.rc": {
+    "sha256": "adf63e6008b22b0a52f512d7bffe28e3a4cbb5abf7cfb80cb370c898d089050a"
+  },
+  "themes/TokyoDark/gtk-2.0/main.rc": {
+    "sha256": "731affd00acc53eebbac980d4e495b6d08931e48cb2502fed57e8a075c95e8c4"
+  },
+  "themes/TokyoDark/gtk-3.0/gtk-dark.css": {
+    "sha256": "df966303d93fc34958618de928ee8ad10c80e5cde5cac7836644007e8621b7b8"
+  },
+  "themes/TokyoDark/gtk-3.0/gtk.css": {
+    "sha256": "df966303d93fc34958618de928ee8ad10c80e5cde5cac7836644007e8621b7b8"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/checkbox-checked-symbolic.svg": {
+    "sha256": "e7fcb2518b00f5830470bb558fdd1a1121b230152613ad1c3f52dd21b33274b2"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/checkbox-checked-symbolic@2.svg": {
+    "sha256": "cf37a0ca006f8c835d49b666d4afe6f4d3efcd4f1358cdcd3b0e26728bec394b"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/checkbox-mixed-symbolic.svg": {
+    "sha256": "2cce3bc8a76b7264da65ecc7a73beabfc20f230f2888b83843248603a457407e"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/checkbox-mixed-symbolic@2.svg": {
+    "sha256": "a3ed77b59cd0a55147fcf5a4edb37aa1b360afb15781a27f4acb9e18698c8a33"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/close-symbolic.svg": {
+    "sha256": "d71a5a5f4d49c3406ca5d579d5469447dc0ce93cd02ab921c3f71e258d7e76c1"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/close-symbolic@2.svg": {
+    "sha256": "a784b1073f35e7c58503402e960000ab5f4720e036d7e4dff580c0c715834a4e"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/cursor-handle-symbolic.svg": {
+    "sha256": "94713575609e189fc74d439b920daff0f9808b5c88209842c60d44021f450fa8"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/maximize-symbolic.svg": {
+    "sha256": "b9b7f086f6711fa2c8b070a52d4cd5003fbd69da345b06f014f897a9f93f8b5a"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/maximize-symbolic@2.svg": {
+    "sha256": "860eaff8fa0d4b4e9ac75fb12adf5c53fd258e732d66550956877132da0223ec"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/menu-radio-symbolic.svg": {
+    "sha256": "6f61a60906de473a2574ee31b146d929aa522fc7c52a42e5dfa196d182061b50"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/menu-radio-symbolic@2.svg": {
+    "sha256": "0e54d630fb95ae5902212b1e6a547046a5c58530209ed30f35c7a48adb344522"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/minimize-symbolic.svg": {
+    "sha256": "e1b791ef38856b420b320f1a06633f4ad71c61596c0984c5f9c1a6c016a2581f"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/minimize-symbolic@2.svg": {
+    "sha256": "c827d299836b0fb69ab6e1fc98806bcf685950da994e5b3d32c7a88f47d3c8ff"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/radio-checked-symbolic.svg": {
+    "sha256": "eed1112b4b4f4e9515df8f34ab6b9289ef6320286d8f8b6296691300926a8e8a"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/radio-checked-symbolic@2.svg": {
+    "sha256": "530b03225cdd46a397cdedcbcd3128cbbc8441a1490d096f53fd43fda51e2412"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/radio-mixed-symbolic.svg": {
+    "sha256": "2cce3bc8a76b7264da65ecc7a73beabfc20f230f2888b83843248603a457407e"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/radio-mixed-symbolic@2.svg": {
+    "sha256": "a3ed77b59cd0a55147fcf5a4edb37aa1b360afb15781a27f4acb9e18698c8a33"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-after-slider-dark.svg": {
+    "sha256": "ca9fa5340ce06f6c724fa57270282ef61a7fe10554c932806874225c4ae5c20b"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-after-slider-dark@2.svg": {
+    "sha256": "a0046700cabb1781e80c4238ce646984a9bddcdd85e5c29414773373e7e1cf1f"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-after-slider-disabled-dark.svg": {
+    "sha256": "9a4ac374361a49b923cc0ac03a421ada3a48b4b63d5e8867d675394c05040084"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-after-slider-disabled-dark@2.svg": {
+    "sha256": "f5639530896522d11c003a7027ea12a035b1fccddabfbe9c84ca0c484dc8ffbb"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-after-slider-disabled.svg": {
+    "sha256": "7768555c13030cbadf4c96447805ea9ac5d2bd86f60e15a4c5d74ba310fd9c37"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-after-slider-disabled@2.svg": {
+    "sha256": "babb68515307d26e73c4b1b71e267f4957915c8fc85740cb2cec9572f79256c4"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-after-slider.svg": {
+    "sha256": "ef53472a329028c6e79aac5e46d81776fcdd7a0ef78cdf813462888a333046d3"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-after-slider@2.svg": {
+    "sha256": "1ba601d4ffee0371dbd37738385056fdc3c4f00f7b856bbec6f914cca605b6f7"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-before-slider-dark.svg": {
+    "sha256": "79e809ff3f14467e026ae3d795ad27923775388ab7f06b7297e9712413eb8f31"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-before-slider-dark@2.svg": {
+    "sha256": "b463b789b56fdef5c901e78318ea5bafbe39a5f4178a9d29c41cb027eea5259f"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-before-slider-disabled-dark.svg": {
+    "sha256": "dc0c125808b66af0b485e3ff724180f87023d6a93903be8a0ad38b108ae51d1e"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-before-slider-disabled-dark@2.svg": {
+    "sha256": "8906c7610e5c612104e3da2e822e4c9b41b94ab3aa2184260a6de051f8b4d20c"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-before-slider-disabled.svg": {
+    "sha256": "5a536cad8937e285d0c9a0d215d98fea6270f53dfb8a3ad356216a9f71835855"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-before-slider-disabled@2.svg": {
+    "sha256": "b47ce857698b68e51630179ee662c3de6ff95c3b761261604e3363b3b3f667ff"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-before-slider.svg": {
+    "sha256": "a5cf6719bae63c600d18b8318591cce386ee9776b8b4050a4cd5ddd4c2f8d915"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-horz-marks-before-slider@2.svg": {
+    "sha256": "91bcfe322d265c87af7d7460b8414033343043646b207e800ac21060d433a76f"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-after-slider-dark.svg": {
+    "sha256": "86eca9b424c99c348303e5b828460195236bc8318457e2e7b87af2bc4d3efd3b"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-after-slider-dark@2.svg": {
+    "sha256": "f987b6139bffca19ef0454a19168c2440706dd840f2c2c359dbc92e90f01013d"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-after-slider-disabled-dark.svg": {
+    "sha256": "8de6bc723514429359a9b1240eb39d3d0843feb1504cb6dbfab0b09c0c7a54ce"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-after-slider-disabled-dark@2.svg": {
+    "sha256": "e21cb5bf620f9d1f1f864dff4943514c581f942c0fb10fce18621f3c30c00bed"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-after-slider-disabled.svg": {
+    "sha256": "abd1ff47f6b5796d77b18696f8c28263efeae139a587da6dfaa47087468cde37"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-after-slider-disabled@2.svg": {
+    "sha256": "cc18c842a14793a1a00f5eb90a505334cd58b543d1f8d50f89d3f72ff53c87e8"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-after-slider.svg": {
+    "sha256": "201a9191a756dfdbd2890d686e3a6d9e55d49b1227c1f48fa5827d0c92b80284"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-after-slider@2.svg": {
+    "sha256": "ba815f6b78382eb930916543fd474bb09160240d338699bef10c90765ce7c8cd"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-before-slider-dark.svg": {
+    "sha256": "cfd3db752f96a19224daa55094a54d39a96e8550bed8e89152b30b3e812f5025"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-before-slider-dark@2.svg": {
+    "sha256": "e871cd4d518e1abcae374eff09afbd73f5bfa3c7b2b3f0b9a190af2b78755266"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-before-slider-disabled-dark.svg": {
+    "sha256": "034e07057d78fdd2d7d5e0f27939562c23ee83a1499c34e9daa40ac8d172f974"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-before-slider-disabled-dark@2.svg": {
+    "sha256": "9ff22e75d1ac0310dabc53285d2561720e74ac28e7fa108ea3522454e85567e7"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-before-slider-disabled.svg": {
+    "sha256": "67082c523dc99d2ccf38d13e54b4dae0ba32c113a30b28ed0af7117f73c2b3fd"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-before-slider-disabled@2.svg": {
+    "sha256": "f914cf3229e847120d181830e3fd17ea037686f2f99512c485c3026f9e667d16"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-before-slider.svg": {
+    "sha256": "060ae068dbf7ecad7ce7faead58dd0b1e5d29f55139c8226731129700ea6ed7f"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/scale-vert-marks-before-slider@2.svg": {
+    "sha256": "d8fe93de61d59793241b5a4a4ef54829b3f509b3057dadbd76142d096a0ac380"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/selectionmode-checkbox-checked-dark.svg": {
+    "sha256": "4d033787dc6efbd1462f1601b910b0d1942dd6f6dd6dc6340a1316f5ca4aa73e"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/selectionmode-checkbox-checked-dark@2.svg": {
+    "sha256": "d4615ef219ed19936e3973e8ce8ad492af8f3c65c4af4200bbd88ba8eb910a05"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/selectionmode-checkbox-checked.svg": {
+    "sha256": "4d033787dc6efbd1462f1601b910b0d1942dd6f6dd6dc6340a1316f5ca4aa73e"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/selectionmode-checkbox-checked@2.svg": {
+    "sha256": "d4615ef219ed19936e3973e8ce8ad492af8f3c65c4af4200bbd88ba8eb910a05"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/selectionmode-checkbox-unchecked-dark.svg": {
+    "sha256": "2be57897bca2be70570680ba797c49127293a94cb48bb99ad3fa79d03af9b6b7"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/selectionmode-checkbox-unchecked-dark@2.svg": {
+    "sha256": "f91b16d18c1740138ed7309fb6377a1a1fe84def1984b71eb89a7d5b98711a84"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/selectionmode-checkbox-unchecked.svg": {
+    "sha256": "2be57897bca2be70570680ba797c49127293a94cb48bb99ad3fa79d03af9b6b7"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/selectionmode-checkbox-unchecked@2.svg": {
+    "sha256": "f91b16d18c1740138ed7309fb6377a1a1fe84def1984b71eb89a7d5b98711a84"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/small-checkbox-checked-symbolic.svg": {
+    "sha256": "94751d3c0d9bfee42e06c8a5751dcee4009cd5471f8993c5052431bc09bd2c13"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/small-checkbox-checked-symbolic@2.svg": {
+    "sha256": "44002d4646f07df2962a4f3871197aadc2100449026efb21506c3cfe525f193a"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/small-checkbox-mixed-symbolic.svg": {
+    "sha256": "cac28bf6d27b56c7cab8573477fc05704e7413833cc78ee68f74fd5e6ceb8019"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/small-checkbox-mixed-symbolic@2.svg": {
+    "sha256": "cb137d0f7d233642c7038998f673f3e80db094a48d7b05f62a4673c1f35295a6"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/small-radio-checked-symbolic.svg": {
+    "sha256": "c4d25751f46e2053f2da8751f68c756911a89902ce24a18261106a1557a2a49f"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/small-radio-checked-symbolic@2.svg": {
+    "sha256": "115b620fd92d32d130df4e60493c90470b57562d3c37241ab315f74772323f8e"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/small-radio-mixed-symbolic.svg": {
+    "sha256": "cac28bf6d27b56c7cab8573477fc05704e7413833cc78ee68f74fd5e6ceb8019"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/small-radio-mixed-symbolic@2.svg": {
+    "sha256": "cb137d0f7d233642c7038998f673f3e80db094a48d7b05f62a4673c1f35295a6"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/unmaximize-symbolic.svg": {
+    "sha256": "49d7b51c206e6f83fcc7c3070237e47ef182ef42e0817fa9c499b0d087d420b6"
+  },
+  "themes/TokyoDark/gtk-4.0/assets/unmaximize-symbolic@2.svg": {
+    "sha256": "7a1c8bb07945c17edf4c43e16bf990152fb39cb1eb7b33a923cab0c3af8a6dcf"
+  },
+  "themes/TokyoDark/gtk-4.0/gtk-dark.css": {
+    "sha256": "97278393e151e0217fe3764dc6043a262a86cbb976f0c5cce28c633c11220311"
+  },
+  "themes/TokyoDark/gtk-4.0/gtk.css": {
+    "sha256": "e6a89ad6adc28b1108827f617530181c8f0d4d96f83a5973b5f993ac57acf64c"
+  },
+  "themes/TokyoDark/index.theme": {
+    "sha256": "cc5f2160d5e8ac32dccb18ee634860d3cc7e2978c15311c5e7a74c3d46227d51"
+  },
+  "themes/TokyoDark/metacity-1/metacity-theme-1.xml": {
+    "link": "metacity-theme-3.xml"
+  },
+  "themes/TokyoDark/metacity-1/metacity-theme-2.xml": {
+    "link": "metacity-theme-3.xml"
+  },
+  "themes/TokyoDark/metacity-1/metacity-theme-3.xml": {
+    "sha256": "d76b87427a0b261b6bd9b230f3df00c8419576737a13d487e71a45d462e195b6"
+  },
+  "themes/TokyoDark/xfwm4/themerc": {
+    "sha256": "f6b4ac03c527c8479eda0077037112a8bac6be382665a4313f53f8874c76df26"
+  }
+}

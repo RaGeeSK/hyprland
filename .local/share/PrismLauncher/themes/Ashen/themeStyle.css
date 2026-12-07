@@ -1,0 +1,10 @@
+/*
+ * Ashen theme for Prism Launcher (palette from ashen.nvim)
+ * Background kept at #0e1116
+ */
+
+QToolTip {
+	color: #b4b4b4;
+	background-color: #191919;
+	border: 1px solid #535353;
+}

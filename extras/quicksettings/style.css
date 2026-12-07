@@ -1,0 +1,385 @@
+/* ─────────────────────────────────────────────────────────
+   Быстрые настройки — Tokyo Night Dark
+   Макет элементарный: панель → блоки. Меняй размеры здесь.
+   ───────────────────────────────────────────────────────── */
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 14px;
+}
+
+window.qs-window,
+window.qs-window.background,
+window.qs-window > .background,
+window.qs-window > contents,
+window.qs-window > contents > box,
+.qs-root {
+    background-color: transparent;
+    background-image: none;
+    box-shadow: none;
+    border: none;
+}
+
+/* ── панель ─────────────────────────────────────────────── */
+.qs-panel {
+    min-width: 330px;
+    padding: 14px;
+    background-color: rgba(14, 17, 22, 0.97);
+    border: none;
+    border-radius: 14px;
+    box-shadow: none;
+}
+
+.qs-panel * {
+    outline-style: none;
+}
+
+.qs-panel stack,
+.qs-panel stack > box {
+    background-color: transparent;
+    background-image: none;
+}
+
+/* ── заголовок ──────────────────────────────────────────── */
+.qs-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #b4b4b4;
+}
+
+.qs-close,
+.qs-back {
+    padding: 2px 6px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    background-image: none;
+    box-shadow: none;
+    color: #949494;
+    font-size: 15px;
+}
+
+.qs-close:hover {
+    background-color: #212121;
+    color: #c53030;
+}
+
+.qs-back {
+    color: #df6464;
+}
+
+.qs-back:hover {
+    background-color: #212121;
+    color: #df6464;
+}
+
+/* ── плитки ─────────────────────────────────────────────── */
+.qs-tile {
+    min-height: 52px;
+    padding: 8px 6px;
+    border: none;
+    border-radius: 10px;
+    background-color: #191919;
+    background-image: none;
+    box-shadow: none;
+}
+
+.qs-tile:hover {
+    background-color: #212121;
+}
+
+.qs-tile-power {
+    min-height: 30px;
+    padding: 4px 6px;
+}
+
+.qs-tile.active {
+    background-color: rgba(223, 100, 100, 0.18);
+}
+
+.qs-tile:focus {
+    background-color: #191919;
+}
+
+.qs-tile-icon {
+    font-size: 22px;
+    color: #949494;
+}
+
+.qs-tile-label {
+    font-size: 12px;
+    color: #b4b4b4;
+}
+
+.qs-tile-wifi-icon,
+.qs-tile-sound-icon,
+.qs-tile-power-icon {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    min-width: 32px;
+    min-height: 30px;
+}
+
+.qs-tile.active .qs-tile-icon,
+.qs-tile.active .qs-tile-label {
+    color: #df6464;
+}
+
+/* ── иконки слайдеров ───────────────────────────────────── */
+.qs-icon-btn {
+    min-width: 24px;
+    padding: 2px 4px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    background-image: none;
+    box-shadow: none;
+    color: #b4b4b4;
+    font-size: 16px;
+}
+
+.qs-icon-btn:hover {
+    background-color: #212121;
+}
+
+.qs-icon-btn:focus {
+    box-shadow: none;
+    color: #df6464;
+}
+
+.qs-icon-btn.muted {
+    color: #949494;
+}
+
+/* ── слайдеры ───────────────────────────────────────────── */
+.qs-scale {
+    min-height: 28px;
+}
+
+.qs-scale trough {
+    min-height: 6px;
+    border-radius: 3px;
+    background-color: #212121;
+}
+
+.qs-scale trough highlight {
+    border-radius: 3px;
+    background-color: #df6464;
+}
+
+.qs-scale slider {
+    min-width: 14px;
+    min-height: 14px;
+    border: 0;
+    border-radius: 999px;
+    background-color: #b4b4b4;
+    background-image: none;
+    box-shadow: none;
+}
+
+.qs-scale:focus slider {
+    background-color: #e5a72a;
+}
+
+.qs-value {
+    color: #949494;
+    font-size: 12px;
+}
+
+/* Текущий трек над общей громкостью. */
+.qs-media {
+    padding: 2px 4px;
+    background: transparent;
+}
+
+.qs-media-art {
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 6px;
+    background: #191919;
+}
+
+.qs-media-placeholder {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 18px;
+    color: #949494;
+}
+
+.qs-media-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #b4b4b4;
+}
+
+.qs-media-artist {
+    font-size: 11px;
+    color: #949494;
+}
+
+.qs-media-control {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 13px;
+    min-width: 20px;
+    min-height: 26px;
+    padding: 2px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    box-shadow: none;
+    color: #b4b4b4;
+}
+
+.qs-media-control:hover {
+    color: #df6464;
+}
+
+.qs-media-control:disabled {
+    color: #535353;
+}
+
+/* ── нижние кнопки ──────────────────────────────────────── */
+.qs-action {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #191919;
+    background-image: none;
+    box-shadow: none;
+    color: #b4b4b4;
+}
+
+.qs-action:hover {
+    background-color: #212121;
+}
+
+.qs-action:focus {
+    color: #df6464;
+}
+
+.qs-action-icon {
+    color: #df6464;
+}
+
+/* ── встроенное меню питания ────────────────────────────── */
+.qs-power {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #191919;
+    background-image: none;
+    box-shadow: none;
+    color: #b4b4b4;
+}
+
+.qs-power:hover {
+    background-color: #212121;
+}
+
+.qs-power:focus {
+    color: #df6464;
+}
+
+.qs-power-icon {
+    color: #b4b4b4;
+    font-size: 15px;
+}
+
+/* ── страницы Wi-Fi, Bluetooth и уведомлений ───────────── */
+.qs-settings-card {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: transparent;
+    background-image: none;
+    color: #b4b4b4;
+}
+
+.qs-settings-card .qs-action,
+.qs-settings-card .qs-action:hover {
+    background-color: transparent;
+}
+
+.qs-settings-card .qs-action:hover {
+    color: #df6464;
+}
+
+.qs-settings-status {
+    color: #949494;
+    font-size: 12px;
+}
+
+.qs-settings-status.error {
+    color: #df6464;
+}
+
+.qs-settings-card passwordentry {
+    min-height: 30px;
+    background-color: #212121;
+    color: #d5d5d5;
+    border-radius: 6px;
+}
+
+.qs-audio-mute {
+    opacity: 0;
+    transition: none;
+}
+
+.qs-audio-row {
+    padding: 4px 10px;
+}
+
+.qs-audio-heading {
+    padding: 0 10px;
+}
+
+.qs-audio-row .qs-scale {
+    min-height: 18px;
+    padding: 0 4px;
+    margin: 0;
+}
+
+.qs-audio-row .qs-audio-mute {
+    min-height: 0;
+    padding: 0 4px;
+    font-size: 14px;
+}
+
+.qs-audio-row.pointer .qs-audio-mute {
+    opacity: 1;
+}
+
+.qs-audio-row.muted .qs-audio-title {
+    color: #737373;
+}
+
+.qs-audio-row.muted .qs-scale trough highlight {
+    background-color: #535353;
+}
+
+/* Обводка внутри элемента не меняет его размер и отступы. */
+.qs-panel button:focus,
+.qs-panel entry:focus-within,
+.qs-panel passwordentry:focus-within {
+    box-shadow: inset 0 0 0 1px #df6464;
+}
+
+/* Фокус ползунка обозначается цветом, без обводки строки. */
+.qs-panel .qs-scale,
+.qs-panel .qs-scale:focus,
+.qs-audio-row:focus-within {
+    box-shadow: none;
+}
+
+.qs-panel .qs-scale trough highlight {
+    background-color: #535353;
+}
+
+.qs-panel .qs-scale slider {
+    background-color: #949494;
+}
+
+.qs-panel .qs-scale:focus trough highlight,
+.qs-panel .qs-scale:focus slider {
+    background-color: #df6464;
+}

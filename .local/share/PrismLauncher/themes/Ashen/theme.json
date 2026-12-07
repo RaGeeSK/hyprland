@@ -1,0 +1,29 @@
+{
+    "colors": {
+        "AlternateBase": "#191919",
+        "Base": "#0e1116",
+        "BrightText": "#d5d5d5",
+        "Button": "#212121",
+        "ButtonText": "#b4b4b4",
+        "Highlight": "#DF6464",
+        "HighlightedText": "#0e1116",
+        "Link": "#DF6464",
+        "Text": "#b4b4b4",
+        "ToolTipBase": "#191919",
+        "ToolTipText": "#b4b4b4",
+        "Window": "#0e1116",
+        "WindowText": "#b4b4b4",
+        "fadeAmount": 0.5,
+        "fadeColor": "#535353"
+    },
+    "logColors": {
+        "Launcher": "#DF6464",
+        "Error": "#C53030",
+        "Warning": "#E5A72A",
+        "Debug": "#629C7D",
+        "FatalHighlight": "#C53030",
+        "Fatal": "#0e1116"
+    },
+    "name": "Ashen",
+    "widgets": "Fusion"
+}

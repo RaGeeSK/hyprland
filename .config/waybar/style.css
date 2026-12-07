@@ -1,0 +1,136 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    font-weight: bold;
+    border: none;
+    min-height: 0;
+}
+
+/* Одна общая «таблетка» на весь бар */
+window#waybar {
+    background: transparent;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+}
+
+window#waybar > box {
+    background: #0e1116;
+    border-radius: 999px;
+    margin: 0;
+    padding: 3px 10px;
+}
+
+#workspaces,
+#clock,
+#bluetooth,
+#language,
+#tray,
+#custom-arch,
+#custom-settings {
+    background-color: transparent;
+    color: #b4b4b4;
+    padding: 0px 8px;
+    margin: 0;
+    border-radius: 6px;
+}
+
+#custom-arch {
+    font-size: 15px;
+    padding: 0px 10px;
+    color: #e5a72a;
+}
+
+#custom-arch:hover {
+    color: #e5a72a;
+}
+
+#workspaces button {
+    padding: 0px 2px;
+    margin: 0px;
+    color: #949494;
+    background: transparent;
+    border-radius: 4px;
+}
+
+#workspaces button.active {
+    color: #df6464;
+}
+
+#workspaces button:hover {
+    color: #df6464;
+    background: #212121;
+}
+
+#clock {
+    color: #b4b4b4;
+}
+
+#cpu-memory {
+    background: transparent;
+}
+
+#cpu,
+#memory {
+    background: transparent;
+    margin: 0;
+    padding: 0px 8px;
+    border-radius: 6px;
+}
+
+#cpu {
+    color: #df6464;
+}
+
+#memory {
+    color: #df6464;
+}
+
+#language {
+    color: #e5a72a;
+    font-size: 12px;
+    padding: 0px 8px 4px 8px;
+}
+
+#bluetooth {
+    color: #b4b4b4;
+}
+
+#bluetooth.connected {
+    color: #df6464;
+}
+
+#bluetooth.disabled,
+#bluetooth.off {
+    color: #949494;
+}
+
+#tray {
+    padding: 0px 5px;
+}
+
+#custom-settings {
+    color: #e5a72a;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+#bluetooth:hover,
+#language:hover,
+#custom-settings:hover {
+    background: #212121;
+}
+
+#cpu:hover {
+    background: #212121;
+}
+
+#memory:hover {
+    background: #212121;
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+PATH="$HOME/.local/share/neofetch-shim:$PATH"
+export PATH
+# Запрещаем автоперенос строк: длинный текст обрезается у правого края,
+# а не продолжается слева под логотипом.
+printf '\033[?7l'
+trap 'printf "\033[?7h"' EXIT INT TERM
+/usr/bin/neofetch "$@"

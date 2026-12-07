@@ -9,6 +9,30 @@ Arch Linux + Hyprland dotfiles in the **Ashen** theme with a `#0e1116` backgroun
 
 ## Install
 
+You can copy this entire folder (including hidden files) to a new **installed
+Arch Linux** system; cloning Git is optional. This is a configuration installer,
+not an operating system installer. Run it as your normal user with working
+`sudo`, Internet access and the `[multilib]` repository enabled for Steam.
+Install the prerequisites with `sudo pacman -Syu --needed python git base-devel`.
+The installer updates the system before installing its packages.
+
+For a copied folder:
+
+```sh
+cd ~/teto-dots
+python3 check-files.py
+bash install.sh
+```
+
+The integrity check verifies every bundled file and symlink against
+`files-manifest.json`, including GTK4 links in their installed layout. After
+intentional edits, refresh it with `python3 check-files.py --write-manifest`.
+You can preview installation with `bash install.sh --configs-only --dry-run --yes`.
+The package lists and a dry run were checked locally; a fresh OS installation
+has not been performed as part of this audit.
+
+Alternatively, clone the repository:
+
 ```sh
 git clone https://github.com/RaGeeSK/hyprland.git ~/teto-dots
 cd ~/teto-dots
@@ -16,8 +40,8 @@ cd ~/teto-dots
 ```
 
 The script installs packages, copies configs, backs up the files it replaces,
-substitutes `__HOME__` with your home directory and writes `system/ly/config.ini`
-to `/etc/ly` via `sudo`.
+substitutes `__HOME__` with your home directory and installs the system configs
+for `ly` and SDDM (`system/`) via `sudo`.
 
 ```sh
 ./install.sh --packages-only   # packages only
@@ -35,8 +59,16 @@ The full package list is in [`PACKAGES.md`](PACKAGES.md).
 cp -a .config/. ~/.config/
 cp -a .local/. ~/.local/
 cp -a .zshrc .gtkrc-2.0 ~/
+mkdir -p ~/.oh-my-zsh ~/.themes ~/.local/share/fonts
+cp -a extras/oh-my-zsh/. ~/.oh-my-zsh/
 cp -a themes/TokyoDark ~/.themes/
 cp -a fonts/fontawesome ~/.local/share/fonts/
+mkdir -p ~/.icons
+cp -a .icons/. ~/.icons/
+bash extras/quicksettings/install.sh
+bash extras/screen-translator/setup.sh
+gsettings set org.gnome.desktop.interface cursor-theme Catppuccin-Ashen-Dark
+gsettings set org.gnome.desktop.interface cursor-size 18
 
 find ~/.config ~/.local ~/.zshrc -type f -exec grep -Il '__HOME__' {} + |
 while read -r f; do sed -i "s|__HOME__|$HOME|g" "$f"; done
@@ -46,6 +78,14 @@ sudo install -m 644 system/ly/config.ini /etc/ly/config.ini
 
 The wallpaper and logo are stored in `.config/teto/assets/` and copied with the
 rest of the configs.
+
+## Screen Translator
+
+`Super+Shift+T` selects a screen region and shows a local English → Russian
+translation in a floating Hyprland window (640×400). Russian text passes through unchanged. No daemon or online
+API is used. The installer builds `extras/screen-translator` and downloads its
+OCR / translation models once; see its README for controls and setup details.
+`Home` remains the screenshot shortcut.
 
 ## After installation
 
@@ -57,10 +97,37 @@ rest of the configs.
 
 ## Notes
 
+- Oh My Zsh and the git/autosuggestions plugins are bundled in
+  `extras/oh-my-zsh`; no separate download is needed for the shell configuration.
+- NetworkManager, Bluetooth and PipeWire services are enabled by the installer.
+  Connect to Wi-Fi and pair Bluetooth devices on the new machine yourself.
+- The Lua monitor configuration preserves the original 1080p/180Hz HDMI rule
+  and includes a preferred-mode fallback for other connectors. Adjust the
+  explicit rule if a different monitor uses the same HDMI connector.
+- Browser profiles, cookies, passwords, Obsidian vaults, Minecraft instances,
+  VPN subscriptions, API keys and application accounts are intentionally absent.
+  The included browser configuration does not reproduce profile-specific Zen mods.
 - `tokyodark`/`TokyoDark` names are kept for compatibility; the palette is Ashen.
+- Spotify uses the custom Spicetify Ashen theme and the adblockify extension.
+  Extension source, pinned upstream revision and MIT license are included in
+  `.config/spicetify/Extensions/`. Run `spicetify backup apply` after initially
+  launching Spotify and copying the configs; Spotify application assets must be
+  writable by your user. Reapplying may be necessary after Spotify updates.
 - Hyprland 0.57+ uses `hyprland.lua`; `hyprland.conf` is a legacy copy.
+- The custom Rust quicksettings menu is included in `extras/quicksettings` and
+  built by the installer. See its README for build requirements and controls.
+- The cursor is Catppuccin Mocha Dark recolored to Ashen, size 18; both Xcursor
+  and Hyprcursor formats are included in `.local/share/icons/Catppuccin-Ashen-Dark`.
+  Upstream cursor credits and license, palette and rebuild script are included there.
 - System scale is 1×, fuzzel is scaled separately.
-- The `ly` theme is applied after the display manager restarts.
+- `wl-clip-persist` keeps the regular clipboard available after the source app
+  closes. `cliphist` provides clipboard history separately; both start with Hyprland.
+- Package installation selects `amd-ucode` on AMD systems and includes RTKit,
+  UPower and the wireless regulatory database. For the diagnosed boot warnings,
+  run `sudo bash system/fix-boot.sh`, then reboot. This rebuilds the initramfs,
+  starts RTKit, enables UPower and corrects the Bluetooth configuration directory mode.
+- SDDM is enabled with the minimal Ashen theme and the Hyprland wallpaper;
+  `ly` stays installed as a fallback.
 
 ## Credits
 

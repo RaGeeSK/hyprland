@@ -1,0 +1,45 @@
+window {
+    background-color: #0e1116;
+}
+
+#clock-label {
+    color: #b4b4b4;
+    font-size: 66px;
+    font-family: "Cascadia Code";
+    font-weight: bold;
+}
+
+#date-label {
+    color: #737373;
+    font-size: 17px;
+    font-family: "Cascadia Code";
+}
+
+#input-field {
+    background-color: #191919;
+    color: #b4b4b4;
+    font-size: 15px;
+    font-family: "Cascadia Code";
+    border: 2px solid #df6464;
+    border-radius: 10px;
+    padding: 8px 12px;
+    min-width: 300px;
+    min-height: 24px;
+    caret-color: #df6464;
+}
+
+#input-field:focus {
+    border-color: #df6464;
+}
+
+#error-label {
+    color: #c53030;
+    font-size: 12px;
+    font-family: "Cascadia Code";
+}
+
+#warning-label {
+    color: #e49a44;
+    font-size: 12px;
+    font-family: "Cascadia Code";
+}
