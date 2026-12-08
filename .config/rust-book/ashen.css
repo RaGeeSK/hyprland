@@ -1,0 +1,56 @@
+/* Ashen — matches the Hyprland desktop. Local fonts; no remote imports. */
+:root, .light, .rust, .coal, .navy, .ayu {
+  color-scheme: dark;
+  --bg: #0e1116;
+  --fg: #b4b4b4;
+  --sidebar-bg: #11151b;
+  --sidebar-fg: #949494;
+  --sidebar-non-existant: #737373;
+  --sidebar-active: #df6464;
+  --sidebar-spacer: #272d35;
+  --scrollbar: #454b54;
+  --icons: #949494;
+  --icons-hover: #df6464;
+  --links: #df6464;
+  --inline-code-color: #d87c4a;
+  --theme-popup-bg: #171b22;
+  --theme-popup-border: #323232;
+  --theme-hover: #272d35;
+  --quote-bg: #171b22;
+  --quote-border: #4a8b8b;
+  --table-border-color: #323232;
+  --table-header-bg: #21262e;
+  --table-alternate-bg: #14181f;
+  --searchbar-border-color: #454b54;
+  --searchbar-bg: #171b22;
+  --searchbar-fg: #d5d5d5;
+  --searchbar-shadow-color: transparent;
+  --searchresults-header-fg: #d5d5d5;
+  --searchresults-border-color: #323232;
+  --searchresults-li-bg: #171b22;
+  --search-mark-bg: #704141;
+  --warning-border: #d87c4a;
+  --color-scheme: dark;
+}
+body {
+  font-family: "JetBrainsMono Nerd Font", "DejaVu Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+.content { max-width: 900px; }
+h1, h2, h3, h4, strong { color: #d5d5d5; }
+.sidebar { font-size: 14px; line-height: 1.55; }
+code, pre, .hljs {
+  font-family: "JetBrainsMono Nerd Font", "DejaVu Sans Mono", monospace;
+}
+pre, .hljs { background: #171b22; color: #b4b4b4; border-radius: 6px; }
+pre { padding: 16px; }
+.hljs-keyword, .hljs-selector-tag, .hljs-literal { color: #df6464; }
+.hljs-string, .hljs-attr, .hljs-addition { color: #629c7d; }
+.hljs-number, .hljs-built_in, .hljs-type { color: #d87c4a; }
+.hljs-title, .hljs-function .hljs-title { color: #e49a44; }
+.hljs-comment, .hljs-quote { color: #737373; font-style: italic; }
+.hljs-meta, .hljs-symbol { color: #4a8b8b; }
+a:hover { color: #e49a44; }
+::selection { background: #704141; color: #f5f5f5; }
+:focus-visible { outline: 1px solid #df6464; outline-offset: 3px; }

@@ -193,6 +193,7 @@ install_configs() {
         backup_item "$HOME/.local/share/icons/Catppuccin-Ashen-Dark" ".local/share/icons/Catppuccin-Ashen-Dark"
         backup_item "$HOME/.local/bin/quicksettings" ".local/bin/quicksettings"
         backup_item "$HOME/.local/bin/screen-translator" ".local/bin/screen-translator"
+        backup_item "$HOME/.local/bin/rust-book" ".local/bin/rust-book"
     fi
 
     run mkdir -p "$HOME/.config" "$HOME/.local/bin" "$HOME/.local/share" \
@@ -236,7 +237,9 @@ install_configs() {
     log "Сборка и установка Rust-меню quicksettings..."
     run bash "$REPO_DIR/extras/quicksettings/install.sh"
     log "Сборка и подготовка локального переводчика (нужна сеть для моделей)..."
-    run bash "$REPO_DIR/extras/screen-translator/setup.sh"
+    run bash "$REPO_DIR/extras/screen-translator/setup.sh" --yes
+    log "Подготовка русской Rust Book для чтения офлайн..."
+    run python3 "$REPO_DIR/extras/rust-book/install.py"
     if command -v gsettings >/dev/null 2>&1; then
         run gsettings set org.gnome.desktop.interface gtk-theme TokyoDark
         run gsettings set org.gnome.desktop.interface icon-theme Papirus-Dark

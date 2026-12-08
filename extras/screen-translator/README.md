@@ -1,58 +1,36 @@
-# Screen Translator
+# Hypr Translate
 
-Локальный перевод выделенной области для Hyprland. Rust + GTK4,
-Tesseract OCR (eng/rus), модель Argos EN → RU через CTranslate2 на CPU.
-Ни сервер, ни API-ключ, ни Ollama не нужны. Программа завершается после закрытия.
+Offline screen-region translator for Hyprland. Rust + GTK4, OCR, automatic language detection and a configurable target language. No API keys or background service.
 
-## Установка
+## Install
 
-Нужны `cargo`, `uv`, `grim`, `slurp`, `hyprctl` и библиотеки разработки GTK4
-(в Arch: `rust uv grim slurp gtk4`).
-Запусти `./setup.sh`: он создаст отдельное окружение Python 3.11, скачает
-проверяемые SHA-256 модели OCR и перевода, соберёт и установит приложение.
-Загрузка модели перевода — примерно 187 MiB, дополнительно нужны Python и
-библиотеки. Установка использует интернет; сами OCR и перевод работают офлайн.
-Системный Python и системные пакеты скрипт не меняет; `sudo` не требуется.
+Requires Rust/Cargo, Python 3, `uv`, `grim`, `slurp`, `hyprctl` and GTK 4.22+ development libraries.
 
-Повторный запуск setup сохраняет готовые модели. Для обновления модели вручную
-удали её каталог и снова запусти setup. Версии зависимостей закреплены в
-`requirements.txt`, Rust — в `Cargo.lock`.
+```sh
+git clone https://github.com/RaGeeSK/hypr-translate.git
+cd hypr-translate
+bash setup.sh
+```
 
-## Управление
+Choose the translation target during setup, or use `bash setup.sh --target en`.
+Rerun setup to change it. `--yes` keeps the saved target (Russian by default).
+Models download during installation; OCR and translation then work offline.
 
-- `Super+Shift+T` — выделить область (сочетание задаётся в Hyprland).
-- `Esc` — отменить выделение или закрыть перевод.
-- `Ctrl+C` / «Копировать» — скопировать весь перевод.
-- «Авто / EN → RU / RU» — распознавание языка или ручное направление.
-- «Оригинал» — раскрыть распознанный текст.
+Supported source and target languages: **English, Russian, German, French, Spanish, Italian, Portuguese, Polish, Ukrainian, Chinese (simplified), Japanese and Korean**.
+Codes: `en ru de fr es it pt pl uk zh ja ko`.
 
-Русский текст не переводится. Автоопределение ограничено EN/RU; для других
-языков нужны дополнительные OCR-данные и модели. Качество зависит от шрифта,
-размера и контраста исходного текста. Смешанные фразы можно обработать в режиме
-EN → RU. Переносы внутри абзаца объединяются; исходная вёрстка не воспроизводится.
+## Use
 
-Результат открывается отдельным плавающим окном Hyprland размером 640×400.
-Окно можно перемещать и изменять в размере; длинный текст прокручивается.
-Плавающий режим задаётся правилом `screen-translator-floating` в конфиге Hyprland. Повторный запуск при уже открытом переводчике игнорируется.
-Снимок хранится только в памяти; текст, история и скриншоты не записываются в лог.
-Буфер обмена изменяется только явной командой копирования.
+Run `~/.local/bin/screen-translator`, select a region and read the translation.
+Bind the command to a Hyprland shortcut, such as **Super+Shift+T**.
 
-## Файлы и диагностика
+- **Esc** — cancel or close.
+- **Ctrl+C** — copy the translation.
+- **Language menu** — override automatic source detection and repeat OCR.
 
-- Команда: `~/.local/bin/screen-translator`.
-- Данные: `${XDG_DATA_HOME:-~/.local/share}/screen-translator`.
-- CSS: `${XDG_CONFIG_HOME:-~/.config}/screen-translator/style.css`.
-- `screen-translator --region '100,100 600x300'` — перевести конкретную область.
-- `venv/bin/python worker.py --text --language en` — перевод текста из stdin;
-  stdout содержит JSON-события с оригиналом и результатом. Не перенаправляй их
-  в публичные логи, если текст личный.
+Settings: `~/.config/screen-translator/config.json`. Theme: `style.css` in the same directory.
+Some language pairs translate through English, which can affect accuracy. Screenshots stay in memory and are not uploaded.
 
-Проверки: `cargo test`, `cargo clippy -- -D warnings`,
-`~/.local/share/screen-translator/venv/bin/python -m unittest -v test_worker`.
-OCR-тест использует DejaVu Sans из `/usr/share/fonts/TTF/DejaVuSans.ttf`.
+Short selections use line-aware OCR; select the source manually for ambiguous Chinese/Japanese characters. Isolated words can still have multiple meanings.
 
-Сторонние ресурсы: [Argos model index](https://github.com/argosopentech/argospm-index),
-[Argos Translate](https://github.com/argosopentech/argos-translate) и
-[Tesseract tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) (Apache-2.0).
-Метаданные и сведения об источниках модели сохраняются рядом с её весами. Это приложение не
-использует онлайн API; пакеты Python и их лицензии находятся в отдельном venv.
+Powered by [Tesseract](https://github.com/tesseract-ocr/tesseract), [Argos Translate models](https://github.com/argosopentech/argospm-index) and [OPUS-MT Japanese–English](https://huggingface.co/Helsinki-NLP/opus-mt-ja-en) via CTranslate2. [GPL-3.0 license](LICENSE).

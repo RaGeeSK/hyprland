@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+book="${XDG_DATA_HOME:-$HOME/.local/share}/rust-book/book"
+style="${XDG_CONFIG_HOME:-$HOME/.config}/rust-book/ashen.css"
+if [[ ! -f "$book/index.html" ]]; then
+    echo 'Rust Book is not installed. Run: python3 ~/teto-dots/extras/rust-book/install.py' >&2
+    exit 1
+fi
+if [[ -f "$style" ]]; then
+    cp -- "$style" "$book/ashen.css"
+fi
+exec xdg-open "$book/index.html"

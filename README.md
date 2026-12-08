@@ -81,11 +81,28 @@ rest of the configs.
 
 ## Screen Translator
 
-`Super+Shift+T` selects a screen region and shows a local English → Russian
-translation in a floating Hyprland window (640×400). Russian text passes through unchanged. No daemon or online
+`Super+Shift+T` selects a screen region and shows a local translation into a chosen language (Russian by default)
+in a floating Hyprland window (640×400). It supports English, Russian, German,
+French, Spanish, Italian, Portuguese, Polish, Ukrainian, simplified Chinese,
+Japanese and Korean, with automatic detection and manual OCR language selection.
+Text already in the target language passes through unchanged; other directions
+use English as a pivot when needed. Run `bash extras/screen-translator/setup.sh`
+to choose the target interactively, or add `--target en` / `--target ru`.
+The full dotfiles installer keeps the saved target or defaults to Russian. No daemon or online
 API is used. The installer builds `extras/screen-translator` and downloads its
 OCR / translation models once; see its README for controls and setup details.
 `Home` remains the screenshot shortcut.
+
+## Rust Book in Russian
+
+Run `rust-book` to open the downloaded Russian translation in your browser.
+Reading, navigation and search work locally with the Ashen theme; no server or
+daemon is needed. The full installer prepares the book automatically. To install
+or rebuild it separately, run `python3 extras/rust-book/install.py`.
+The first installation requires Internet; online playground execution and links
+to external documentation still require a connection. Fonts come from the system.
+The theme is editable in `~/.config/rust-book/ashen.css` and refreshed on launch.
+Source and build tools are pinned; see `extras/rust-book/README.md`.
 
 ## After installation
 

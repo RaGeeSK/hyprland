@@ -259,8 +259,22 @@ fn build_ui(app: &gtk::Application, data: &std::path::Path, image: Vec<u8>) {
     original.set_visible(false);
     panel.append(&original);
     let footer = gtk::Box::new(gtk::Orientation::Horizontal, 8);
-    let language = gtk::DropDown::from_strings(&["Авто", "EN → RU", "RU"]);
-    language.set_sensitive(false);
+    let language = gtk::DropDown::from_strings(&[
+        "Авто",
+        "Английский",
+        "Русский",
+        "Немецкий",
+        "Французский",
+        "Испанский",
+        "Итальянский",
+        "Португальский",
+        "Польский",
+        "Украинский",
+        "Китайский",
+        "Японский",
+        "Корейский",
+    ]);
+    language.set_tooltip_text(Some("Язык оригинала · язык перевода выбран при установке"));
     let copy = gtk::Button::with_label("Копировать");
     copy.set_hexpand(true);
     copy.set_sensitive(false);
@@ -272,7 +286,6 @@ fn build_ui(app: &gtk::Application, data: &std::path::Path, image: Vec<u8>) {
         child: Mutex::new(None),
         generation: AtomicU64::new(0),
     });
-    let source = Rc::new(RefCell::new(String::new()));
     let translation = Rc::new(RefCell::new(String::new()));
     let (tx, rx) = async_channel::unbounded::<(u64, Value)>();
     {
@@ -320,15 +333,12 @@ fn build_ui(app: &gtk::Application, data: &std::path::Path, image: Vec<u8>) {
         let worker = worker.clone();
         let tx = tx.clone();
         let data = data.to_path_buf();
-        let source = source.clone();
+        let image = image.clone();
         let translation = translation.clone();
         let copy = copy.clone();
         let buffer = buffer.clone();
         let status = status.clone();
         language.connect_selected_notify(move |dropdown| {
-            if source.borrow().is_empty() {
-                return;
-            }
             translation.borrow_mut().clear();
             copy.set_sensitive(false);
             buffer.set_text("");
@@ -336,13 +346,23 @@ fn build_ui(app: &gtk::Application, data: &std::path::Path, image: Vec<u8>) {
             let lang = match dropdown.selected() {
                 1 => "en",
                 2 => "ru",
+                3 => "de",
+                4 => "fr",
+                5 => "es",
+                6 => "it",
+                7 => "pt",
+                8 => "pl",
+                9 => "uk",
+                10 => "zh",
+                11 => "ja",
+                12 => "ko",
                 _ => "auto",
             };
             run_worker(
                 worker.clone(),
                 data.clone(),
-                source.borrow().as_bytes().to_vec(),
-                true,
+                image.clone(),
+                false,
                 lang,
                 tx.clone(),
             );
@@ -356,12 +376,11 @@ fn build_ui(app: &gtk::Application, data: &std::path::Path, image: Vec<u8>) {
                     continue;
                 }
                 if let Some(text) = event["source"].as_str() {
-                    *source.borrow_mut() = text.to_owned();
                     original_buffer.set_text(text);
                     original.set_visible(true);
                     language.set_sensitive(true);
-                    status.set_text(if event["language"] == "ru" {
-                        "Русский текст"
+                    status.set_text(if event["language"] == event["target"] {
+                        "Текст на выбранном языке"
                     } else {
                         "Перевод…"
                     });
@@ -370,7 +389,10 @@ fn build_ui(app: &gtk::Application, data: &std::path::Path, image: Vec<u8>) {
                     buffer.set_text(text);
                     *translation.borrow_mut() = text.to_owned();
                     copy.set_sensitive(true);
-                    status.set_text("Локально · перевод на русский");
+                    status.set_text(&format!(
+                        "Локально · перевод → {}",
+                        event["target"].as_str().unwrap_or("ru").to_uppercase()
+                    ));
                 }
                 if let Some(error) = event["error"].as_str() {
                     status.set_text(error);

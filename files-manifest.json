@@ -209,6 +209,9 @@
   ".config/quicksettings/style.css": {
     "sha256": "c8e03f205e38dc4f7051cd7b678ab74f3dbf6dfcf1060f33b9494c6ad22880f7"
   },
+  ".config/rust-book/ashen.css": {
+    "sha256": "b2dff18c39866d7cd7c8e135e26d9be6087bf8e2db7515918fca681fc91b66e0"
+  },
   ".config/screen-translator/style.css": {
     "sha256": "61fdf7285138f8f8289e21f9657356a6a464bebd22380eba13b10ec1fb92087d"
   },
@@ -310,6 +313,9 @@
   },
   ".local/bin/neofetch": {
     "sha256": "64ff2a73c47f743eb5d3050c66d260b63733b6016f7e738817e30739e866f1af"
+  },
+  ".local/bin/rust-book": {
+    "sha256": "7035e819fdfc506f69bd2ecb523ecb0a976bb9366c65a11b368d3a43289b2d0b"
   },
   ".local/share/PrismLauncher/themes/Ashen/preview.png": {
     "sha256": "d8e33463f00c66785ba472b45cfe799dcff3c3ffc9cff19a997ed44168e7fa35"
@@ -1422,7 +1428,7 @@
     "sha256": "2f561aa4a4d5d8d9e3c873b0d85ec3a2a1cf60d217d754708032b20b0c7fa75e"
   },
   "README.md": {
-    "sha256": "2362a7e040791186675357db376db85a9f723e3f8409f5a93c1e1083bd69014f"
+    "sha256": "6cc54ab373ebda5485a5bb8f31a28916e03815f53935ce64c885e09597d56cda"
   },
   "assets/preview.png": {
     "sha256": "79440b0b8d27889b987e89ad145f1d83a68bab3bee2a0395a5bbcb9deb7d2981"
@@ -1619,8 +1625,14 @@
   "extras/quicksettings/style.css": {
     "sha256": "c8e03f205e38dc4f7051cd7b678ab74f3dbf6dfcf1060f33b9494c6ad22880f7"
   },
+  "extras/rust-book/README.md": {
+    "sha256": "df21e3b58f31e5c8cd613cc886df85078f23db6c6318fec2bd4d7f5c3d2101cf"
+  },
+  "extras/rust-book/install.py": {
+    "sha256": "81f772a1f457a2547382570145c9844654264be993bb3b571d84091c9d983e31"
+  },
   "extras/screen-translator/.gitignore": {
-    "sha256": "0a4280e5ee8f75c7bee390b97e95b2d6ea55ab42e2701f013563db9aeded4b65"
+    "sha256": "214b6c265b1fa0bc8d16c2c4799a103b2d91541136958a3e093401b7e8a121c0"
   },
   "extras/screen-translator/Cargo.lock": {
     "sha256": "0c7b74fd28820f5d59df74a3045d6286ab88ac8813f584d51578a71008295d41"
@@ -1628,32 +1640,44 @@
   "extras/screen-translator/Cargo.toml": {
     "sha256": "1af542ee643c91fa82a3220eee40283263df21a1f325eb73b748309eed72e220"
   },
+  "extras/screen-translator/LICENSE": {
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
   "extras/screen-translator/README.md": {
-    "sha256": "c79806e2e1d93297a9ab5a472a97e7ad37eddfb90f11abf027ba08c287a82e09"
+    "sha256": "aa755e49c29d7be6b54dfb5185a968d3c83223648a4c2200cf395e253fd445b7"
+  },
+  "extras/screen-translator/assets.json": {
+    "sha256": "f31f960981e7837f73aebc2f8c93021af96fa85aeff307ee7a242b4081cac8a5"
+  },
+  "extras/screen-translator/configure.py": {
+    "sha256": "1f7474effd2b122dbb88651285669214173e9b1183cff3a64b1c640cbbf9df1b"
+  },
+  "extras/screen-translator/languages.py": {
+    "sha256": "ca357ab163e29958e20f2a740cba9e005fe091b106928644ddbd5be1fea2f971"
   },
   "extras/screen-translator/prepare.py": {
-    "sha256": "bffad5919f3c8f7683ade12b487928d35c84e8fb48253eb9bfbeec0d28fc1e61"
+    "sha256": "bb8cf11d593c9db78935ad785c2b61025b35c5b8a228e78268d42722b5798208"
   },
   "extras/screen-translator/requirements.txt": {
-    "sha256": "03a17f27aa3bc5bd50eae302c76c1726e30739d7a0e0fd1307aea30b4e63eac8"
+    "sha256": "505218e3c1515bbe506cc2cd6b100f4de605bd804467811afbe2c75935799e89"
   },
   "extras/screen-translator/setup.sh": {
-    "sha256": "b60fb43f040afd14bab1cb221256e4507957e446fa3187488e82d938cdb290eb"
+    "sha256": "edf705c720731b68888c5035f5db3cb05a6d971cbe295496cab624e257457e16"
   },
   "extras/screen-translator/src/geometry.rs": {
     "sha256": "bb481c28651b5ec538d94382cadf2626db2d5a7837aad7fb76fb783c7ad06acf"
   },
   "extras/screen-translator/src/main.rs": {
-    "sha256": "1325b52d40859583a828d31abef69bc82bbba33d6df91a88d57fdafd5dbc972e"
+    "sha256": "62ae7c262c3dc57861f86f51a5872a673677171739cf72efcd8e406344e06083"
   },
   "extras/screen-translator/style.css": {
     "sha256": "61fdf7285138f8f8289e21f9657356a6a464bebd22380eba13b10ec1fb92087d"
   },
   "extras/screen-translator/test_worker.py": {
-    "sha256": "036d4a7c145a52d69b1e472d59c554c865073a5de86d283eb4a56fe222fcff8a"
+    "sha256": "f968b29ff6c6ed96344212519cc5a581d719080cd887a1859b3d5db96e2eaa1b"
   },
   "extras/screen-translator/worker.py": {
-    "sha256": "10df3a53190aca1839d314a4e6c8e92761ac4713c668e619276382d915d60145"
+    "sha256": "6e67a289dbad7ec1acb66afe444e436b1848015cb0ca3679064a83c09a161fff"
   },
   "fonts/fontawesome/fa-brands-400.ttf": {
     "sha256": "0821aa9ca9cc259fad64b1dc7f1cc5be71faaee46bb945ede763fca0c4166bed"
@@ -1662,7 +1686,7 @@
     "sha256": "d2f0593540b0e33ba6de255a54f272d466e31144806956bea8cfdbf7edffc9bd"
   },
   "install.sh": {
-    "sha256": "e1307bed0ff69f2c953ddce3168c1664b57b8dc60b51afdc823bc21acb7cb701"
+    "sha256": "ff8269a0b64791da5341bc24e6c3fb379d06674e4079ab5f18af0e12916c5f2a"
   },
   "packages/aur.txt": {
     "sha256": "bb34486916b6d62a8794cb4a939c7ec486079f2eed4d9561e50f1a9a46a7201f"

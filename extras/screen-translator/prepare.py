@@ -1,4 +1,6 @@
 """Download/verify local OCR and translation assets. Network is used ONLY here."""
+import argparse
+from languages import LANGUAGES, configured_target
 from pathlib import Path
 import hashlib
 import json
@@ -9,12 +11,8 @@ import urllib.request
 import zipfile
 
 DATA = Path(os.environ.get('SCREEN_TRANSLATOR_DATA', Path.home() / '.local/share/screen-translator'))
-ASSETS = [
-    ('tessdata/eng.traineddata', 'https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/eng.traineddata', '7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2'),
-    ('tessdata/rus.traineddata', 'https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/rus.traineddata', 'e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225'),
-]
-MODEL_URL = 'https://argos-net.com/v1/translate-en_ru-1_9.argosmodel'
-MODEL_SHA = '591d743ae103752b88ffc38785c50421320f4eff93c8967e0d3d2e14d4e27811'
+CACHE = Path(os.environ.get('XDG_CACHE_HOME', Path.home() / '.cache')) / 'screen-translator-models'
+ASSETS = json.loads((Path(__file__).parent / 'assets.json').read_text())['assets']
 
 
 def download(url, target, digest):
@@ -24,7 +22,8 @@ def download(url, target, digest):
     with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as out:
         temporary = Path(out.name)
         try:
-            with urllib.request.urlopen(url, timeout=60) as response:
+            request = urllib.request.Request(url, headers={'User-Agent': 'screen-translator/1.0'})
+            with urllib.request.urlopen(request, timeout=120) as response:
                 shutil.copyfileobj(response, out)
             out.close()
             if hashlib.sha256(temporary.read_bytes()).hexdigest() != digest:
@@ -34,32 +33,70 @@ def download(url, target, digest):
             temporary.unlink(missing_ok=True)
 
 
+def required_pairs(target):
+    pairs = {(code, 'en') for code in LANGUAGES if code not in ('en', target)}
+    if target != 'en':
+        pairs.add(('en', target))
+    return pairs
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--target', choices=list(LANGUAGES), default=configured_target())
+    args = parser.parse_args()
+    pairs = required_pairs(args.target)
+    available = {(asset.get('from'), asset.get('to')) for asset in ASSETS if asset['kind'] == 'translation'}
+    if not pairs <= available:
+        raise RuntimeError(f'Missing assets for language pairs: {pairs - available}')
     DATA.mkdir(parents=True, exist_ok=True)
-    for name, url, digest in ASSETS:
-        print('OCR:', name, flush=True)
-        download(url, DATA / name, digest)
-    model = DATA / 'packages/translate-en_ru-1_9'
-    if not (model / 'model/model.bin').is_file():
+    for asset in ASSETS:
+        if asset['kind'] == 'ocr':
+            print('OCR:', asset['language'], flush=True)
+            download(asset['url'], DATA / 'tessdata' / asset['file'], asset['sha256'])
+            continue
+        if (asset['from'], asset['to']) not in pairs:
+            continue
+        model = DATA / 'packages' / asset['directory']
+        if (model / 'model/model.bin').is_file():
+            continue
+        archive = CACHE / asset['file']
+        print(f"Model: {asset['from']} → {asset['to']}", flush=True)
+        download(asset['url'], archive, asset['sha256'])
         with tempfile.TemporaryDirectory(dir=DATA) as temporary:
-            archive = Path(temporary) / 'model.zip'
-            print('Downloading EN → RU model…', flush=True)
-            download(MODEL_URL, archive, MODEL_SHA)
+            root = Path(temporary).resolve()
             with zipfile.ZipFile(archive) as package:
-                root = Path(temporary).resolve()
                 for entry in package.infolist():
-                    path = (root / entry.filename).resolve()
-                    if not path.is_relative_to(root):
+                    if not (root / entry.filename).resolve().is_relative_to(root):
                         raise RuntimeError('Unsafe archive path')
                 package.extractall(root)
-            extracted = root / 'translate-en_ru-1_9'
-            metadata = json.loads((extracted / 'metadata.json').read_text())
-            assert (metadata['from_code'], metadata['to_code']) == ('en', 'ru')
+            if asset.get('format') == 'marian':
+                import ctranslate2
+                converted = root / 'converted'
+                weights = next(root.glob('*.npz'))
+                vocab = next(root.glob('*vocab.yml'))
+                converter = ctranslate2.converters.MarianConverter(str(weights), [str(vocab), str(vocab)])
+                converter.convert(str(converted / 'model'), quantization='int8')
+                for name in ['source.spm', 'target.spm', 'README.md', 'LICENSE']:
+                    shutil.copy2(root / name, converted / name)
+                (converted / 'metadata.json').write_text(json.dumps({
+                    'from_code': asset['from'], 'to_code': asset['to'],
+                    'tokenizer': 'marian', 'priority': asset.get('priority', 0),
+                    'source': asset['url'], 'sha256': asset['sha256'],
+                }, indent=2) + '\n')
+                extracted = converted
+            else:
+                candidates = list(root.glob('*/metadata.json'))
+                if len(candidates) != 1:
+                    raise RuntimeError('Missing model metadata')
+                extracted = candidates[0].parent
+                metadata = json.loads(candidates[0].read_text())
+                if (metadata['from_code'], metadata['to_code']) != (asset['from'], asset['to']):
+                    raise RuntimeError('Incorrect model language pair')
             model.parent.mkdir(exist_ok=True)
             if model.exists():
                 shutil.rmtree(model)
             shutil.move(extracted, model)
-    print('Offline resources ready.', flush=True)
+    print(f'Offline resources ready: 12 source languages → {args.target.upper()}.', flush=True)
 
 
 if __name__ == '__main__':
