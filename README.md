@@ -108,6 +108,8 @@ Source and build tools are pinned; see `extras/rust-book/README.md`.
 
 - create `~/.config/opencode/*.key`;
 - import `extras/dark-reader/zen-darkreader.json` into Dark Reader;
+- in Telegram, open Settings → Chat settings → ⋮ → Create theme →
+  Import existing theme, and select `~/.local/share/telegram-themes/Ashen/Ashen.tdesktop-theme`;
 - select the `Ashen` theme in Obsidian and Prism Launcher, enable the Vesktop
   custom CSS;
 - log out and back in to apply GTK/Qt themes, fonts and zsh.

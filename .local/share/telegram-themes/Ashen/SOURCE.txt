@@ -1,0 +1,5 @@
+Based on Telegram Desktop night.tdesktop-theme, GPL-3.0.
+https://github.com/telegramdesktop/tdesktop/blob/dev/Telegram/Resources/night.tdesktop-theme
+Palette recolored for Ashen: #0e1116 / #b4b4b4 / #df6464.
+Import Ashen.tdesktop-theme in Settings > Chat settings > theme menu > Create theme > Import existing theme.
+Archive contains colors.tdesktop-theme and background.png.

@@ -185,6 +185,7 @@ install_configs() {
         backup_item "$HOME/.gtkrc-2.0" ".gtkrc-2.0"
         backup_item "$HOME/.oh-my-zsh" ".oh-my-zsh"
         backup_item "$HOME/.local/share/PrismLauncher/themes/Ashen" ".local/share/PrismLauncher/themes/Ashen"
+        backup_item "$HOME/.local/share/telegram-themes/Ashen" ".local/share/telegram-themes/Ashen"
         backup_item "$HOME/.local/share/neofetch-shim" ".local/share/neofetch-shim"
         backup_item "$HOME/.local/bin/neofetch" ".local/bin/neofetch"
         backup_item "$HOME/.themes/TokyoDark" ".themes/TokyoDark"
