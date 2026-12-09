@@ -129,7 +129,7 @@
     "sha256": "a7cbc7c23ad1de40cb5d598d2aa31019786b8ede164f47feb8376fbe4938070d"
   },
   ".config/kitty/kitty.conf": {
-    "sha256": "d4ea3f9ae1444e6abab47f9c82ec5c13c543eadb6d59f837267dc6cfcf3a51ce"
+    "sha256": "9a4fbaa757516b9db2d787bcd223d287e2e6941d5d3c1e5617861a401ee7ef11"
   },
   ".config/mimeapps.list": {
     "sha256": "5e2285d8bd8d1e2fd0a3a8d0a2b7e51cd2e640a04b92bf64ee00e2d7a1054648"
@@ -1443,7 +1443,7 @@
     "sha256": "2f561aa4a4d5d8d9e3c873b0d85ec3a2a1cf60d217d754708032b20b0c7fa75e"
   },
   "README.md": {
-    "sha256": "3afcc377f0615db162db6f634cd9c58cc4c3e9b2a3e52ede4bf738aa7701125f"
+    "sha256": "46f96d7847c0b8deddee0ad71de831ed2fc50eaf79031e823ca23ab09319e262"
   },
   "assets/preview.png": {
     "sha256": "79440b0b8d27889b987e89ad145f1d83a68bab3bee2a0395a5bbcb9deb7d2981"
@@ -1694,6 +1694,285 @@
   "extras/screen-translator/worker.py": {
     "sha256": "6e67a289dbad7ec1acb66afe444e436b1848015cb0ca3679064a83c09a161fff"
   },
+  "extras/terminal-lyrics/.github/workflows/ci.yml": {
+    "sha256": "fe92f6461d26b1cb452d14603e6fa5c1556782ba0fd7a4e8334ac254875ec920"
+  },
+  "extras/terminal-lyrics/.github/workflows/release.yml": {
+    "sha256": "56a5a8325cc56c99da3377bf666c19372147b6715c1f434f537451b4dae5289c"
+  },
+  "extras/terminal-lyrics/.gitignore": {
+    "sha256": "2cdbc4093a27fe116463c1f9cfb53c1a919617887529ff3a7c946cde4ece7456"
+  },
+  "extras/terminal-lyrics/CLAUDE.md": {
+    "sha256": "e8e8b174bb034630bc71a2602518eb3d875068c7ec0a6700fa462117c60ef108"
+  },
+  "extras/terminal-lyrics/Cargo.lock": {
+    "sha256": "d2d1bb429e9f637afe9c300b6b9dfba6e053dffa820c619611dea6733f418de8"
+  },
+  "extras/terminal-lyrics/Cargo.toml": {
+    "sha256": "360ad941004badd372522393681a0a797f3bf589baf864fdde6acb7df0c63113"
+  },
+  "extras/terminal-lyrics/LICENSE": {
+    "sha256": "7380a3a69a3ad952a858c527e7ec88c116517aa7fa4edd8c6a9c4c6e89282862"
+  },
+  "extras/terminal-lyrics/README.md": {
+    "sha256": "3f37caf58dfad55fc9efc27e653d73f79d1d33f978b63efd98c57887da754d00"
+  },
+  "extras/terminal-lyrics/SOURCE.txt": {
+    "sha256": "881854f409988ba6eb5aa2293bbb8c006a97ef35456050f0e5ff77a5e3e80f2d"
+  },
+  "extras/terminal-lyrics/config.example.toml": {
+    "sha256": "cbe1085d6e241e1634415e32a4c160a0ca41df032b82dcd75ccc9248b6bbc4b9"
+  },
+  "extras/terminal-lyrics/docs/badges/platform.svg": {
+    "sha256": "a75bb5f38e2603d97b16db629be5f0ea7f0b621da8b46919209663ea28e1a3ba"
+  },
+  "extras/terminal-lyrics/docs/demo-dark.gif": {
+    "sha256": "55ad9412f2432e054c1aef2f9c333413f70ac5e080623a0dc80d4c4830696c5a"
+  },
+  "extras/terminal-lyrics/docs/demo-light.gif": {
+    "sha256": "479dc64792644839839baaefe4388f35384ca8dbd829a06c763ca9e5aeecbfc6"
+  },
+  "extras/terminal-lyrics/docs/icons/apple.svg": {
+    "sha256": "737103aa389730adb3c988d2d86e4a0eaa911361e7174b8851ee421042d48d18"
+  },
+  "extras/terminal-lyrics/docs/icons/linux.svg": {
+    "sha256": "0eab75b6d4b47e20bd1b0510a336370e300184108ab8eaa686c7efa47b2dfe6b"
+  },
+  "extras/terminal-lyrics/docs/icons/windows.svg": {
+    "sha256": "7e17c12d8d44c617203c0bafd9efa940c42d77127756a922dde11542b9f5d410"
+  },
+  "extras/terminal-lyrics/examples/demo_gif.rs": {
+    "sha256": "4fe334ae4488e3e2bcff991d1de7bb3d5bcfecf0ad50e3724bce88503a3d3170"
+  },
+  "extras/terminal-lyrics/examples/font_sheet.rs": {
+    "sha256": "52b478238629455a8224fc54df35d5672826f98760b9aa5b981afec59ca7da8b"
+  },
+  "extras/terminal-lyrics/examples/pump_dump.rs": {
+    "sha256": "0a3ec0a9cfca15689022c53c7c1a907db6662d52c1aa7d83901777dfed5b2083"
+  },
+  "extras/terminal-lyrics/examples/ttml_probe.rs": {
+    "sha256": "ea8354ffe3b0d1e41b5b4beb5ac57c5073a2dc8b1d41771127bb9dbb8dde5619"
+  },
+  "extras/terminal-lyrics/install-ashen.sh": {
+    "sha256": "8b555b5003fb196855e35d3d7bfe4a58bc6599f63d905aa17a7102367be4b6eb"
+  },
+  "extras/terminal-lyrics/install.sh": {
+    "sha256": "841dfbb041f8930a37242eade6f899167cb1cd0c077af918008a4cfc4d309c54"
+  },
+  "extras/terminal-lyrics/licenses/dankgo-MIT.txt": {
+    "sha256": "0c4c01a73eb7d2d1286a7e60e580dd53b605636dc46a57c9c3318e8e23efc676"
+  },
+  "extras/terminal-lyrics/packaging/README.md": {
+    "sha256": "2af03011323d6641c4a7d954fabf93ff8b61050a430c145805d4dba862079296"
+  },
+  "extras/terminal-lyrics/packaging/aur-bin/PKGBUILD": {
+    "sha256": "732371418c1a39f1f91ece50dacb02d64365bb64f515034f13161bfc32a556b2"
+  },
+  "extras/terminal-lyrics/packaging/aur-git/PKGBUILD": {
+    "sha256": "8e125e39ccd866da04d28f988fce8317370f6b8d7e8ff51826badfaa44630d1d"
+  },
+  "extras/terminal-lyrics/src/cava.rs": {
+    "sha256": "10365da8956f4f0d4e4ce846ec590099eac070c62a17ea7b0de369afe3029b68"
+  },
+  "extras/terminal-lyrics/src/cli.rs": {
+    "sha256": "6267c0d210cc2a5a2aae4db6613b70816c263d39b323aa139699870fffa1b74d"
+  },
+  "extras/terminal-lyrics/src/clock.rs": {
+    "sha256": "58b8b4c5b6acd9219fce9c39af9d7a1089682edbe59df9684c38484652e85214"
+  },
+  "extras/terminal-lyrics/src/config.rs": {
+    "sha256": "ba487b9c861953ba93f5a472a826f699d87b4d80bcba1952d8b25c9c1b250deb"
+  },
+  "extras/terminal-lyrics/src/lib.rs": {
+    "sha256": "d1729a6386092c286ea6125b6cf36ffc74b41543771ebc5935000fe004bdaa68"
+  },
+  "extras/terminal-lyrics/src/lrc.rs": {
+    "sha256": "97a48ef8bca9f8ee0866301ba8d09fbee1962362a796146cf126eb68c8a97cc2"
+  },
+  "extras/terminal-lyrics/src/lyrics/cache.rs": {
+    "sha256": "fd8df0e4e634e25756d1f3cf7a58b1ae9d4e708173223cfed75771eeb3983dd5"
+  },
+  "extras/terminal-lyrics/src/lyrics/display.rs": {
+    "sha256": "446d78ec59073b5acc87d4ba4595e48203d6dfed719c7c8232c77bca45e001e5"
+  },
+  "extras/terminal-lyrics/src/lyrics/engine.rs": {
+    "sha256": "83b0511d7965eafe3a2a5944952ac6ab336ecaced8165f055014ab2c155bff11"
+  },
+  "extras/terminal-lyrics/src/lyrics/error.rs": {
+    "sha256": "2259496c7ab570477da6499d7c1366301abcf2aa0341cad1b96d1fc5374d6c40"
+  },
+  "extras/terminal-lyrics/src/lyrics/format/lrc.rs": {
+    "sha256": "f612e0ca712e5a7243d164920db55803f9719df2bcddc8a7f2fcd19b81bc6165"
+  },
+  "extras/terminal-lyrics/src/lyrics/format/lyricsfile.rs": {
+    "sha256": "99e6bceb8f67f140878d5ba229c489283de51c4f73c1bf1b6c9271f13a6efabd"
+  },
+  "extras/terminal-lyrics/src/lyrics/format/mod.rs": {
+    "sha256": "96c7d214fa5de0221c67af9e19527ca9d4cf2cafbcdf38516f0a7363022faede"
+  },
+  "extras/terminal-lyrics/src/lyrics/format/ttml.rs": {
+    "sha256": "9038181c051f15afb05d2f4770aba738bdadea7e48e885bb406ff48ce69c037e"
+  },
+  "extras/terminal-lyrics/src/lyrics/mod.rs": {
+    "sha256": "2b220d1686264056a618727c6864d426ed729fbf76a356efeaefce595d818d17"
+  },
+  "extras/terminal-lyrics/src/lyrics/model.rs": {
+    "sha256": "45063adb147ef8fd5466fc051e5acd851b1d3862e15db2378bd7ab02796aa9e6"
+  },
+  "extras/terminal-lyrics/src/lyrics/providers/amll.rs": {
+    "sha256": "b7170a40d71c54d101657906d6a82ea680d23f3d4170ea31f52fd77224d0f2fe"
+  },
+  "extras/terminal-lyrics/src/lyrics/providers/betterlyrics.rs": {
+    "sha256": "04b5ef5a03e29647580c8f3ed2df321f6b53831fcd6abf159dad0085796dd57e"
+  },
+  "extras/terminal-lyrics/src/lyrics/providers/kugou.rs": {
+    "sha256": "6972136281882dc46fc560070e5d01976402261ff109e5534d8f58fead32af21"
+  },
+  "extras/terminal-lyrics/src/lyrics/providers/lrclib.rs": {
+    "sha256": "0818c76873705a669430a188de419541e14e96f09cc40db37c4a2b10b5c8b201"
+  },
+  "extras/terminal-lyrics/src/lyrics/providers/lyricsplus.rs": {
+    "sha256": "7e9c7843b7be5bda9580b0890f672cf5cebd2ccd9a6fecbf8b8ee232296cd97c"
+  },
+  "extras/terminal-lyrics/src/lyrics/providers/mod.rs": {
+    "sha256": "a27c5d04dfaf28fd3fb90f8a6f024e57972c8ee3aded8c24702face21a6d5bd1"
+  },
+  "extras/terminal-lyrics/src/lyrics/providers/unison.rs": {
+    "sha256": "e1786d0232565bae885ddeef1cb8b925b081c208ae934dc91ff85467580d7cbe"
+  },
+  "extras/terminal-lyrics/src/lyrics/providers/youtubemusic.rs": {
+    "sha256": "7a14dae9e1229b2980d07d8cf053c78b47f7087544209c7fa0543d8b6b188e3e"
+  },
+  "extras/terminal-lyrics/src/lyrics/sidecar.rs": {
+    "sha256": "2278d2a45a1110fd39b20ba79ee25faa453f4d5917e7cceb116df92818ea3376"
+  },
+  "extras/terminal-lyrics/src/main.rs": {
+    "sha256": "0de9e5a174f44a329d346c89c1fe4c3ddf5d70e9898b991e36abe3a5c61178be"
+  },
+  "extras/terminal-lyrics/src/offsets.rs": {
+    "sha256": "699be72269290c795536179c693a1c239139fc5b7ca4ce87f041c789d910444c"
+  },
+  "extras/terminal-lyrics/src/player/fake.rs": {
+    "sha256": "6a1734d7be2485cd38da3cb417543d9ce67b2d09bc713236f83489b027ab2e7a"
+  },
+  "extras/terminal-lyrics/src/player/macos.rs": {
+    "sha256": "ac4f5d2cf592356098e1d3237480a688798dc94f9a08d5d0e1ef173fdbf65af3"
+  },
+  "extras/terminal-lyrics/src/player/mod.rs": {
+    "sha256": "2f06e3e8479bca8f0561b93b17835b1c0beebd7313e539d70840d2f378550b8e"
+  },
+  "extras/terminal-lyrics/src/player/mpris.rs": {
+    "sha256": "f691c695c5298713ceff7e1751acd1f5c1b8ef62ca8b0f380aa8212e4e4c5524"
+  },
+  "extras/terminal-lyrics/src/player/unsupported.rs": {
+    "sha256": "233a9fe521d7e1ed21b19f427144519834ed42ff92e14ad4adb3f59cc0136303"
+  },
+  "extras/terminal-lyrics/src/player/windows.rs": {
+    "sha256": "5c8e7bc0c830ad805da57e70db25ca4f26b963658d62c5e1f913452c8b8306a9"
+  },
+  "extras/terminal-lyrics/src/prefs.rs": {
+    "sha256": "bbd56d3e95d6e3f9f2d53e73b10c8e8e6c5fe40d6f834ea0404a10176767cc27"
+  },
+  "extras/terminal-lyrics/src/render/bars.rs": {
+    "sha256": "d4207ed2656c4eac3fa82c1ad081d588fe16784d5dc2e87cd7c7eb1447503358"
+  },
+  "extras/terminal-lyrics/src/render/case.rs": {
+    "sha256": "345886a4163f61b54f7e66f1f9dab211c6f55119047ef3976cf6ac3d6033e07a"
+  },
+  "extras/terminal-lyrics/src/render/font.rs": {
+    "sha256": "65437f176ed643b3d33491e9685c8df15d275e7ce06c8128f06015d2bc3a9330"
+  },
+  "extras/terminal-lyrics/src/render/fonts/block.font": {
+    "sha256": "c5a6d0de3551cf04312633cd75c39a223e43287517aef3c34397c9b8ed2185f8"
+  },
+  "extras/terminal-lyrics/src/render/fonts/compact.font": {
+    "sha256": "dc6dbe0752010ab803aaef4cb3055b8125872c81d937cfbf763fd105f3bd8387"
+  },
+  "extras/terminal-lyrics/src/render/layout.rs": {
+    "sha256": "82ff9deccd6f6e76e1bf9b92cd1acf5ba96f47d2e8964f799286729418fd1791"
+  },
+  "extras/terminal-lyrics/src/render/mod.rs": {
+    "sha256": "734d944999f1e6b1e88e06b2cc6a53624c6958cb3c82a720231ea9acec85d778"
+  },
+  "extras/terminal-lyrics/src/sync.rs": {
+    "sha256": "fcaac9db5492757d4475cecc6c6ece58c4dd42fd0685e0ac36d2d951c464e8bd"
+  },
+  "extras/terminal-lyrics/src/timeline.rs": {
+    "sha256": "6bc185583c8cc6479d118aacc1718a5ad0116ef8cd24548f841f256b696d4e6f"
+  },
+  "extras/terminal-lyrics/src/tui.rs": {
+    "sha256": "9cbb0582eae0a7f2ff1eddc6a05afae1f7b2ecbcdb5dabb9ccb8e1c9b3a3ed6d"
+  },
+  "extras/terminal-lyrics/tests/color_source.rs": {
+    "sha256": "8dc5877f985ff07e25df61a9e37681e844d9939fc3ce05c34edcae66c420b2e4"
+  },
+  "extras/terminal-lyrics/tests/config_layering.rs": {
+    "sha256": "1ae66c8d93988fbcfff599801b4d66c33235bb65abacbb78f50ecfd1b34240e0"
+  },
+  "extras/terminal-lyrics/tests/fixtures/duet_bg.ttml": {
+    "sha256": "750edc85facc9c3a805f3eeb3fc07e82b581147cc8b239a88ea772c98eb6eefa"
+  },
+  "extras/terminal-lyrics/tests/fixtures/enhanced.lrc": {
+    "sha256": "9f2b4a4310ed81ab444197fefb70fcd81396eb4e8b2a220052a76167bb074b10"
+  },
+  "extras/terminal-lyrics/tests/fixtures/messy.lrc": {
+    "sha256": "5a284cf5e6f7cb771217e2eec0cee50df139dd718876014d7bdf50df31823496"
+  },
+  "extras/terminal-lyrics/tests/fixtures/mixed_timeformat.ttml": {
+    "sha256": "00b9fdf34fb3927a70089ab2a554cfa83279550e54c0407b6b230a1318c071e3"
+  },
+  "extras/terminal-lyrics/tests/fixtures/multi.lrc": {
+    "sha256": "b8fe1ef5d6aab9f01f75ff6be2e0f6ff59895270d103b78694c66c9e9f197c5c"
+  },
+  "extras/terminal-lyrics/tests/fixtures/offset.lrc": {
+    "sha256": "9e87b37a6a16d6219674606a92feeb9e72c425115ecc59f8823b4fdc3a8de58b"
+  },
+  "extras/terminal-lyrics/tests/fixtures/plain.lrc": {
+    "sha256": "dfbee2e4dbe410324f06cc8cf636aaa7de840b172959dab39e8d326e2f8b27e5"
+  },
+  "extras/terminal-lyrics/tests/fixtures/wordtimed.ttml": {
+    "sha256": "a68635689835d957d509257859a859fa3053667a799906a077b1c32ca4f26f62"
+  },
+  "extras/terminal-lyrics/tests/font_glyphs.rs": {
+    "sha256": "d930d0dec9cbac2478111f8b01b8c360b07f2db31daf7b1d24a71f05ccf1709d"
+  },
+  "extras/terminal-lyrics/tests/layout_wrap.rs": {
+    "sha256": "e1add4dd1383187de7af66b40ee43838e0e6e30b6864977e10e4346e0bb0070d"
+  },
+  "extras/terminal-lyrics/tests/lrc_parse.rs": {
+    "sha256": "5f8f9388957e4a376cb999eb7e78f26a38d69d312ec3c7c809436963a8febb24"
+  },
+  "extras/terminal-lyrics/tests/lyrics_engine.rs": {
+    "sha256": "6459458b74bd2e33cd8ce4ee17992c20424a7a04496465dcd8de00ded9842169"
+  },
+  "extras/terminal-lyrics/tests/macos_probe.rs": {
+    "sha256": "3f5f95931495502194029f3e9d9da7068e3844852be156e682421b709d53b903"
+  },
+  "extras/terminal-lyrics/tests/offset_memory.rs": {
+    "sha256": "a9d2a7d60274e9ab2ed6a1a6612fb6215733d6ce22b4c29c35fbe4f789c4b06f"
+  },
+  "extras/terminal-lyrics/tests/player_choice.rs": {
+    "sha256": "8977ace7cf1593720825af8a4d0c779fc429189831e91a783e8c3b7599ab3ee1"
+  },
+  "extras/terminal-lyrics/tests/prefs.rs": {
+    "sha256": "a09fd8875153852c5bf89244442490dd52e918f0bc952175661fbcf436fed7cd"
+  },
+  "extras/terminal-lyrics/tests/sync_engine.rs": {
+    "sha256": "ed15325760a27f3a8211b8d73f73bdd8530b1f040bbda656d30bc1401f649cdf"
+  },
+  "extras/terminal-lyrics/tests/timeline_lookup.rs": {
+    "sha256": "97caa7976f332da8dfa90af2fed45abfbb0d4553ef0dc1cddb477b80703bd5ef"
+  },
+  "extras/terminal-lyrics/tests/ttml_wordtiming.rs": {
+    "sha256": "bfaa7dc93cae9b49f984f48c3f9b9b52f00e0e8944e17444e4a426640334e7ef"
+  },
+  "extras/terminal-lyrics/tests/visualizer.rs": {
+    "sha256": "e9515f8ae1d8279b3b8db0c61a0014553dade7ac4197c1e4f4e2db34c6b366cf"
+  },
+  "extras/terminal-lyrics/tests/windows_probe.rs": {
+    "sha256": "1740330088bd280c2097fbd72cc29f68b41264fc00f5f78af54ed91599a89c21"
+  },
   "fonts/fontawesome/fa-brands-400.ttf": {
     "sha256": "0821aa9ca9cc259fad64b1dc7f1cc5be71faaee46bb945ede763fca0c4166bed"
   },
@@ -1701,7 +1980,7 @@
     "sha256": "d2f0593540b0e33ba6de255a54f272d466e31144806956bea8cfdbf7edffc9bd"
   },
   "install.sh": {
-    "sha256": "7db38ae18a8d71603e4f6c7876f9829915ad9ae9390c6e5004cdfa40938aee19"
+    "sha256": "aba0ac60e848b940584e1590ddce260fda75c9993ec0623b14bf420fd7273118"
   },
   "packages/aur.txt": {
     "sha256": "bb34486916b6d62a8794cb4a939c7ec486079f2eed4d9561e50f1a9a46a7201f"

@@ -1,0 +1,75 @@
+[package]
+name = "terminal-lyrics"
+version = "0.4.0"
+edition = "2024"
+description = "Giant block lyrics in your terminal, synced to whatever is playing"
+license = "MIT"
+repository = "https://github.com/mgtaco/terminal-lyrics"
+homepage = "https://github.com/mgtaco/terminal-lyrics"
+readme = "README.md"
+keywords = ["lyrics", "terminal", "tui", "mpris", "music"]
+categories = ["command-line-utilities", "multimedia::audio"]
+# Not the edition 2024 floor (1.85) but the highest any dependency asks for:
+# `ratatui` 0.30 wants 1.88, so nothing older can build this at all.
+rust-version = "1.88"
+
+[lib]
+name = "terminal_lyrics"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lyrics"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.104"
+base64 = "0.23.1"
+clap = { version = "4.6.6", features = ["derive"] }
+crossterm = { version = "0.29.0", features = ["event-stream"] }
+directories = "6.0.0"
+flate2 = "1.1.10"
+futures-lite = "2.6.1"
+quick-xml = "0.42.0"
+ratatui = "0.30.2"
+regex = "1.13.1"
+reqwest = { version = "0.13.4", default-features = false, features = ["rustls", "json", "charset", "http2", "query", "system-proxy"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.151"
+sha2 = "0.11.1"
+thiserror = "2.0.20"
+tokio = { version = "1.53.1", features = ["rt-multi-thread", "macros", "time", "signal", "sync", "process", "io-util"] }
+toml = "1.1.4"
+toml_edit = "0.25.13"
+unicode-normalization = "0.1.26"
+unicode-properties = "0.1.4"
+unicode-script = "0.5.8"
+unicode-width = "0.2.2"
+yaml-rust2 = "0.13.0"
+
+# Integration tests drive the async provider chain directly; nothing else in
+# `tests/` needs a runtime, so this is the smallest one that will do.
+[dev-dependencies]
+tokio = { version = "1.53.1", features = ["rt", "macros"] }
+# Only for `examples/demo_gif.rs`, which renders the README demo.
+gif = "0.13.3"
+
+# The player backend is chosen at compile time; see src/player/mod.rs. Gating the
+# dependency here is what lets a Linux package build without ever fetching the
+# other platforms' code, and what lets this crate build at all off Linux.
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus = { version = "5.19.0", default-features = false, features = ["tokio"] }
+
+# The Windows backend reads the System Media Transport Controls. `Media_Control`
+# is the session API itself; `Win32_System_Com` is only for `CoIncrementMTAUsage`,
+# which puts the process in the apartment WinRT insists on.
+[target.'cfg(target_os = "windows")'.dependencies]
+windows = { version = "0.62.2", features = [
+  "Media_Control",
+  "Foundation",
+  "Foundation_Collections",
+  "Win32_System_Com",
+] }
+
+[profile.release]
+lto = true
+strip = true

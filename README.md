@@ -116,6 +116,10 @@ Source and build tools are pinned; see `extras/rust-book/README.md`.
 
 ## Notes
 
+- `lyrics` shows synced terminal lyrics without the provider label in the bottom-left
+  corner. The pinned 0.4.0 source and licenses are in `extras/terminal-lyrics`;
+  rebuild with `bash extras/terminal-lyrics/install-ashen.sh`.
+
 - Oh My Zsh and the git/autosuggestions plugins are bundled in
   `extras/oh-my-zsh`; no separate download is needed for the shell configuration.
 - NetworkManager, Bluetooth and PipeWire services are enabled by the installer.

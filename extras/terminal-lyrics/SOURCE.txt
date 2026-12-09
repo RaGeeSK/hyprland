@@ -1,0 +1,4 @@
+https://github.com/mgtaco/terminal-lyrics
+Version 0.4.0, commit 367ca254f5a9e4ac040bae9c197bf3d6d7561256.
+Ashen change: hide persistent source label in bottom-left corner; keep transient keypress feedback.
+Build with bash install-ashen.sh. Original license and sources are included.
