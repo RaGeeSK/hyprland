@@ -8,3 +8,13 @@ QToolTip {
 	background-color: #191919;
 	border: 1px solid #535353;
 }
+
+/* Let playtime labels shrink instead of enforcing their full text width. */
+QStatusBar QLabel {
+    min-width: 1px;
+}
+
+/* News headlines must not impose their full width on the main window. */
+QToolBar#newsToolBar QToolButton {
+    min-width: 1px;
+}
