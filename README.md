@@ -112,6 +112,8 @@ Source and build tools are pinned; see `extras/rust-book/README.md`.
   Import existing theme, and select `~/.local/share/telegram-themes/Ashen/Ashen.tdesktop-theme`;
 - select the `Ashen` theme in Obsidian and Prism Launcher, enable the Vesktop
   custom CSS;
+- in Prism Launcher, select the `Teto` catpack in Settings → Appearance.
+  It is bundled in `.local/share/PrismLauncher/catpacks/Teto` and copied by the installer;
 - log out and back in to apply GTK/Qt themes, fonts and zsh.
 
 ## Notes

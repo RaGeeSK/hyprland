@@ -317,6 +317,15 @@
   ".local/bin/rust-book": {
     "sha256": "7035e819fdfc506f69bd2ecb523ecb0a976bb9366c65a11b368d3a43289b2d0b"
   },
+  ".local/share/PrismLauncher/catpacks/Teto/catpack.json": {
+    "sha256": "2125bba706fddaffcdd8d28b4be8cb9f13f367365be11d825cd3dc0de1526702"
+  },
+  ".local/share/PrismLauncher/catpacks/Teto/preview.png": {
+    "sha256": "812fc5835a1899b3bdbe1f97c86ff11cd85776f6d3af6d10c0f94f1e516fb68b"
+  },
+  ".local/share/PrismLauncher/catpacks/Teto/teto.png": {
+    "sha256": "812fc5835a1899b3bdbe1f97c86ff11cd85776f6d3af6d10c0f94f1e516fb68b"
+  },
   ".local/share/PrismLauncher/themes/Ashen/preview.png": {
     "sha256": "d8e33463f00c66785ba472b45cfe799dcff3c3ffc9cff19a997ed44168e7fa35"
   },
@@ -1443,7 +1452,7 @@
     "sha256": "2f561aa4a4d5d8d9e3c873b0d85ec3a2a1cf60d217d754708032b20b0c7fa75e"
   },
   "README.md": {
-    "sha256": "46f96d7847c0b8deddee0ad71de831ed2fc50eaf79031e823ca23ab09319e262"
+    "sha256": "753115609d52f3416416d4242574f82b0a7aff9770c74cc5e8edf320ea1466d3"
   },
   "assets/preview.png": {
     "sha256": "79440b0b8d27889b987e89ad145f1d83a68bab3bee2a0395a5bbcb9deb7d2981"
@@ -1980,7 +1989,7 @@
     "sha256": "d2f0593540b0e33ba6de255a54f272d466e31144806956bea8cfdbf7edffc9bd"
   },
   "install.sh": {
-    "sha256": "aba0ac60e848b940584e1590ddce260fda75c9993ec0623b14bf420fd7273118"
+    "sha256": "7a30e8e16b48412643e180439eca7599b60d1c4447f9ca467666b685b2c4ef82"
   },
   "packages/aur.txt": {
     "sha256": "bb34486916b6d62a8794cb4a939c7ec486079f2eed4d9561e50f1a9a46a7201f"
