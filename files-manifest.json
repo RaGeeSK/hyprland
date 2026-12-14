@@ -15,7 +15,7 @@
     "sha256": "3bef4051fd1b6c57328776028a9ba80f43dfd0addffcc92ceb355cec3070acea"
   },
   ".config/cava/config": {
-    "sha256": "17c55904505e38b13c1cbfe56bbef0e020853acd2623c665b0f522ce97232f4e"
+    "sha256": "d033de56ede493802968fccef43b74dfd724a8aa1247a7f9032e5cda93453191"
   },
   ".config/cava/shaders/bar_spectrum.frag": {
     "sha256": "93b37f029b0107200598bfc3da3b7eeafeb84709a26372856281c67eb68e3917"

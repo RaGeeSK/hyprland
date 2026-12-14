@@ -21,16 +21,13 @@ mono_option = average
 reverse = 0
 
 [color]
+# Inherit Kitty's Ashen background and transparency.
 background = 'default'
+foreground = '#df6464'
 gradient = 1
-gradient_color_1 = '#458588'
-gradient_color_2 = '#83a598'
-gradient_color_3 = '#8ec07c'
-gradient_color_4 = '#b8bb26'
-gradient_color_5 = '#fabd2f'
-gradient_color_6 = '#fe8019'
-gradient_color_7 = '#fb4934'
-gradient_color_8 = '#d3869b'
+gradient_color_1 = '#b14242'
+gradient_color_2 = '#df6464'
+gradient_color_3 = '#e77b7b'
 
 [smoothing]
 monstercat = 0
