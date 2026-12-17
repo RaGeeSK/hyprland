@@ -1,0 +1,12 @@
+[Unit]
+Description=Zapret tray controller
+After=graphical-session.target
+ConditionPathExists=%h/.local/share/zapret-discord-youtube-linux/service.sh
+
+[Service]
+ExecStart=%h/.local/bin/zapret-tray
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

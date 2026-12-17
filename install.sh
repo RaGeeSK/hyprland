@@ -274,6 +274,8 @@ install_configs() {
     log "Включение служб сети, Bluetooth и PipeWire..."
     run_sudo systemctl enable NetworkManager.service bluetooth.service
     run systemctl --user enable pipewire.socket pipewire-pulse.socket wireplumber.service
+    run systemctl --user daemon-reload
+    run systemctl --user enable zapret-tray.service
 }
 
 # --------------------------------------------------------- system configs ---

@@ -29,6 +29,7 @@ git
 glib2-devel
 grim
 grub
+gtk3
 gtk4
 gtk4-layer-shell
 gtklock
@@ -39,6 +40,8 @@ jdk21-openjdk
 kitty
 kvantum
 kvantum-qt5
+libdbusmenu-gtk3
+libnotify
 libpulse
 librewolf
 linux
@@ -74,7 +77,9 @@ pipewire-pulse
 pkgconf
 playerctl
 pnpm
+polkit
 prismlauncher
+python-gobject
 python-pillow
 python-pip
 python-pipx

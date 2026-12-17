@@ -118,6 +118,16 @@ Source and build tools are pinned; see `extras/rust-book/README.md`.
 
 ## Notes
 
+- The Zapret tray icon opens a menu with start/stop and ALT strategy selection.
+  Coral means running; grey means stopped. Actions use a standard polkit password
+  prompt. Switching strategy preserves the other settings and restarts only a
+  running service; cancelling authentication restores the previous configuration.
+  It controls an existing `zapret_discord_youtube.service` and installation at
+  `~/.local/share/zapret-discord-youtube-linux`; Zapret itself is not bundled.
+  The installer enables `zapret-tray.service` for the user. After copying files
+  manually, run `systemctl --user daemon-reload` and
+  `systemctl --user enable --now zapret-tray.service`.
+
 - `lyrics` shows synced terminal lyrics without the provider label in the bottom-left
   corner. The pinned 0.4.0 source and licenses are in `extras/terminal-lyrics`;
   rebuild with `bash extras/terminal-lyrics/install-ashen.sh`.
