@@ -70,6 +70,7 @@ playerctl
 pnpm
 polkit
 prismlauncher
+python-cairo
 python-gobject
 python-pillow
 python-pip
