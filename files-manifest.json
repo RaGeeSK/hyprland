@@ -354,10 +354,10 @@
     "sha256": "dfb1b37bf5518a909ed8db78b4847567bfc75668e9b2bc75f2e52edfd4d4f2d3"
   },
   ".local/share/desktop-clock/clock.py": {
-    "sha256": "c4bf73974a8383e589dfc8a6c7924164ac68458310277eb8f41c156fa2ce3ee7"
+    "sha256": "dcc7be8e76df1c5d0519bc31593e6570d908eb799136349db39922423d57f3aa"
   },
   ".local/share/desktop-clock/style.css": {
-    "sha256": "f7464623a6fe2c9b718cff34d873aac4f03c537708f07ecb5dd60ee20c399584"
+    "sha256": "31a7d79d4e936723661afcf3aa91a7c855d0b0fa53a5efef3029a53c3f714823"
   },
   ".local/share/icons/Catppuccin-Ashen-Dark/AUTHORS": {
     "sha256": "1b38e018ca2d884bf4fada7d48b670481d360f5678365377aa73c2e9794ddf37"
