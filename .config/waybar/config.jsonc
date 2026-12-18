@@ -8,7 +8,7 @@
   "reload_style_on_change": true,
 
   "modules-left": ["custom/arch", "hyprland/workspaces"],
-  "modules-center": ["clock"],
+  "modules-center": ["clock", "custom/microphone"],
   "modules-right": ["tray", "group/cpu-memory", "hyprland/language", "custom/settings"],
 
   "tray": {
@@ -84,6 +84,13 @@
   "group/cpu-memory": {
     "orientation": "horizontal",
     "modules": ["cpu", "memory"],
+  },
+
+  "custom/microphone": {
+    "exec": "$HOME/.local/bin/waybar-microphone",
+    "return-type": "json",
+    "format": "<span font='Font Awesome 6 Free'>{}</span>",
+    "restart-interval": 2,
   },
 
   "clock": {

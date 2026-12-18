@@ -307,6 +307,28 @@ hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + up", hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down", hl.dsp.focus({ direction = "down" }))
 
+-- Keyboard window movement and resize (40 px per step for floating windows).
+for _, binding in ipairs({
+  { "left", -40, 0 },
+  { "right", 40, 0 },
+  { "up", 0, -40 },
+  { "down", 0, 40 },
+}) do
+  local direction, dx, dy = binding[1], binding[2], binding[3]
+  hl.bind(mainMod .. " + SHIFT + " .. direction, function()
+    local window = hl.get_active_window()
+    if not window then return end
+    if window.floating then
+      hl.dispatch(hl.dsp.window.move({ x = dx, y = dy, relative = true }))
+    else
+      hl.dispatch(hl.dsp.window.move({ direction = direction }))
+    end
+  end, { repeating = true })
+  hl.bind(mainMod .. " + CTRL + " .. direction,
+    hl.dsp.window.resize({ x = dx, y = dy, relative = true }),
+    { repeating = true })
+end
+
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
 for i = 1, 10 do

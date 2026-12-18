@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""Report application microphone capture, excluding monitors and passive filters."""
+import html
+import json
+import subprocess
+import time
+
+
+def indicator(sources, streams):
+    inputs = {
+        source["index"]: source for source in sources
+        if not source.get("name", "").endswith(".monitor")
+        and source.get("properties", {}).get("device.class") != "monitor"
+        and source.get("properties", {}).get("media.class") != "Audio/Sink"
+    }
+    applications = set()
+    muted = False
+    for stream in streams:
+        props = stream.get("properties", {})
+        if (stream.get("source") not in inputs or stream.get("corked", False)
+                or str(props.get("node.passive", "false")).lower() in ("true", "1")):
+            continue
+        applications.add(props.get("application.name") or props.get("application.process.binary")
+                         or props.get("media.name") or "Приложение")
+        muted |= bool(stream.get("mute") or inputs[stream["source"]].get("mute"))
+    tooltip = "Микрофон не используется"
+    if applications:
+        tooltip = "Микрофон используется:\n" + "\n".join(html.escape(name) for name in sorted(applications))
+        if muted:
+            tooltip += "\nЕсть захват с выключенным звуком"
+    return {"text": "\uf130", "class": "active" if applications else "idle", "tooltip": tooltip}
+
+
+def read(kind):
+    result = subprocess.run(["pactl", "--format=json", "list", kind],
+                            capture_output=True, text=True, timeout=3, check=True)
+    return json.loads(result.stdout)
+
+
+def main():
+    previous = None
+    while True:
+        try:
+            value = indicator(read("sources"), read("source-outputs"))
+        except (OSError, ValueError, subprocess.SubprocessError):
+            value = {"text": "\uf130", "class": "unknown", "tooltip": "Статус микрофона недоступен"}
+        if value != previous:
+            print(json.dumps(value, ensure_ascii=False), flush=True)
+            previous = value
+        time.sleep(2)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (BrokenPipeError, KeyboardInterrupt):
+        pass

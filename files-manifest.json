@@ -117,7 +117,7 @@
     "sha256": "37d359384fdb5c8ec2f8615e1a11587e7a39d8dce6db3c9b0b9f087e6e914f5d"
   },
   ".config/hypr/hyprland.lua": {
-    "sha256": "5d34aee973a7900326a8d96554088ca7133867d85dcbc1f92c62ba5d023b2515"
+    "sha256": "0c6048cb5137f834d8fd72937656db8d12a9d56cbb6232af031c241fbacdc2d8"
   },
   ".config/hypr/hyprlock.conf": {
     "sha256": "a0c4ff4dde5f91e13da6223048931fce2e6a788c0eebc750e0d51e1b362a556d"
@@ -255,10 +255,10 @@
     "sha256": "dd9bf0ec439a780d2136b1eb73fc41691e884877ad6c255a5b4181e5f5c191c9"
   },
   ".config/waybar/config.jsonc": {
-    "sha256": "edfe4f68dc6e4be6262a5a49d4ea461cb65016b448d7a9cf16ccbe9dc6a5b15e"
+    "sha256": "f0b16ebe00bd188b180c5fe2fc151f98aab0b4f466983a87553dd0d0e8f582ee"
   },
   ".config/waybar/style.css": {
-    "sha256": "88988ee1a688bbdcadb2a36a8ceb0c29eb77981d3cea74cf88d24103c88b83ae"
+    "sha256": "4df208bbe96b3dc1a747290f64ccb9dde91003b6e681dfd6348698043154843e"
   },
   ".config/wofi/config": {
     "sha256": "9d5bf9a293687f961330ab1e7d8283a566d9972ea77743097243f36c1dd1e404"
@@ -319,6 +319,9 @@
   },
   ".local/bin/rust-book": {
     "sha256": "7035e819fdfc506f69bd2ecb523ecb0a976bb9366c65a11b368d3a43289b2d0b"
+  },
+  ".local/bin/waybar-microphone": {
+    "sha256": "abe8eee2b867a0c7cf65ab04c7fa1fc98991011a431b3bf7adbd2851190dcf76"
   },
   ".local/bin/zapret-tray": {
     "sha256": "b7443b8402f4d2d303bc8b28ba40cd09073f7691fe3968c78ac368cf12a7932d"
@@ -1461,7 +1464,7 @@
     "sha256": "e82abc794ef67b4ca9e2c311b5f1188ba25dcadfaf2fc4f790ab69e38d49723f"
   },
   "AGENTS.md": {
-    "sha256": "3a3479abc5830588996695ed0790b32441920e9dfb3f990e261c7f4fce080efd"
+    "sha256": "0af6711f3bf0c3f55862a72a17a099b4ab8d1a4f8705dea24ad439c434f036f6"
   },
   "LICENSE": {
     "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
