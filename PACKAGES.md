@@ -1,8 +1,8 @@
 # Пакеты для установки
 
-Полный набор: **195** пакетов — 172 pacman + 23 AUR.
+Полный набор: **194** пакетов — 171 pacman + 23 AUR.
 
-Без базовой системы: **137** пакетов — 114 pacman + 23 AUR.
+Без базовой системы: **136** пакетов — 113 pacman + 23 AUR.
 
 Микрокод AMD/Intel дополнительно выбирается установщиком по процессору.
 Зависимости сборки меню, звук и утилиты горячих клавиш указаны явно.
@@ -83,71 +83,70 @@
 | 70 | `pnpm` | pacman |
 | 71 | `polkit` | pacman |
 | 72 | `prismlauncher` | pacman |
-| 73 | `python-cairo` | pacman |
-| 74 | `python-gobject` | pacman |
-| 75 | `python-pillow` | pacman |
-| 76 | `python-pip` | pacman |
-| 77 | `python-pipx` | pacman |
-| 78 | `python-requests` | pacman |
-| 79 | `qalculate-gtk` | pacman |
-| 80 | `qflipper` | pacman |
-| 81 | `qt5ct` | pacman |
-| 82 | `qt6ct` | pacman |
-| 83 | `quodlibet` | pacman |
-| 84 | `reflector` | pacman |
-| 85 | `rocm-smi-lib` | pacman |
-| 86 | `rpm-tools` | pacman |
-| 87 | `rtkit` | pacman |
-| 88 | `rust` | pacman |
-| 89 | `sddm` | pacman |
-| 90 | `sl` | pacman |
-| 91 | `slurp` | pacman |
-| 92 | `steam` | pacman |
-| 93 | `swappy` | pacman |
-| 94 | `sway` | pacman |
-| 95 | `telegram-desktop` | pacman |
-| 96 | `ttf-cascadia-code` | pacman |
-| 97 | `ttf-dejavu` | pacman |
-| 98 | `ttf-hack` | pacman |
-| 99 | `ttf-jetbrains-mono-nerd` | pacman |
-| 100 | `ttf-ubuntu-font-family` | pacman |
-| 101 | `upower` | pacman |
-| 102 | `uv` | pacman |
-| 103 | `vim` | pacman |
-| 104 | `waybar` | pacman |
-| 105 | `wireless-regdb` | pacman |
-| 106 | `wireplumber` | pacman |
-| 107 | `wl-clip-persist` | pacman |
-| 108 | `wl-clipboard` | pacman |
-| 109 | `wofi` | pacman |
-| 110 | `xdg-desktop-portal-hyprland` | pacman |
-| 111 | `xdg-user-dirs` | pacman |
-| 112 | `yazi` | pacman |
-| 113 | `zed` | pacman |
-| 114 | `zsh` | pacman |
-| 115 | `blockbench-bin` | AUR (yay) |
-| 116 | `catppuccin-cursors-mocha` | AUR (yay) |
-| 117 | `catppuccin-gtk-theme-mocha` | AUR (yay) |
-| 118 | `claude-code` | AUR (yay) |
-| 119 | `gowall` | AUR (yay) |
-| 120 | `happ-desktop-bin` | AUR (yay) |
-| 121 | `hollywood` | AUR (yay) |
-| 122 | `justray-bin` | AUR (yay) |
-| 123 | `kvantum-theme-catppuccin-git` | AUR (yay) |
-| 124 | `localsend-bin` | AUR (yay) |
-| 125 | `lyriterm-git` | AUR (yay) |
-| 126 | `neofetch` | AUR (yay) |
-| 127 | `papirus-folders-catppuccin-git` | AUR (yay) |
-| 128 | `photocraft` | AUR (yay) |
-| 129 | `rustdesk-bin` | AUR (yay) |
-| 130 | `session-desktop-bin` | AUR (yay) |
-| 131 | `vesktop-bin` | AUR (yay) |
-| 132 | `yandex-music` | AUR (yay) |
-| 133 | `yay` | AUR (yay) |
-| 134 | `zen-browser-bin` | AUR (yay) |
-| 135 | `zsh-theme-powerlevel10k-git` | AUR (yay) |
-| 136 | `spotify` | AUR (yay) |
-| 137 | `spicetify-cli` | AUR (yay) |
+| 73 | `python-gobject` | pacman |
+| 74 | `python-pillow` | pacman |
+| 75 | `python-pip` | pacman |
+| 76 | `python-pipx` | pacman |
+| 77 | `python-requests` | pacman |
+| 78 | `qalculate-gtk` | pacman |
+| 79 | `qflipper` | pacman |
+| 80 | `qt5ct` | pacman |
+| 81 | `qt6ct` | pacman |
+| 82 | `quodlibet` | pacman |
+| 83 | `reflector` | pacman |
+| 84 | `rocm-smi-lib` | pacman |
+| 85 | `rpm-tools` | pacman |
+| 86 | `rtkit` | pacman |
+| 87 | `rust` | pacman |
+| 88 | `sddm` | pacman |
+| 89 | `sl` | pacman |
+| 90 | `slurp` | pacman |
+| 91 | `steam` | pacman |
+| 92 | `swappy` | pacman |
+| 93 | `sway` | pacman |
+| 94 | `telegram-desktop` | pacman |
+| 95 | `ttf-cascadia-code` | pacman |
+| 96 | `ttf-dejavu` | pacman |
+| 97 | `ttf-hack` | pacman |
+| 98 | `ttf-jetbrains-mono-nerd` | pacman |
+| 99 | `ttf-ubuntu-font-family` | pacman |
+| 100 | `upower` | pacman |
+| 101 | `uv` | pacman |
+| 102 | `vim` | pacman |
+| 103 | `waybar` | pacman |
+| 104 | `wireless-regdb` | pacman |
+| 105 | `wireplumber` | pacman |
+| 106 | `wl-clip-persist` | pacman |
+| 107 | `wl-clipboard` | pacman |
+| 108 | `wofi` | pacman |
+| 109 | `xdg-desktop-portal-hyprland` | pacman |
+| 110 | `xdg-user-dirs` | pacman |
+| 111 | `yazi` | pacman |
+| 112 | `zed` | pacman |
+| 113 | `zsh` | pacman |
+| 114 | `blockbench-bin` | AUR (yay) |
+| 115 | `catppuccin-cursors-mocha` | AUR (yay) |
+| 116 | `catppuccin-gtk-theme-mocha` | AUR (yay) |
+| 117 | `claude-code` | AUR (yay) |
+| 118 | `gowall` | AUR (yay) |
+| 119 | `happ-desktop-bin` | AUR (yay) |
+| 120 | `hollywood` | AUR (yay) |
+| 121 | `justray-bin` | AUR (yay) |
+| 122 | `kvantum-theme-catppuccin-git` | AUR (yay) |
+| 123 | `localsend-bin` | AUR (yay) |
+| 124 | `lyriterm-git` | AUR (yay) |
+| 125 | `neofetch` | AUR (yay) |
+| 126 | `papirus-folders-catppuccin-git` | AUR (yay) |
+| 127 | `photocraft` | AUR (yay) |
+| 128 | `rustdesk-bin` | AUR (yay) |
+| 129 | `session-desktop-bin` | AUR (yay) |
+| 130 | `vesktop-bin` | AUR (yay) |
+| 131 | `yandex-music` | AUR (yay) |
+| 132 | `yay` | AUR (yay) |
+| 133 | `zen-browser-bin` | AUR (yay) |
+| 134 | `zsh-theme-powerlevel10k-git` | AUR (yay) |
+| 135 | `spotify` | AUR (yay) |
+| 136 | `spicetify-cli` | AUR (yay) |
 
 ## Полный набор
 
@@ -234,117 +233,116 @@
 | 79 | `pnpm` | pacman |
 | 80 | `polkit` | pacman |
 | 81 | `prismlauncher` | pacman |
-| 82 | `python-cairo` | pacman |
-| 83 | `python-gobject` | pacman |
-| 84 | `python-pillow` | pacman |
-| 85 | `python-pip` | pacman |
-| 86 | `python-pipx` | pacman |
-| 87 | `python-requests` | pacman |
-| 88 | `qalculate-gtk` | pacman |
-| 89 | `qflipper` | pacman |
-| 90 | `qt5ct` | pacman |
-| 91 | `qt6ct` | pacman |
-| 92 | `quodlibet` | pacman |
-| 93 | `reflector` | pacman |
-| 94 | `rocm-smi-lib` | pacman |
-| 95 | `rpm-tools` | pacman |
-| 96 | `rtkit` | pacman |
-| 97 | `rust` | pacman |
-| 98 | `sddm` | pacman |
-| 99 | `sl` | pacman |
-| 100 | `slurp` | pacman |
-| 101 | `steam` | pacman |
-| 102 | `swappy` | pacman |
-| 103 | `sway` | pacman |
-| 104 | `telegram-desktop` | pacman |
-| 105 | `ttf-cascadia-code` | pacman |
-| 106 | `ttf-dejavu` | pacman |
-| 107 | `ttf-hack` | pacman |
-| 108 | `ttf-jetbrains-mono-nerd` | pacman |
-| 109 | `ttf-ubuntu-font-family` | pacman |
-| 110 | `upower` | pacman |
-| 111 | `uv` | pacman |
-| 112 | `vim` | pacman |
-| 113 | `waybar` | pacman |
-| 114 | `wireless-regdb` | pacman |
-| 115 | `wireplumber` | pacman |
-| 116 | `wl-clip-persist` | pacman |
-| 117 | `wl-clipboard` | pacman |
-| 118 | `wofi` | pacman |
-| 119 | `xdg-desktop-portal-hyprland` | pacman |
-| 120 | `xdg-user-dirs` | pacman |
-| 121 | `xf86-video-vesa` | pacman |
-| 122 | `xorg-bdftopcf` | pacman |
-| 123 | `xorg-docs` | pacman |
-| 124 | `xorg-font-util` | pacman |
-| 125 | `xorg-fonts-100dpi` | pacman |
-| 126 | `xorg-fonts-75dpi` | pacman |
-| 127 | `xorg-fonts-encodings` | pacman |
-| 128 | `xorg-iceauth` | pacman |
-| 129 | `xorg-mkfontscale` | pacman |
-| 130 | `xorg-server` | pacman |
-| 131 | `xorg-server-common` | pacman |
-| 132 | `xorg-server-devel` | pacman |
-| 133 | `xorg-server-src` | pacman |
-| 134 | `xorg-server-xephyr` | pacman |
-| 135 | `xorg-server-xnest` | pacman |
-| 136 | `xorg-server-xvfb` | pacman |
-| 137 | `xorg-sessreg` | pacman |
-| 138 | `xorg-setxkbmap` | pacman |
-| 139 | `xorg-smproxy` | pacman |
-| 140 | `xorg-x11perf` | pacman |
-| 141 | `xorg-xauth` | pacman |
-| 142 | `xorg-xbacklight` | pacman |
-| 143 | `xorg-xcmsdb` | pacman |
-| 144 | `xorg-xcursorgen` | pacman |
-| 145 | `xorg-xdpyinfo` | pacman |
-| 146 | `xorg-xdriinfo` | pacman |
-| 147 | `xorg-xev` | pacman |
-| 148 | `xorg-xgamma` | pacman |
-| 149 | `xorg-xhost` | pacman |
-| 150 | `xorg-xinput` | pacman |
-| 151 | `xorg-xkbcomp` | pacman |
-| 152 | `xorg-xkbevd` | pacman |
-| 153 | `xorg-xkbutils` | pacman |
-| 154 | `xorg-xkill` | pacman |
-| 155 | `xorg-xlsatoms` | pacman |
-| 156 | `xorg-xlsclients` | pacman |
-| 157 | `xorg-xmodmap` | pacman |
-| 158 | `xorg-xpr` | pacman |
-| 159 | `xorg-xprop` | pacman |
-| 160 | `xorg-xrandr` | pacman |
-| 161 | `xorg-xrdb` | pacman |
-| 162 | `xorg-xrefresh` | pacman |
-| 163 | `xorg-xset` | pacman |
-| 164 | `xorg-xsetroot` | pacman |
-| 165 | `xorg-xvinfo` | pacman |
-| 166 | `xorg-xwayland` | pacman |
-| 167 | `xorg-xwd` | pacman |
-| 168 | `xorg-xwininfo` | pacman |
-| 169 | `xorg-xwud` | pacman |
-| 170 | `yazi` | pacman |
-| 171 | `zed` | pacman |
-| 172 | `zsh` | pacman |
-| 173 | `blockbench-bin` | AUR (yay) |
-| 174 | `catppuccin-cursors-mocha` | AUR (yay) |
-| 175 | `catppuccin-gtk-theme-mocha` | AUR (yay) |
-| 176 | `claude-code` | AUR (yay) |
-| 177 | `gowall` | AUR (yay) |
-| 178 | `happ-desktop-bin` | AUR (yay) |
-| 179 | `hollywood` | AUR (yay) |
-| 180 | `justray-bin` | AUR (yay) |
-| 181 | `kvantum-theme-catppuccin-git` | AUR (yay) |
-| 182 | `localsend-bin` | AUR (yay) |
-| 183 | `lyriterm-git` | AUR (yay) |
-| 184 | `neofetch` | AUR (yay) |
-| 185 | `papirus-folders-catppuccin-git` | AUR (yay) |
-| 186 | `photocraft` | AUR (yay) |
-| 187 | `rustdesk-bin` | AUR (yay) |
-| 188 | `session-desktop-bin` | AUR (yay) |
-| 189 | `vesktop-bin` | AUR (yay) |
-| 190 | `yandex-music` | AUR (yay) |
-| 191 | `yay` | AUR (yay) |
-| 192 | `zen-browser-bin` | AUR (yay) |
-| 193 | `zsh-theme-powerlevel10k-git` | AUR (yay) |
-| 194 | `spotify` | AUR (yay) |
-| 195 | `spicetify-cli` | AUR (yay) |
+| 82 | `python-gobject` | pacman |
+| 83 | `python-pillow` | pacman |
+| 84 | `python-pip` | pacman |
+| 85 | `python-pipx` | pacman |
+| 86 | `python-requests` | pacman |
+| 87 | `qalculate-gtk` | pacman |
+| 88 | `qflipper` | pacman |
+| 89 | `qt5ct` | pacman |
+| 90 | `qt6ct` | pacman |
+| 91 | `quodlibet` | pacman |
+| 92 | `reflector` | pacman |
+| 93 | `rocm-smi-lib` | pacman |
+| 94 | `rpm-tools` | pacman |
+| 95 | `rtkit` | pacman |
+| 96 | `rust` | pacman |
+| 97 | `sddm` | pacman |
+| 98 | `sl` | pacman |
+| 99 | `slurp` | pacman |
+| 100 | `steam` | pacman |
+| 101 | `swappy` | pacman |
+| 102 | `sway` | pacman |
+| 103 | `telegram-desktop` | pacman |
+| 104 | `ttf-cascadia-code` | pacman |
+| 105 | `ttf-dejavu` | pacman |
+| 106 | `ttf-hack` | pacman |
+| 107 | `ttf-jetbrains-mono-nerd` | pacman |
+| 108 | `ttf-ubuntu-font-family` | pacman |
+| 109 | `upower` | pacman |
+| 110 | `uv` | pacman |
+| 111 | `vim` | pacman |
+| 112 | `waybar` | pacman |
+| 113 | `wireless-regdb` | pacman |
+| 114 | `wireplumber` | pacman |
+| 115 | `wl-clip-persist` | pacman |
+| 116 | `wl-clipboard` | pacman |
+| 117 | `wofi` | pacman |
+| 118 | `xdg-desktop-portal-hyprland` | pacman |
+| 119 | `xdg-user-dirs` | pacman |
+| 120 | `xf86-video-vesa` | pacman |
+| 121 | `xorg-bdftopcf` | pacman |
+| 122 | `xorg-docs` | pacman |
+| 123 | `xorg-font-util` | pacman |
+| 124 | `xorg-fonts-100dpi` | pacman |
+| 125 | `xorg-fonts-75dpi` | pacman |
+| 126 | `xorg-fonts-encodings` | pacman |
+| 127 | `xorg-iceauth` | pacman |
+| 128 | `xorg-mkfontscale` | pacman |
+| 129 | `xorg-server` | pacman |
+| 130 | `xorg-server-common` | pacman |
+| 131 | `xorg-server-devel` | pacman |
+| 132 | `xorg-server-src` | pacman |
+| 133 | `xorg-server-xephyr` | pacman |
+| 134 | `xorg-server-xnest` | pacman |
+| 135 | `xorg-server-xvfb` | pacman |
+| 136 | `xorg-sessreg` | pacman |
+| 137 | `xorg-setxkbmap` | pacman |
+| 138 | `xorg-smproxy` | pacman |
+| 139 | `xorg-x11perf` | pacman |
+| 140 | `xorg-xauth` | pacman |
+| 141 | `xorg-xbacklight` | pacman |
+| 142 | `xorg-xcmsdb` | pacman |
+| 143 | `xorg-xcursorgen` | pacman |
+| 144 | `xorg-xdpyinfo` | pacman |
+| 145 | `xorg-xdriinfo` | pacman |
+| 146 | `xorg-xev` | pacman |
+| 147 | `xorg-xgamma` | pacman |
+| 148 | `xorg-xhost` | pacman |
+| 149 | `xorg-xinput` | pacman |
+| 150 | `xorg-xkbcomp` | pacman |
+| 151 | `xorg-xkbevd` | pacman |
+| 152 | `xorg-xkbutils` | pacman |
+| 153 | `xorg-xkill` | pacman |
+| 154 | `xorg-xlsatoms` | pacman |
+| 155 | `xorg-xlsclients` | pacman |
+| 156 | `xorg-xmodmap` | pacman |
+| 157 | `xorg-xpr` | pacman |
+| 158 | `xorg-xprop` | pacman |
+| 159 | `xorg-xrandr` | pacman |
+| 160 | `xorg-xrdb` | pacman |
+| 161 | `xorg-xrefresh` | pacman |
+| 162 | `xorg-xset` | pacman |
+| 163 | `xorg-xsetroot` | pacman |
+| 164 | `xorg-xvinfo` | pacman |
+| 165 | `xorg-xwayland` | pacman |
+| 166 | `xorg-xwd` | pacman |
+| 167 | `xorg-xwininfo` | pacman |
+| 168 | `xorg-xwud` | pacman |
+| 169 | `yazi` | pacman |
+| 170 | `zed` | pacman |
+| 171 | `zsh` | pacman |
+| 172 | `blockbench-bin` | AUR (yay) |
+| 173 | `catppuccin-cursors-mocha` | AUR (yay) |
+| 174 | `catppuccin-gtk-theme-mocha` | AUR (yay) |
+| 175 | `claude-code` | AUR (yay) |
+| 176 | `gowall` | AUR (yay) |
+| 177 | `happ-desktop-bin` | AUR (yay) |
+| 178 | `hollywood` | AUR (yay) |
+| 179 | `justray-bin` | AUR (yay) |
+| 180 | `kvantum-theme-catppuccin-git` | AUR (yay) |
+| 181 | `localsend-bin` | AUR (yay) |
+| 182 | `lyriterm-git` | AUR (yay) |
+| 183 | `neofetch` | AUR (yay) |
+| 184 | `papirus-folders-catppuccin-git` | AUR (yay) |
+| 185 | `photocraft` | AUR (yay) |
+| 186 | `rustdesk-bin` | AUR (yay) |
+| 187 | `session-desktop-bin` | AUR (yay) |
+| 188 | `vesktop-bin` | AUR (yay) |
+| 189 | `yandex-music` | AUR (yay) |
+| 190 | `yay` | AUR (yay) |
+| 191 | `zen-browser-bin` | AUR (yay) |
+| 192 | `zsh-theme-powerlevel10k-git` | AUR (yay) |
+| 193 | `spotify` | AUR (yay) |
+| 194 | `spicetify-cli` | AUR (yay) |

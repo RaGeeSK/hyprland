@@ -118,10 +118,6 @@ Source and build tools are pinned; see `extras/rust-book/README.md`.
 
 ## Notes
 
-- A clock and Russian date sit in the bottom-left corner of the wallpaper, behind
-  application windows. The transparent widget passes clicks through and starts via
-  the user service `desktop-clock.service`. Style: `~/.local/share/desktop-clock/style.css`.
-
 - The Zapret tray icon opens a menu with start/stop and ALT strategy selection.
   Coral means running; grey means stopped. Actions use a standard polkit password
   prompt. Switching strategy preserves the other settings and restarts only a

@@ -1,3 +1,0 @@
-#!/usr/bin/env sh
-export GDK_BACKEND=wayland
-exec /usr/bin/python3 "$HOME/.local/share/desktop-clock/clock.py"

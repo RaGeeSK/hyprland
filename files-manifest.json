@@ -233,9 +233,6 @@
   ".config/spicetify/config-xpui.ini": {
     "sha256": "3348f07a52a0545aafda0169c0e775d4e1817384665f2971b728d30d22deb99b"
   },
-  ".config/systemd/user/desktop-clock.service": {
-    "sha256": "f85b4e4ddaaea9bce30f39c9fbd5485ecec65824b14482c17247809f715a4979"
-  },
   ".config/systemd/user/zapret-tray.service": {
     "sha256": "92e6c3e9c910fb9264a7e0cdf37370cb51389a8235df5dd6d2d9ffe996bcfdc4"
   },
@@ -317,9 +314,6 @@
   ".icons/default/index.theme": {
     "sha256": "06a39092d1e3a24c6d896790067b7b4ddaf70c213d8b2466248c7973df806783"
   },
-  ".local/bin/desktop-clock": {
-    "sha256": "d635c891195e93e938d09a55b70d25f65096e4b7e476bf42f23a08507433ae08"
-  },
   ".local/bin/neofetch": {
     "sha256": "64ff2a73c47f743eb5d3050c66d260b63733b6016f7e738817e30739e866f1af"
   },
@@ -352,12 +346,6 @@
   },
   ".local/share/applications/ai.storyteller.photocraft.desktop": {
     "sha256": "dfb1b37bf5518a909ed8db78b4847567bfc75668e9b2bc75f2e52edfd4d4f2d3"
-  },
-  ".local/share/desktop-clock/clock.py": {
-    "sha256": "dcc7be8e76df1c5d0519bc31593e6570d908eb799136349db39922423d57f3aa"
-  },
-  ".local/share/desktop-clock/style.css": {
-    "sha256": "c2091dca55fdf99cd93483e68d50fc71d0d6145948e0045cbc6bc539cbe3b596"
   },
   ".local/share/icons/Catppuccin-Ashen-Dark/AUTHORS": {
     "sha256": "1b38e018ca2d884bf4fada7d48b670481d360f5678365377aa73c2e9794ddf37"
@@ -1482,10 +1470,10 @@
     "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
   },
   "PACKAGES.md": {
-    "sha256": "cc04b8b9baec2e21801da927f38e3cca7893d5da100de508a59c4bc69683287f"
+    "sha256": "cd4cedbcfc35c3d573e7433f4dfca615b1d3f867ef6fee33c539b4e617bb6ae7"
   },
   "README.md": {
-    "sha256": "a8a04ac8f9ef05fce1333b93aeb08f65ce4c1933a7881a2ed3b15b40ff3fdaf1"
+    "sha256": "3774979b6374980e205e29e250dce19a44969e0dd039d630d42801e09baac48a"
   },
   "assets/preview.png": {
     "sha256": "79440b0b8d27889b987e89ad145f1d83a68bab3bee2a0395a5bbcb9deb7d2981"
@@ -2022,7 +2010,7 @@
     "sha256": "d2f0593540b0e33ba6de255a54f272d466e31144806956bea8cfdbf7edffc9bd"
   },
   "install.sh": {
-    "sha256": "6b7566ce05771cb7ae3f2b68e7dd0a93d0787e9b74c57eb2b8c089ebf69cc9ef"
+    "sha256": "50211eab02ae53b432a183002641b6a5751e9e89ba5b8c4304136031b1f432a3"
   },
   "packages/aur.txt": {
     "sha256": "bb34486916b6d62a8794cb4a939c7ec486079f2eed4d9561e50f1a9a46a7201f"
@@ -2031,10 +2019,10 @@
     "sha256": "b99c828eecac3988dce9681a782364a3f7611045f91c6efe84b88ad831be5ed0"
   },
   "packages/extra-pacman.txt": {
-    "sha256": "fd093b2d1c1963b96008e8bed5e89970137601a5d54fb07561743a2eb4b64947"
+    "sha256": "5fe998965c14fe11f09e08273fd52992f4212028ebe6b2ed0b5558120b15e94e"
   },
   "packages/pacman.txt": {
-    "sha256": "b5092766bb25a45f01d7d3f04bad3c3360005e816cbd23f63509ec8dfec0fdb1"
+    "sha256": "79636ea6d7dbf373cd5a59b9fa32d1d3fb104dc27d21689ec801270a09abff38"
   },
   "system/fix-boot.sh": {
     "sha256": "3ccffbbf2c93fa21024fe815b6b75b0910951926d1dde62060a02ed16ef03149"

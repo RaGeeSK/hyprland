@@ -197,8 +197,6 @@ install_configs() {
         backup_item "$HOME/.local/bin/screen-translator" ".local/bin/screen-translator"
         backup_item "$HOME/.local/bin/rust-book" ".local/bin/rust-book"
         backup_item "$HOME/.local/bin/lyrics" ".local/bin/lyrics"
-        backup_item "$HOME/.local/bin/desktop-clock" ".local/bin/desktop-clock"
-        backup_item "$HOME/.local/share/desktop-clock" ".local/share/desktop-clock"
     fi
 
     run mkdir -p "$HOME/.config" "$HOME/.local/bin" "$HOME/.local/share" \
@@ -278,7 +276,6 @@ install_configs() {
     run systemctl --user enable pipewire.socket pipewire-pulse.socket wireplumber.service
     run systemctl --user daemon-reload
     run systemctl --user enable zapret-tray.service
-    run systemctl --user enable desktop-clock.service
 }
 
 # --------------------------------------------------------- system configs ---
