@@ -117,13 +117,13 @@
     "sha256": "37d359384fdb5c8ec2f8615e1a11587e7a39d8dce6db3c9b0b9f087e6e914f5d"
   },
   ".config/hypr/hyprland.lua": {
-    "sha256": "0c6048cb5137f834d8fd72937656db8d12a9d56cbb6232af031c241fbacdc2d8"
+    "sha256": "f24b7fad0b5ec2e41649406e6c3ddd632e41418909c6957c871908c92794a7bc"
   },
   ".config/hypr/hyprlock.conf": {
     "sha256": "a0c4ff4dde5f91e13da6223048931fce2e6a788c0eebc750e0d51e1b362a556d"
   },
   ".config/hypr/hyprsnow.lua": {
-    "sha256": "6370f920a159bc33a521665a9764d76edd7da238708d25c9dd5a5841b409685a"
+    "sha256": "39101875f310fb4d6e05a6fb59aa0c3cfea9fc475384a6e0d6af68ef3ad6f1ee"
   },
   ".config/justray/config.json": {
     "sha256": "5fbb9f0fdbb71e824f0d8f9c8e010ddacdcfcfb120d69f728d78a61229d6c0b4"
@@ -1476,7 +1476,7 @@
     "sha256": "cd4cedbcfc35c3d573e7433f4dfca615b1d3f867ef6fee33c539b4e617bb6ae7"
   },
   "README.md": {
-    "sha256": "cb96d6e65513ebfaffc36df95b56fef5b426d348687a9838238bad2445a61593"
+    "sha256": "0c5b2c53667e25e2306bda716cbb7972bd0931537398744a7e17fb4ad04bd6fb"
   },
   "assets/preview.png": {
     "sha256": "79440b0b8d27889b987e89ad145f1d83a68bab3bee2a0395a5bbcb9deb7d2981"

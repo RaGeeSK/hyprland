@@ -119,8 +119,8 @@ Source and build tools are pinned; see `extras/rust-book/README.md`.
 ## Notes
 
 - Run `hyprsnow` for a light Ashen snow overlay; stop it with `pkill -x hyprsnow`.
-  It is not started automatically. Settings are in `~/.config/hypr/hyprsnow.lua`
-  (30 FPS, intensity 2, hidden over fullscreen windows). The installer builds the
+  It starts automatically with Hyprland. Settings are in `~/.config/hypr/hyprsnow.lua`
+  (60 FPS, intensity 2, hidden over fullscreen windows). The installer builds the
   official source at a pinned revision; run `bash extras/hyprsnow/install.sh`
   to install it separately. The first build needs Internet access.
 
