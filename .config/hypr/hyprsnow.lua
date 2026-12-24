@@ -1,0 +1,10 @@
+-- Quiet snow in the Ashen palette. Run with `hyprsnow`; no autostart.
+return {
+    intensity = 2,
+    color = "#d5d5d5",
+    max_opacity = 0.75,
+    fps = 30,
+    pile_height = 6.0,
+    melt_time = 120.0,
+    show_on_fullscreen = false,
+}

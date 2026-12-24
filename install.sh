@@ -197,6 +197,7 @@ install_configs() {
         backup_item "$HOME/.local/bin/screen-translator" ".local/bin/screen-translator"
         backup_item "$HOME/.local/bin/rust-book" ".local/bin/rust-book"
         backup_item "$HOME/.local/bin/lyrics" ".local/bin/lyrics"
+        backup_item "$HOME/.local/bin/hyprsnow" ".local/bin/hyprsnow"
     fi
 
     run mkdir -p "$HOME/.config" "$HOME/.local/bin" "$HOME/.local/share" \
@@ -243,6 +244,8 @@ install_configs() {
     run bash "$REPO_DIR/extras/screen-translator/setup.sh" --yes
     log "Сборка lyrics без подписи источника..."
     run bash "$REPO_DIR/extras/terminal-lyrics/install-ashen.sh"
+    log "Сборка Hyprsnow из закреплённой версии официального проекта..."
+    run bash "$REPO_DIR/extras/hyprsnow/install.sh"
     log "Подготовка русской Rust Book для чтения офлайн..."
     run python3 "$REPO_DIR/extras/rust-book/install.py"
     if command -v gsettings >/dev/null 2>&1; then
