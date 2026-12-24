@@ -47,8 +47,6 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("sleep 1 && awww img __HOME__/.config/teto/assets/wallpapers/night_city.jpg")
   -- waybar с защитой от дублей (reload не перезапускает уже запущенный)
   hl.exec_cmd("pgrep -x waybar >/dev/null || waybar")
-  -- Снег: один процесс на сеанс.
-  hl.exec_cmd("pgrep -x hyprsnow >/dev/null || hyprsnow")
   -- демон быстрых настроек: стартует скрыто, панель открывается мгновенно
   hl.exec_cmd("pgrep -x quicksettings >/dev/null || __HOME__/.local/bin/quicksettings --daemon")
   -- ciadpi не установлен (нет в репо) — раскомментируй после установки
